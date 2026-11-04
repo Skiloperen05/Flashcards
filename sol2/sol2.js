@@ -50,27 +50,66 @@
     download(name + '.doc', '\ufeff<!DOCTYPE html><html lang="nb"><head><meta charset="utf-8"><title>' + esc(name) + '</title></head><body>' + html + '</body></html>', 'application/msword;charset=utf-8');
   }
   var modelIndex = 0;
+  var mobileReader = window.matchMedia ? window.matchMedia('(max-width: 760px)') : null;
+  if (mobileReader) {
+    function sizeReader() { $('modelNavigation').open = !mobileReader.matches; }
+    sizeReader();
+    mobileReader.addEventListener('change', sizeReader);
+  }
   function renderModelList() {
-    var query = $('modelSearch').value.toLocaleLowerCase('nb'), count = 0;
+    var query = $('modelSearch').value.toLocaleLowerCase('nb'), count = 0, previousGroup = '';
     $('modelList').innerHTML = data.models.map(function (item, i) {
       if ((item.title + ' ' + item.body).toLocaleLowerCase('nb').indexOf(query) === -1) return '';
       count++;
-      return '<button type="button" data-model="' + i + '" aria-current="' + (i === modelIndex) + '">' + esc(item.title) + '</button>';
+      var group = i < 3 ? 'Arbeidsmåte og modellvalg' : i < 36 ? 'Modeller og metoder' : 'Eksamen og kilder';
+      var heading = group !== previousGroup ? '<span class="sol2-toc-group">' + group + '</span>' : '';
+      previousGroup = group;
+      return heading + '<button type="button" data-model="' + i + '" aria-current="' + (i === modelIndex) + '">' + esc(item.title) + '</button>';
     }).join('');
     $('modelCount').textContent = count ? count + ' av ' + data.models.length + ' kapitler' : 'Ingen treff. Prøv et annet begrep.';
   }
   function renderModel(index, focus) {
     modelIndex = Math.max(0, Math.min(data.models.length - 1, index));
-    $('modelArticle').innerHTML = chapter(data.models[modelIndex]) + '<div class="sol2-chapter-nav"><button type="button" data-model="' + (modelIndex - 1) + '"' + (modelIndex === 0 ? ' disabled' : '') + '>← Forrige</button><span class="sol2-muted">' + (modelIndex + 1) + ' / ' + data.models.length + '</span><button type="button" data-model="' + (modelIndex + 1) + '"' + (modelIndex === data.models.length - 1 ? ' disabled' : '') + '>Neste →</button></div>';
+    $('modelArticle').innerHTML = chapter(data.models[modelIndex]) + '<div class="sol2-chapter-nav"><button class="sol2-button" type="button" data-model="' + (modelIndex - 1) + '"' + (modelIndex === 0 ? ' disabled' : '') + '>← Forrige</button><span class="sol2-muted">' + (modelIndex + 1) + ' / ' + data.models.length + '</span><button class="sol2-button" type="button" data-model="' + (modelIndex + 1) + '"' + (modelIndex === data.models.length - 1 ? ' disabled' : '') + '>Neste →</button></div>';
     renderModelList();
-    if (focus) $('modelArticle').focus({ preventScroll: true });
+    if (focus) {
+      $('modelArticle').focus({ preventScroll: true });
+      if (mobileReader && mobileReader.matches) {
+        $('modelNavigation').open = false;
+        $('modelArticle').scrollIntoView({ block: 'start', behavior: 'auto' });
+      }
+    }
   }
   $('modelSearch').addEventListener('input', renderModelList);
   $('modeller').addEventListener('click', function (event) { var button = event.target.closest('[data-model]'); if (button) renderModel(Number(button.dataset.model), true); });
   renderModel(0);
   $('sol2Decks').innerHTML = window.HaugnesSol2Study.map(function (deck, i) {
-    return '<a class="hf-tool-card" style="--accent:#7c5bca" href="../flashcards/?subject=sol2&deck=' + esc(deck.id) + '"><div class="hf-tool-top"><span class="hf-tool-icon">' + String(i + 1).padStart(2, '0') + '</span><span class="hf-status">10 kort + 6 quiz</span></div><div class="hf-tool-body"><h3>' + esc(deck.title) + '</h3><p>' + esc(deck.description) + '</p><div class="hf-tool-foot"><span>Modellbruk og casevalg</span><span>Velg økt →</span></div></div></a>';
+    return '<a class="sol2-deck-link" href="../flashcards/?subject=sol2&deck=' + esc(deck.id) + '"><span>' + String(i + 1).padStart(2, '0') + '</span><span><strong>' + esc(deck.title) + '</strong><small>10 åpne kort · 6 quizspørsmål</small></span><span aria-hidden="true">→</span></a>';
   }).join('');
+
+  var pageLinks = Array.from(document.querySelectorAll('.sol2-jumps a'));
+  function activeSection(id) {
+    if (id === 'studio-notes' || id === 'studio-tasks') id = 'papir';
+    pageLinks.forEach(function (link) {
+      var active = link.getAttribute('href') === '#' + id;
+      link.classList.toggle('active', active);
+      if (active) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    });
+  }
+  window.addEventListener('hashchange', function () { activeSection(window.location.hash.slice(1) || 'oving'); });
+  if (window.location.hash) activeSection(window.location.hash.slice(1));
+  if (window.IntersectionObserver) {
+    var sections = new window.IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) { if (entry.isIntersecting) activeSection(entry.target.id); });
+    }, { rootMargin: '-10% 0px -70% 0px' });
+    ['oving', 'modeller', 'caseverksted', 'nettverk', 'papir'].forEach(function (id) { sections.observe($(id)); });
+    // Direct study links select the matching navigation item without leaving the subject.
+    document.addEventListener('click', function (event) {
+      var link = event.target.closest('a[href="#flashcards"]');
+      if (link) activeSection('flashcards');
+    });
+  }
 
   var groups = {
     loype: { tasks: [0, 1], answers: [15, 16] },
@@ -116,7 +155,7 @@
   $('timerReset').addEventListener('click', resetTimer); $('timerLength').addEventListener('change', resetTimer);
 
   $('networkBranches').innerHTML = [1, 2, 3, 4].map(function (i) {
-    return '<fieldset class="sol2-branch"><legend>Gren ' + i + '</legend><label>Primær assosiasjon<input name="primary' + i + '" placeholder="F.eks. kvalitet" maxlength="32"></label><label>Kobling<select name="strength' + i + '"><option value="strong">Sterk / ønsket</option><option value="weak">Svak / planlagt</option></select></label><label>Rolle i idealbildet<select name="role' + i + '"><option value="">Ikke klassifisert</option><option>POP</option><option>POD</option></select></label><label>Sekundære assosiasjoner<input name="secondary' + i + '" placeholder="To konkrete stikkord, skilt med komma" maxlength="65"></label></fieldset>';
+    return '<details class="sol2-branch"' + (i === 1 ? ' open' : '') + '><summary>Gren ' + i + '<span data-branch-label="' + i + '">Legg til assosiasjon</span></summary><div class="sol2-branch-fields"><label>Primær assosiasjon<input name="primary' + i + '" placeholder="F.eks. kvalitet" maxlength="32"></label><label>Kobling<select name="strength' + i + '"><option value="strong">Sterk / ønsket</option><option value="weak">Svak / planlagt</option></select></label><label>Rolle i idealbildet<select name="role' + i + '"><option value="">Ikke klassifisert</option><option>POP</option><option>POD</option></select></label><label>Sekundære assosiasjoner<input name="secondary' + i + '" placeholder="To stikkord, skilt med komma" maxlength="65"></label></div></details>';
   }).join('');
   function wrappedText(x, y, label, max, fill) {
     var words = String(label).split(/\s+/), rows = [''];
@@ -133,16 +172,17 @@
       var primary = blank ? 'Primær ' + i : form['primary' + i].value || 'Primær ' + i;
       var role = !blank && ideal ? form['role' + i].value : '';
       var secondary = blank ? ['Sekundær', 'Sekundær'] : form['secondary' + i].value.split(',').map(function (s) { return s.trim(); });
-      parts.push('<line x1="500" y1="345" x2="' + p[0] + '" y2="' + p[1] + '" stroke="#8773a9" stroke-width="' + (weak ? 2 : 4) + '"' + (weak ? ' stroke-dasharray="8 7"' : '') + '/>');
-      [0,1].forEach(function (j) { var x = p[2 + j * 2], y = p[3 + j * 2]; parts.push('<line x1="' + p[0] + '" y1="' + p[1] + '" x2="' + x + '" y2="' + y + '" stroke="#b6afc2" stroke-width="2"/><rect x="' + (x - 83) + '" y="' + (y - 29) + '" width="166" height="58" rx="15" fill="#f6f4f9" stroke="#d3cddd"/>', wrappedText(x, y + 4, secondary[j] || 'Sekundær', 18)); });
-      parts.push('<rect x="' + (p[0] - 90) + '" y="' + (p[1] - 40) + '" width="180" height="80" rx="20" fill="#eee8f7" stroke="#9d87bf"/>', wrappedText(p[0], p[1] + 4, primary + (role ? ' · ' + role : ''), 20));
+      parts.push('<line x1="500" y1="345" x2="' + p[0] + '" y2="' + p[1] + '" stroke="#7999c8" stroke-width="' + (weak ? 2 : 4) + '"' + (weak ? ' stroke-dasharray="8 7"' : '') + '/>');
+      [0,1].forEach(function (j) { var x = p[2 + j * 2], y = p[3 + j * 2]; parts.push('<line x1="' + p[0] + '" y1="' + p[1] + '" x2="' + x + '" y2="' + y + '" stroke="#bac8dc" stroke-width="2"/><rect x="' + (x - 83) + '" y="' + (y - 29) + '" width="166" height="58" rx="15" fill="#f3f6fb" stroke="#ccd7e6"/>', wrappedText(x, y + 4, secondary[j] || 'Sekundær', 18)); });
+      parts.push('<rect x="' + (p[0] - 90) + '" y="' + (p[1] - 40) + '" width="180" height="80" rx="20" fill="#e9eff9" stroke="#8aa7cf"/>', wrappedText(p[0], p[1] + 4, primary + (role ? ' · ' + role : ''), 20));
     });
-    parts.push('<rect x="402" y="304" width="196" height="82" rx="25" fill="#51398b"/>', wrappedText(500, 348, blank ? 'MERKE' : $('networkBrand').value || 'MERKE', 20, '#fff'), wrappedText(500, 644, blank ? 'Datagrunnlag / antakelser: __________________________' : $('networkEvidence').value, 100), '<text x="500" y="680" text-anchor="middle" font-size="14" font-family="Arial,sans-serif" fill="#687083">SOL2 · Begrunn koblingene og vis hva som må undersøkes eller utvikles.</text></svg>');
+    parts.push('<rect x="402" y="304" width="196" height="82" rx="25" fill="#173e7a"/>', wrappedText(500, 348, blank ? 'MERKE' : $('networkBrand').value || 'MERKE', 20, '#fff'), wrappedText(500, 644, blank ? 'Datagrunnlag / antakelser: __________________________' : $('networkEvidence').value, 100), '<text x="500" y="680" text-anchor="middle" font-size="14" font-family="Arial,sans-serif" fill="#687083">SOL2 · Begrunn koblingene og vis hva som må undersøkes eller utvikles.</text></svg>');
     return parts.join('');
   }
   function renderNetwork() {
     $('networkPreview').innerHTML = networkSvg(false);
     $('networkForm').querySelectorAll('[name^="role"]').forEach(function (select) { select.disabled = $('networkType').value !== 'ideal'; });
+    [1, 2, 3, 4].forEach(function (i) { $('networkBranches').querySelector('[data-branch-label="' + i + '"]').textContent = $('networkForm').elements['primary' + i].value || 'Legg til assosiasjon'; });
   }
   $('networkForm').addEventListener('input', renderNetwork); $('networkForm').addEventListener('submit', function (event) { event.preventDefault(); }); renderNetwork();
   $('networkDownload').addEventListener('click', function () {

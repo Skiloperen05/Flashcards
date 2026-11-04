@@ -33,7 +33,7 @@
     if (/\/user\/butikk\.html/.test(path)) return 'butikk';
     if (/\/user\/eksamensanalyse\.html|\/user\/a-besvarelser\.html/.test(path)) return 'analyse';
     if (/\/user\/settings\.html/.test(path)) return 'settings';
-    if (/\/(ret14|sam2|sam3|sol1|bed1|kom1|met1|met2|mat10|ret1a|sam1a)\//.test(path)) return 'subject';
+    if (/\/(ret14|sam2|sam3|sol1|sol2|bed1|kom1|met1|met2|mat10|ret1a|sam1a)\//.test(path)) return 'subject';
     if (/\/index\.html$|\/$/.test(path) && !/\/user\//.test(path) && !/\/flashcards\//.test(path)) return 'landing';
     return '';
   }

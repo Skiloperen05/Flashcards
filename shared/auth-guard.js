@@ -260,7 +260,7 @@
   function loadGlobalPolish() {
     addScript('haugnes-subject-flashcards-js', rootRelative('shared/subject-flashcards.js?v=20261104-sol2'));
     addStylesheet('haugnes-mobile-css', rootRelative('shared/haugnes-mobile.css'));
-    addScript('haugnes-mobile-bottom-nav-js', rootRelative('shared/mobile-bottom-nav.js'));
+    addScript('haugnes-mobile-bottom-nav-js', rootRelative('shared/mobile-bottom-nav.js?v=20261104-polish'));
     addScript('haugnes-user-settings-js', rootRelative('shared/user-settings.js'), function () {
       if (window.HaugnesUserSettings && typeof window.HaugnesUserSettings.apply === 'function') window.HaugnesUserSettings.apply();
     });
@@ -270,7 +270,7 @@
     addScript('haugnes-tool-header-js', rootRelative('shared/tool-header.js'), function () {
       if (window.HaugnesToolHeader && typeof window.HaugnesToolHeader.run === 'function') window.HaugnesToolHeader.run();
     });
-    addScript('haugnes-user-sidebar-js', rootRelative('shared/user-sidebar.js'), function () {
+    addScript('haugnes-user-sidebar-js', rootRelative('shared/user-sidebar.js?v=20261104-polish'), function () {
       if (window.HaugnesUserSidebar && typeof window.HaugnesUserSidebar.run === 'function') window.HaugnesUserSidebar.run();
     });
   }
@@ -299,7 +299,7 @@
       }
       if (/\/(met3|sam2|sam3|sol1|sol2|ret14|bed1|ret1a|met1|sam1a|kom1)\/(?:index\.html)?$/i.test(window.location.pathname)) {
         addScript('haugnes-subject-layout-js', rootRelative('shared/subject-studio-layout.js?v=20261028-canvas'), function () {
-          addScript('haugnes-studio-live-js', rootRelative('shared/subject-studio-live.js?v=20261104-sol2'));
+          addScript('haugnes-studio-live-js', rootRelative('shared/subject-studio-live.js?v=20261104-polish'));
         });
       }
     });

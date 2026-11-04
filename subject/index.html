@@ -9,7 +9,7 @@
   var params = new URLSearchParams(window.location.search);
   var id = (params.get('id') || params.get('subject') || '').toLowerCase();
   if (id === 'ret1') id = 'ret1a';
-  if (['bed1', 'ret1a', 'met1', 'sam1a', 'kom1'].indexOf(id) === -1) return;
+  if (['bed1', 'ret1a', 'met1', 'sam1a', 'kom1', 'sol2'].indexOf(id) === -1) return;
   params.delete('id');
   params.delete('subject');
   var query = params.toString();

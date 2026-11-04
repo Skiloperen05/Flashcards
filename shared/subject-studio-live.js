@@ -104,7 +104,7 @@
       if (closing) closing.before(sectionRoot); else host.appendChild(sectionRoot);
     }
     var tabs = document.querySelector('.semester-tabs,.hf-hero .hf-tabbar');
-    if (tabs) {
+    if (tabs && !tabs.hasAttribute('data-studio-static-nav')) {
       tabs.querySelectorAll('[data-studio-tab-link]').forEach(function (link) { link.remove(); });
       Array.from(sectionRoot.children).forEach(function (node) {
         var link = element('a', node.querySelector('h2').textContent);
