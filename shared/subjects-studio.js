@@ -3,7 +3,7 @@
 
   if (window.SubjectsStudio) return;
 
-  var BUILT_IN_ORDER = ['RET14', 'SOL1', 'SAM2', 'SAM3', 'MET2', 'MET3', 'MAT10', 'SAM1A', 'MET1', 'KOM1', 'RET1A', 'BED1'];
+  var BUILT_IN_ORDER = ['RET14', 'SOL1', 'SOL2', 'SAM2', 'SAM3', 'MET2', 'MET3', 'MAT10', 'SAM1A', 'MET1', 'KOM1', 'RET1A', 'BED1'];
   var CATEGORY_ORDER = { semester1: 10, semester2: 20, semester3: 30, semester4: 40, semester5: 50, semester6: 60, electives: 90, master: 95 };
 
   var state = {

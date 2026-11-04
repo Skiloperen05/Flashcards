@@ -1,6 +1,6 @@
 # Project Map
 
-Last updated: 2026-10-29
+Last updated: 2026-11-04
 
 Purpose: make future app changes faster by documenting the stable entry points, data sources, and search paths. Update this file whenever a change moves, renames, adds, or removes app-facing functionality.
 
@@ -22,7 +22,7 @@ Purpose: make future app changes faster by documenting the stable entry points, 
 - Main public landing page: `index.html`.
 - Login/auth entry: `login.html` (incl. "Glemt passord?"); password reset landing: `reset-password.html`.
 - Authenticated user pages: `user/`.
-- Subject pages: one folder per subject, for example `sam3/`, `sam2/`, `ret14/`, `sol1/`.
+- Subject pages: one folder per subject, for example `sam3/`, `sam2/`, `ret14/`, `sol1/`, `sol2/`.
 - Subject app icons/emblems and A-besvarelser flow emblems: `assets/emblems/` (including `MET3.png`, `RRR11.png`, and updated `SAM1A.png`, `SAM2.png`, `SAM3.png`, `MAT10.png`, `SOL1.png`), referenced from `shared/subject-meta.js`, `shared/subject-access.js`, `user/butikk.html`, and `shared/haugnes-answer-library.js`.
 - Shared behavior, data, styling, and page enhancement scripts: `shared/`.
 - Supabase setup/schema seed reference: `supabase-setup.sql`.
@@ -97,6 +97,9 @@ Purpose: make future app changes faster by documenting the stable entry points, 
 
 ## Learning Content & Data Pipeline
 
+- SOL2: `sol2/index.html`, `sol2/sol2.js`, `sol2/sol2.css` form the dedicated Markedsføring hub. `data/sol2-material.json` preserves the generated 2 November 2026 course package: 42 reading sections, 23 case/solution sections (three six-hour sets, twelve minis, AURA), quick reference, answer template and 44-file source registry. `scripts/generate-sol2-study.mjs` generates `sol2/material.js` and `shared/sol2-study.js`; `npm run sol2:generate` rebuilds both. Nine topic decks contain 90 open cards plus 54 distinct quiz cards (144 total source cards; quiz cards also work as open answers). Source deck IDs and source order must remain stable for Leitner progress. Registered in the shared library, native subject study and global flashcards page.
+- SOL2 also has per-user/per-case browser drafts, a timer, an SVG network builder with PNG export, Word-compatible draft/template export, and print layouts. Generated illustration assets live in `sol2/figurer/`; the emblem is `assets/emblems/SOL2.svg`. The original five PDFs and four DOCX files are protected `subject_files` documents in the private `subject-files` Supabase Storage bucket, not public repository files; the dedicated hub consumes them through Fagstudio/`user/document.html`. Generated practice is never classified as official exam material or an A-besvarelse. `data/sol2-catalog.sql` registers published catalogue/Studio rows without replacing admin edits or changing access/default pricing; mirrored in `supabase-setup.sql`. SOL2 is recognized by auth/root detection, entitlement gate, default available codes, dedicated Fagstudio preview and live supplements. The document viewer returns to `/sol2/`.
+- SOL2 verification: `npm run check:sol2` checks generated data consistency, catalogue/route integration, stable source identities, reading/search, cases/drafts, networks, printing and timer. It is included in `npm run check:study` and therefore `npm run build`.
 - Source of truth for learning metadata and MET3 source-based decks: `data/learning-content.json`. The old two-card import stubs, generic questions/memos, artificial exam weights and generated next-step placeholders were removed. Concrete legacy decks remain in `shared/haugnes-study-data.js` and `shared/flashcard-library.js`; SAM3 and RRR11 use their dedicated generated catalogs. MAT10/MET2 retain concrete question/answer examples in `shared/subject-page-data.js`.
 - MET3 database registration: `data/met3-catalog.sql` inserts `app_subjects`, `subject_pages` and initial topic/plan blocks idempotently, preserving existing administrator edits; uses existing access/default price rules. Catalogue seed is mirrored in `supabase-setup.sql`. No schema or RLS changes.
 - RRR11 COSO: `data/rrr11-coso-flashcards.json` preserves the user-supplied 30-question deck. `scripts/generate-coso-study.mjs` validates answer keys and generates `shared/rrr11-coso-study.js` for both native subject study and the global flashcard/quiz library. Run `npm run coso:generate` after source edits. Source question 25 has standalone flashcard wording; its original multiple-choice question is preserved. Explanations and COSO (2013) attribution are retained. The course uses `subject/?id=rrr11#flashcards`; `data/rrr11-coso-catalog.sql` enables the existing RRR11 flashcard flag without changing other Fagstudio settings.

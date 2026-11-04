@@ -12,6 +12,12 @@
   };
 
   var resources = {
+    sol2: [
+      { type: 'kompendium', title: 'SOL2 kompendium og modelloppslag', description: 'Modellvalg, fremgangsmåter og kildehenvisninger.', status: 'available', href: '../sol2/#modeller' },
+      { type: 'annet', title: 'SOL2 caseverksted', description: 'Tre øvingssett, tolv minicaser og AURA-forslag.', status: 'available', href: '../sol2/#caseverksted' },
+      { type: 'annet', title: 'SOL2 nettverksøving', description: 'Tegn nåbilde og idealnettverk; eksporter som PNG.', status: 'available', href: '../sol2/#nettverk' },
+      { type: 'annet', title: 'SOL2 papirhjelpemidler', description: 'Utskrift av kompendium, treningshefte, hurtigoppslag og arbeidsark.', status: 'available', href: '../sol2/#papir' },
+    ],
     ret14: [
       { type: 'kompendium', title: 'Pensumoversikt', description: 'Interaktiv oversikt over skatteregler, lovhjemler og typiske eksamensfeller.', status: 'available', href: '../ret14/pensum/' },
       { type: 'eksamen', title: 'Eksamensradar', description: 'Analyse av tidligere RET14-eksamener og temaer som går igjen.', status: 'available', href: '../ret14/eksamen/' },

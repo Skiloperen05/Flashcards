@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SOL2 · Markedsføring — Haugnes Flashcards</title>
+  <link rel="icon" href="../assets/haugnes-logo-mark.svg">
+  <link rel="stylesheet" href="../shared/haugnes-theme.css">
+  <link rel="stylesheet" href="../shared/haugnes-subject.css">
+  <link rel="stylesheet" href="sol2.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="../shared/auth-guard.js?v=20261104-sol2"></script>
+  <script>window.HAUGNES_SUBJECT_ID='sol2'; AuthGuard.requireAuth();</script>
+  <script src="../shared/sol2-study.js?v=20261104-sol2"></script>
+  <script src="material.js?v=20261104-sol2"></script>
+  <script src="sol2.js?v=20261104-sol2" defer></script>
+</head>
+<body class="haugnes-app sol2-page">
+  <header class="hf-shell hf-topbar">
+    <a class="hf-brand" href="../user/"><span class="hf-logo"></span><span><span class="hf-brand-title">Haugnes</span><span class="hf-brand-sub">Flashcards</span></span></a>
+    <nav class="hf-nav" aria-label="Navigasjon"><a href="../user/">Dashboard</a><a href="../user/subjects.html">Mine fag</a><a class="primary" href="#flashcards">Øv på SOL2</a></nav>
+  </header>
+  <section class="hf-shell hf-hero">
+    <div class="hf-kicker">SOL2 · Markedsføring · Tredje semester</div>
+    <div class="hf-hero-grid">
+      <div><h1 class="hf-title">Fra modell til<br>begrunnet caseanalyse.</h1><p class="hf-lead">Velg riktig modell, bruk fakta fra caset og begrunn anbefalingen. Alt øvingsmaterialet samlet i én fagpakke.</p>
+        <div class="hf-hero-actions"><a class="hf-btn" href="../flashcards/?subject=sol2">Øv på modellene →</a><a class="hf-secondary-btn" href="#caseverksted">Løs en case</a></div>
+      </div>
+      <aside class="hf-panel"><div class="hf-panel-inner"><div class="hf-stats"><div class="hf-stat"><b>90</b><span>åpne kort</span></div><div class="hf-stat"><b>54</b><span>quizspørsmål</span></div><div class="hf-stat"><b>3</b><span>hele øvingssett</span></div></div><p class="sol2-panel-note">9 temaer · 12 minicaser · AURA-eksempler<br>Kompendium, tegneøving og papirverktøy</p></div></aside>
+    </div>
+  </section>
+  <main class="hf-main"><div class="hf-shell">
+    <nav class="sol2-jumps" aria-label="Innhold i SOL2"><a href="#modeller">Kompendium</a><a href="#flashcards">Kort og quiz</a><a href="#caseverksted">Caseverksted</a><a href="#nettverk">Tegn nettverk</a><a href="#papir">Til papir og Word</a><a href="#studio-notes">PDF- og Word-filer</a></nav>
+    <section class="sol2-section" id="modeller" aria-labelledby="modelHeading">
+      <div class="hf-section-head"><div><span class="sol2-eyebrow">01 · Forstå og anvend</span><h2 class="hf-section-title" id="modelHeading">Kompendium og modelloppslag</h2></div><p class="hf-section-copy">Fra MODE og IN til pris, kommunikasjon og ansvar. Kildehenvisningene følger teksten.</p></div>
+      <div class="sol2-reader">
+        <aside class="sol2-toc"><label for="modelSearch">Finn en modell eller et begrep</label><input id="modelSearch" type="search" placeholder="Søk etter MODE, POD, pris …"><p id="modelCount" class="sol2-muted" role="status"></p><nav id="modelList" aria-label="Kapitler i kompendiet"></nav></aside>
+        <article class="sol2-reading" id="modelArticle" tabindex="-1"></article>
+      </div>
+    </section>
+    <section class="sol2-section" id="oving" aria-labelledby="studyHeading"><div class="hf-section-head"><div><span class="sol2-eyebrow">02 · Hent frem kunnskapen</span><h2 class="hf-section-title" id="studyHeading">Ni temaer. Velg din økt.</h2></div><p class="hf-section-copy">Hvert tema har 10 åpne kort og 6 quizspørsmål. Quizspørsmål kan også øves som åpne kort. Fremgangen følger den vanlige repetisjonsplanen din.</p></div><div class="hf-card-grid" id="sol2Decks"></div><p><a class="sol2-text-link" href="../flashcards/?subject=sol2&mode=quiz">Gå direkte til quiz med svaralternativer →</a></p></section>
+    <section class="sol2-section" id="caseverksted" aria-labelledby="caseHeading">
+      <div class="hf-section-head"><div><span class="sol2-eyebrow">03 · Skriv og vurder</span><h2 class="hf-section-title" id="caseHeading">Caseverksted</h2></div><p class="hf-section-copy">Tre fiktive sekstimerssett, tolv minicaser og gjennomarbeidede forslag til AURA. Løs oppgaven før du åpner løsningsskissen.</p></div>
+      <div class="sol2-case-tools"><label for="caseSelect">Velg case<select id="caseSelect"><option value="loype">LØYPE · hverdagssekken</option><option value="matro">MATRO · middagsvalget</option><option value="krets">KRETS · PC-tjenesten</option><option value="mini">12 minicaser · modelloverføring</option><option value="aura">AURA · gjennomarbeidede forslag</option><option value="rubric">Rubrikk for egenvurdering</option></select></label><div class="sol2-timer"><label for="timerLength">Tid<select id="timerLength"><option value="20">20 min · kort analyse</option><option value="45">45 min · deloppgave</option><option value="360">6 timer · fullt sett</option></select></label><output id="timerOutput" aria-label="Tid igjen">20:00</output><button type="button" id="timerToggle">Start</button><button type="button" id="timerReset">Nullstill</button></div></div>
+      <article id="caseArticle" class="sol2-reading sol2-case-reading"></article>
+      <div class="sol2-draft"><label for="caseDraft">Ditt arbeidsutkast</label><p class="sol2-muted" id="draftStatus" role="status">Utkast lagres i denne nettleseren for innlogget bruker.</p><textarea id="caseDraft" rows="10" placeholder="Avgrensning → modell → casebelegg → mekanisme → anbefaling → forbehold"></textarea><div class="sol2-actions"><button type="button" id="draftDownload">Last ned utkast til Word</button><span class="sol2-muted" id="wordCount">0 ord</span></div></div>
+    </section>
+    <section class="sol2-section" id="nettverk" aria-labelledby="networkHeading"><div class="hf-section-head"><div><span class="sol2-eyebrow">04 · Tegn og begrunn</span><h2 class="hf-section-title" id="networkHeading">Assosiasjonsnettverk og idealnettverk</h2></div><p class="hf-section-copy">Tegn et enkelt nettverk, eksporter figuren og lim den inn i Word. Begrunn hver gren i teksten.</p></div>
+      <div class="sol2-network-layout"><form id="networkForm" class="sol2-network-form"><label for="networkType">Nettverkstype<select id="networkType"><option value="current">Nåbilde · assosiasjonsnettverk</option><option value="ideal">Ønsket posisjon · idealnettverk</option></select></label><label for="networkBrand">Merke<input id="networkBrand" value="MITT MERKE" maxlength="32"></label><label for="networkContext">Kategori og målgruppe<input id="networkContext" placeholder="Hverdagssekk · studenter" maxlength="85"></label><div id="networkBranches"></div><label for="networkEvidence">Datagrunnlag og forbehold<input id="networkEvidence" value="Illustrasjon / hypotese – må undersøkes" maxlength="100"></label><button type="button" id="networkDownload">Last ned nettverk som PNG</button></form><div><div id="networkPreview" class="sol2-network-preview"></div><p class="sol2-muted">Heltrukket: sterk/nåværende eller ønsket hovedkobling. Stiplet: svak eller planlagt kobling. POP/POD er strategiske valg i idealbildet og krever begrunnelse mot kategori, segment og konkurrenter.</p></div></div>
+    </section>
+    <section class="sol2-section" id="papir" aria-labelledby="paperHeading"><div class="hf-section-head"><div><span class="sol2-eyebrow">05 · Klargjør hjelpemidlene</span><h2 class="hf-section-title" id="paperHeading">Til papir og Word</h2></div><p class="hf-section-copy">Skriv ut eller velg «Lagre som PDF» i utskriftsdialogen. Kontroller alltid reglene for din eksamen.</p></div>
+      <div class="sol2-print-grid"><article class="hf-info-card"><h3>Kompendium</h3><p>Hele kompendiet med modeller, kildeoversikt og AURA-figur.</p><button type="button" data-print="models">Skriv ut kompendiet</button></article><article class="hf-info-card"><h3>Treningshefte</h3><p>Alle oppgaver, løsningsskisser og rubrikk for egenvurdering.</p><button type="button" data-print="cases">Skriv ut treningsheftet</button></article><article class="hf-info-card"><h3>Hurtigoppslag</h3><p>Kort veiviser til modellvalg og sentrale fallgruver.</p><button type="button" data-print="quick">Skriv ut hurtigoppslaget</button></article><article class="hf-info-card"><h3>Besvarelsesmal</h3><p>Arbeidsark for caseanalyse, MODE, IN og kommunikasjon.</p><button type="button" data-print="template">Skriv ut arbeidsark</button><button type="button" id="templateDownload">Last ned til Word</button></article><article class="hf-info-card"><h3>Nettverksark</h3><p>Blank mal for nåbilde og idealnettverk med kontrollspørsmål.</p><button type="button" data-print="network">Skriv ut nettverksark</button></article></div>
+      <details class="sol2-source-note"><summary>Kilder, dekning og bruk av materialet</summary><p>Fagmaterialet ble utarbeidet 2. november 2026 fra 44 filer i Canvas-eksporten. Innholdet er overført til bhflashcards.no 4. november. Forslag til AURA og nye caser er laget til øving og er ikke offisiell fasit eller sensurerte A-besvarelser. Fullstendig pensumbok, Canvas-spørsmål/svar og oppsummeringen 3. november var ikke med i eksporten. Se kilderegistret i kompendiet.</p><p>Øvingssiden er til forberedelser. På skoleeksamen brukes papirhjelpemidlene etter eksamensreglene. Word-filene som lastes ned her er Word-kompatible .doc-filer; de kan lagres videre som .docx i Word.</p><button type="button" id="sourceDownload">Last ned filregister (CSV)</button></details>
+    </section>
+  </div></main>
+  <footer class="hf-footer"><div class="hf-shell"><a href="../user/subjects.html">← Mine fag</a><span> SOL2 · Kildebasert øving i modellbruk</span></div></footer>
+  <div id="sol2Print" class="sol2-print" aria-hidden="true"></div>
+</body>
+</html>

@@ -27,6 +27,13 @@
 
   var subjects = [
     withCategory({
+      id: 'sol2', code: 'SOL2', name: 'Markedsføring', icon: '◎',
+      emblem: '../assets/emblems/SOL2.svg', accent: '#7c5bca', status: 'active',
+      statusText: 'Klar', progress: 0, decks: '9', cards: '144', tools: '5',
+      path: '../sol2/', flashcards: '../flashcards/?subject=sol2',
+      description: 'MODE, IN, posisjonering og nettverk. 90 åpne kort, 54 quizspørsmål og eksamensrettet caseøving.'
+    }, 'semester3', 20),
+    withCategory({
       id: 'met3',
       code: 'MET3',
       name: 'Databehandling for økonomer',
@@ -252,7 +259,7 @@
       var parsed = raw ? JSON.parse(raw) : null;
       if (Array.isArray(parsed) && parsed.length) return parsed.map(code);
     } catch (e) {}
-    return ['RET14', 'SOL1', 'SAM2', 'SAM3', 'MET2', 'MET3', 'MAT10', 'SAM1A', 'MET1', 'KOM1', 'RET1A', 'BED1'];
+    return ['RET14', 'SOL1', 'SOL2', 'SAM2', 'SAM3', 'MET2', 'MET3', 'MAT10', 'SAM1A', 'MET1', 'KOM1', 'RET1A', 'BED1'];
   }
 
   function decorateSubject(subject) {
@@ -332,7 +339,8 @@
     SAM1A: '../assets/emblems/SAM1A.png?v=20261022-2',
     SAM2: '../assets/emblems/SAM2.png?v=20261022-2',
     SAM3: '../assets/emblems/SAM3.png?v=20261022-2',
-    SOL1: '../assets/emblems/SOL1.png?v=20261022-2'
+    SOL1: '../assets/emblems/SOL1.png?v=20261022-2',
+    SOL2: '../assets/emblems/SOL2.svg'
   };
 
   function resolveSubjectEmblem(subjectCode, candidate, fallback) {

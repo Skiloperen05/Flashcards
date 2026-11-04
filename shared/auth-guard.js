@@ -21,7 +21,7 @@
     }
 
     var path = window.location.pathname;
-    var match = path.match(/^(.*?)(?:ret14|sol1|sam2|sam3|mat10|met2|met3|sam1a|met1|kom1|ret1a|bed1|flashcards|subject|user)\//);
+    var match = path.match(/^(.*?)(?:ret14|sol1|sol2|sam2|sam3|mat10|met2|met3|sam1a|met1|kom1|ret1a|bed1|flashcards|subject|user)\//);
     return match ? match[1] : path.replace(/[^/]*$/, '');
   }
 
@@ -166,7 +166,7 @@
   function loadSubjectAccess(callback) {
     addScript('haugnes-first-semester-js', rootRelative('shared/first-semester-content.js?v=20261020-cleanup'), () => {
       addScript('haugnes-learning-content-js', rootRelative('shared/learning-content.js?v=20261020-cleanup'), function () {
-        addScript('haugnes-subject-meta-js', rootRelative('shared/subject-meta.js?v=20261027-active-subjects'), function () {
+        addScript('haugnes-subject-meta-js', rootRelative('shared/subject-meta.js?v=20261104-sol2'), function () {
           addScript('haugnes-subject-access-js', rootRelative('shared/subject-access.js?v=20261027-archive-1'), function () {
             if (window.HaugnesSubjectAccess && typeof window.HaugnesSubjectAccess.enhanceCurrentPage === 'function') window.HaugnesSubjectAccess.enhanceCurrentPage();
             if (callback) callback();
@@ -258,7 +258,7 @@
   }
 
   function loadGlobalPolish() {
-    addScript('haugnes-subject-flashcards-js', rootRelative('shared/subject-flashcards.js?v=20261029-coso-fordypning'));
+    addScript('haugnes-subject-flashcards-js', rootRelative('shared/subject-flashcards.js?v=20261104-sol2'));
     addStylesheet('haugnes-mobile-css', rootRelative('shared/haugnes-mobile.css'));
     addScript('haugnes-mobile-bottom-nav-js', rootRelative('shared/mobile-bottom-nav.js'));
     addScript('haugnes-user-settings-js', rootRelative('shared/user-settings.js'), function () {
@@ -293,20 +293,20 @@
   }
 
   function loadSubjectsStudio() {
-    addScript('haugnes-subjects-studio-js', rootRelative('shared/subjects-studio.js?v=20261028-package-add'), function () {
+    addScript('haugnes-subjects-studio-js', rootRelative('shared/subjects-studio.js?v=20261104-sol2'), function () {
       if (window.SubjectsStudio && typeof window.SubjectsStudio.migrateLegacyIfNeeded === 'function') {
         window.SubjectsStudio.migrateLegacyIfNeeded();
       }
-      if (/\/(met3|sam2|sam3|sol1|ret14|bed1|ret1a|met1|sam1a|kom1)\/(?:index\.html)?$/i.test(window.location.pathname)) {
+      if (/\/(met3|sam2|sam3|sol1|sol2|ret14|bed1|ret1a|met1|sam1a|kom1)\/(?:index\.html)?$/i.test(window.location.pathname)) {
         addScript('haugnes-subject-layout-js', rootRelative('shared/subject-studio-layout.js?v=20261028-canvas'), function () {
-          addScript('haugnes-studio-live-js', rootRelative('shared/subject-studio-live.js?v=20261028-canvas'));
+          addScript('haugnes-studio-live-js', rootRelative('shared/subject-studio-live.js?v=20261104-sol2'));
         });
       }
     });
   }
 
   function loadSubjectGate() {
-    addScript('haugnes-subject-gate-js', rootRelative('shared/subject-gate.js'), function () {
+    addScript('haugnes-subject-gate-js', rootRelative('shared/subject-gate.js?v=20261104-sol2'), function () {
       if (window.HaugnesSubjectGate && typeof window.HaugnesSubjectGate.gate === 'function') window.HaugnesSubjectGate.gate();
     });
   }

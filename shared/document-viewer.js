@@ -58,7 +58,7 @@
       if (result.error || !result.data) throw new Error('Dokumentet finnes ikke, eller du mangler tilgang til faget.');
       document.getElementById('title').textContent = result.data.title || 'Dokument';
       document.title = (result.data.title || 'Dokument') + ' | Haugnes Flashcards';
-      document.getElementById('back').href = '../subject/?id=' + encodeURIComponent(result.data.subject_code.toLowerCase());
+      document.getElementById('back').href = result.data.subject_code === 'SOL2' ? '../sol2/' : '../subject/?id=' + encodeURIComponent(result.data.subject_code.toLowerCase());
       document.getElementById('back').textContent = 'Til ' + result.data.subject_code;
       download.disabled = false;
       if (params.get('download') === '1') { await startDownload(); return; }

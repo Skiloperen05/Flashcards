@@ -748,7 +748,7 @@ button,input,select,textarea{font-family:inherit}
 
   // ----------- Selection & editor rendering -----------
   var firstSemester = ['BED1', 'RET1A', 'MET1', 'SAM1A', 'KOM1'];
-  var dedicated = ['MET3', 'SAM2', 'SAM3', 'SOL1', 'RET14'];
+  var dedicated = ['MET3', 'SAM2', 'SAM3', 'SOL1', 'SOL2', 'RET14'];
   function subjectRoute(s) {
     var id = s.subject_code.toLowerCase();
     return firstSemester.concat(dedicated).indexOf(s.subject_code) !== -1 ? '../' + id + '/' : '../subject/?id=' + encodeURIComponent(id);

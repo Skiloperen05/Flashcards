@@ -1,7 +1,7 @@
 (function (window, document) {
   'use strict';
   // Dedicated home pages keep their authored material; Studio adds real, editable content alongside it.
-  var match = window.location.pathname.match(/\/(met3|sam2|sam3|sol1|ret14|bed1|ret1a|met1|sam1a|kom1)\/(?:index\.html)?$/i);
+  var match = window.location.pathname.match(/\/(met3|sam2|sam3|sol1|sol2|ret14|bed1|ret1a|met1|sam1a|kom1)\/(?:index\.html)?$/i);
   if (!match || window.HaugnesStudioLive) return;
   var subjectCode = match[1].toUpperCase();
   var current = null, generation = 0, request = 0;
@@ -87,7 +87,8 @@
     for (var entry of [['memo', 'notes', 'Forelesningsnotater'], ['answer', 'answers', 'Eksamensdokumenter'], ['task', 'tasks', 'Oppgavebank']]) {
       var files = (full.files || {})[entry[0]] || [];
       if (vis[entry[1]] === false || !files.length) continue;
-      var list = section('studio-' + entry[1], entry[2]);
+      var title = subjectCode === 'SOL2' ? (entry[1] === 'notes' ? 'Dokumenter til papir og Word' : entry[1] === 'tasks' ? 'Treningshefter med løsningsforslag' : entry[2]) : entry[2];
+      var list = section('studio-' + entry[1], title);
       var urls = await Promise.all(files.map(function (file) { return window.SubjectsStudio.signedUrl(file); }));
       files.forEach(function (file, index) { list.appendChild(documentCard(file, entry[0], urls[index])); });
     }

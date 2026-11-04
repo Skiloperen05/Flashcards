@@ -11,7 +11,7 @@
   var syncedUser = '';
   var syncStatus = '';
   var EXPLICIT_EMPTY_KEY = 'hf_enabled_subjects_explicit_empty';
-  var DEFAULT_CODES = ['RET14', 'SOL1', 'SAM2', 'SAM3', 'MET2', 'MET3', 'MAT10', 'SAM1A', 'MET1', 'KOM1', 'RET1A', 'BED1'];
+  var DEFAULT_CODES = ['RET14', 'SOL1', 'SOL2', 'SAM2', 'SAM3', 'MET2', 'MET3', 'MAT10', 'SAM1A', 'MET1', 'KOM1', 'RET1A', 'BED1'];
   var FALLBACK_CATALOG = [
     { code: 'MET3', name: 'Databehandling for økonomer', accent: '#15803d', icon: 'ƒ', emblem: '../assets/emblems/MET3.png?v=20261022-2' },
     { code: 'RET14', name: 'Skatterett', accent: '#2f62ff', icon: '⚖️', emblem: '../assets/emblems/RET14.png?v=20261022-2' },

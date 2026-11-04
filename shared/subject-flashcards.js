@@ -2,7 +2,7 @@
   'use strict';
   if (window.HaugnesSubjectFlashcards) return;
   var match = window.location.pathname.match(
-    /\/(ret14|sol1|sam2|sam3|met2|met3|mat10|sam1a|met1|ret1a|bed1|subject)\/(?:index\.html)?$/i,
+    /\/(ret14|sol1|sol2|sam2|sam3|met2|met3|mat10|sam1a|met1|ret1a|bed1|subject)\/(?:index\.html)?$/i,
   );
   if (!match) return;
   var params = new URLSearchParams(window.location.search);
@@ -42,7 +42,7 @@
     if (window[global]) return Promise.resolve();
     return new Promise(function (resolve, reject) {
       var script = document.createElement('script');
-      script.src = asset('shared/' + file + '.js?v=20261029-coso-fordypning');
+      script.src = asset('shared/' + file + '.js?v=20261104-sol2');
       script.onload = resolve;
       script.onerror = reject;
       document.head.appendChild(script);
@@ -664,6 +664,7 @@
     ['flashcard-store', 'HaugnesFlashcardStore'],
   ];
   if (subject === 'rrr11') files.splice(4, 0, ['rrr11-coso-study', 'HaugnesCosoStudy'], ['rrr11-study', 'HaugnesRrr11Study']);
+  if (subject === 'sol2') files.splice(4, 0, ['sol2-study', 'HaugnesSol2Study']);
   if (subject === 'sam3') files.splice(4, 0, ['sam3-flashcard-catalog', 'HaugnesSam3Flashcards']);
   var ready = files.reduce(function (chain, item) {
     return chain.then(function () {
