@@ -3,6 +3,10 @@ window.HaugnesSol2Study = [
   {
     "id": "sol2-tema-1",
     "title": "Kundeatferd",
+    "collectionId": "eksamenstemaer",
+    "collectionTitle": "Eksamensrettede temadekk",
+    "collectionOrder": 1,
+    "collectionDescription": "De tidligere ni temadekkene · 90 åpne kort og 54 quizspørsmål.",
     "description": "10 åpne kort og 6 quizspørsmål med forklaring og kilde.",
     "cards": [
       {
@@ -204,6 +208,10 @@ window.HaugnesSol2Study = [
   {
     "id": "sol2-tema-2",
     "title": "MODE og nudging",
+    "collectionId": "eksamenstemaer",
+    "collectionTitle": "Eksamensrettede temadekk",
+    "collectionOrder": 1,
+    "collectionDescription": "De tidligere ni temadekkene · 90 åpne kort og 54 quizspørsmål.",
     "description": "10 åpne kort og 6 quizspørsmål med forklaring og kilde.",
     "cards": [
       {
@@ -405,6 +413,10 @@ window.HaugnesSol2Study = [
   {
     "id": "sol2-tema-3",
     "title": "IN og nettverk",
+    "collectionId": "eksamenstemaer",
+    "collectionTitle": "Eksamensrettede temadekk",
+    "collectionOrder": 1,
+    "collectionDescription": "De tidligere ni temadekkene · 90 åpne kort og 54 quizspørsmål.",
     "description": "10 åpne kort og 6 quizspørsmål med forklaring og kilde.",
     "cards": [
       {
@@ -606,6 +618,10 @@ window.HaugnesSol2Study = [
   {
     "id": "sol2-tema-4",
     "title": "Markedsinnsikt",
+    "collectionId": "eksamenstemaer",
+    "collectionTitle": "Eksamensrettede temadekk",
+    "collectionOrder": 1,
+    "collectionDescription": "De tidligere ni temadekkene · 90 åpne kort og 54 quizspørsmål.",
     "description": "10 åpne kort og 6 quizspørsmål med forklaring og kilde.",
     "cards": [
       {
@@ -807,6 +823,10 @@ window.HaugnesSol2Study = [
   {
     "id": "sol2-tema-5",
     "title": "Pris",
+    "collectionId": "eksamenstemaer",
+    "collectionTitle": "Eksamensrettede temadekk",
+    "collectionOrder": 1,
+    "collectionDescription": "De tidligere ni temadekkene · 90 åpne kort og 54 quizspørsmål.",
     "description": "10 åpne kort og 6 quizspørsmål med forklaring og kilde.",
     "cards": [
       {
@@ -1008,6 +1028,10 @@ window.HaugnesSol2Study = [
   {
     "id": "sol2-tema-6",
     "title": "Verdikjeder",
+    "collectionId": "eksamenstemaer",
+    "collectionTitle": "Eksamensrettede temadekk",
+    "collectionOrder": 1,
+    "collectionDescription": "De tidligere ni temadekkene · 90 åpne kort og 54 quizspørsmål.",
     "description": "10 åpne kort og 6 quizspørsmål med forklaring og kilde.",
     "cards": [
       {
@@ -1209,6 +1233,10 @@ window.HaugnesSol2Study = [
   {
     "id": "sol2-tema-7",
     "title": "Kommunikasjon",
+    "collectionId": "eksamenstemaer",
+    "collectionTitle": "Eksamensrettede temadekk",
+    "collectionOrder": 1,
+    "collectionDescription": "De tidligere ni temadekkene · 90 åpne kort og 54 quizspørsmål.",
     "description": "10 åpne kort og 6 quizspørsmål med forklaring og kilde.",
     "cards": [
       {
@@ -1410,6 +1438,10 @@ window.HaugnesSol2Study = [
   {
     "id": "sol2-tema-8",
     "title": "Etikk og ansvar",
+    "collectionId": "eksamenstemaer",
+    "collectionTitle": "Eksamensrettede temadekk",
+    "collectionOrder": 1,
+    "collectionDescription": "De tidligere ni temadekkene · 90 åpne kort og 54 quizspørsmål.",
     "description": "10 åpne kort og 6 quizspørsmål med forklaring og kilde.",
     "cards": [
       {
@@ -1611,6 +1643,10 @@ window.HaugnesSol2Study = [
   {
     "id": "sol2-tema-9",
     "title": "Innovasjon og bærekraft",
+    "collectionId": "eksamenstemaer",
+    "collectionTitle": "Eksamensrettede temadekk",
+    "collectionOrder": 1,
+    "collectionDescription": "De tidligere ni temadekkene · 90 åpne kort og 54 quizspørsmål.",
     "description": "10 åpne kort og 6 quizspørsmål med forklaring og kilde.",
     "cards": [
       {

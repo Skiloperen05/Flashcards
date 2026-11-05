@@ -29,9 +29,9 @@
     withCategory({
       id: 'sol2', code: 'SOL2', name: 'Markedsføring', icon: '◎',
       emblem: '../assets/emblems/SOL2.svg', accent: '#7c5bca', status: 'active',
-      statusText: 'Klar', progress: 0, decks: '9', cards: '144', tools: '5',
+      statusText: 'Klar', progress: 0, decks: '26', cards: '248', tools: '5',
       path: '../sol2/', flashcards: '../flashcards/?subject=sol2',
-      description: 'MODE, IN, posisjonering og nettverk. 90 åpne kort, 54 quizspørsmål og eksamensrettet caseøving.'
+      description: '17 kapitteldekk og 9 eksamensrettede temadekk. 194 åpne kort, 54 quizspørsmål og caseøving.'
     }, 'semester3', 20),
     withCategory({
       id: 'met3',

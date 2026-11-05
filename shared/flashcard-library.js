@@ -6,7 +6,7 @@ var SOL1_DECKS = [{"id":"deck_sol1_begreper_temabasert","title":"Begreper (temab
   function decksFor(id, custom) {
     var decks = id === 'ret14' ? RET14_DECKS.slice() : id === 'subj_sol1' || id === 'sol1' ? SOL1_DECKS.slice() : [];
     if (id === 'rrr11') decks = decks.concat(window.HaugnesCosoStudy || [], window.HaugnesRrr11Study || []);
-    if (id === 'sol2') decks = decks.concat(window.HaugnesSol2Study || []);
+    if (id === 'sol2') decks = decks.concat(window.HaugnesSol2Chapters || [], window.HaugnesSol2Study || []);
     if (id === 'sam3') decks = decks.concat(window.HaugnesSam3Flashcards || []);
     if (window.HaugnesStudyData) decks = decks.concat(window.HaugnesStudyData.decksFor(id));
     return decks.concat((custom && custom.decks && custom.decks[id]) || []);
@@ -20,5 +20,23 @@ var SOL1_DECKS = [{"id":"deck_sol1_begreper_temabasert","title":"Begreper (temab
       }) };
     });
   }
-  window.HaugnesFlashcardLibrary = { decksFor: decksFor, quizDecksFor: quizDecksFor };
+  function collectionsFor(id, custom) {
+    var all = decksFor(id, custom);
+    if (!all.some(function (deck) { return deck.collectionId; })) return [];
+    var groups = [];
+    all.forEach(function (deck) {
+      var key = deck.collectionId || 'andre-dekk';
+      var group = groups.find(function (item) { return item.id === key; });
+      if (!group) {
+        group = { id: key, title: deck.collectionTitle || 'Andre dekk', description: deck.collectionDescription || 'Andre publiserte og importerte dekk.', order: deck.collectionOrder == null ? 99 : deck.collectionOrder, decks: [] };
+        groups.push(group);
+      }
+      group.decks.push(deck);
+    });
+    if (custom && custom.quizDecks && custom.quizDecks[id] && custom.quizDecks[id].length && !groups.some(function (group) { return group.id === 'andre-dekk'; })) {
+      groups.push({ id: 'andre-dekk', title: 'Andre dekk', description: 'Egne publiserte og importerte quizzer.', order: 99, decks: [] });
+    }
+    return groups.sort(function (a, b) { return a.order - b.order; });
+  }
+  window.HaugnesFlashcardLibrary = { decksFor: decksFor, quizDecksFor: quizDecksFor, collectionsFor: collectionsFor };
 })(window);

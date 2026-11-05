@@ -86,6 +86,9 @@
   $('sol2Decks').innerHTML = window.HaugnesSol2Study.map(function (deck, i) {
     return '<a class="sol2-deck-link" href="../flashcards/?subject=sol2&deck=' + esc(deck.id) + '"><span>' + String(i + 1).padStart(2, '0') + '</span><span><strong>' + esc(deck.title) + '</strong><small>10 åpne kort · 6 quizspørsmål</small></span><span aria-hidden="true">→</span></a>';
   }).join('');
+  $('sol2ChapterDecks').innerHTML = (window.HaugnesSol2Chapters || []).map(function (deck) {
+    return '<a class="sol2-deck-link" href="../flashcards/?subject=sol2&deck=' + esc(deck.id) + '"><span aria-hidden="true">▱</span><span><strong>' + esc(deck.title) + '</strong><small>' + deck.cards.length + ' spørsmål · forslag til svar</small></span><span aria-hidden="true">→</span></a>';
+  }).join('');
 
   var pageLinks = Array.from(document.querySelectorAll('.sol2-jumps a'));
   function activeSection(id) {

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Alle flashcards — Haugnes Flashcards</title>
 <link rel="icon" type="image/png" href="../assets/Flashcardslogo.png">
-<link rel="stylesheet" href="../shared/flashcard-study-options.css">
+<link rel="stylesheet" href="../shared/flashcard-study-options.css?v=20261105-kapittel">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
@@ -261,6 +261,7 @@ body{font-family:'Lora',Georgia,'Times New Roman',serif;background:var(--bg);col
 </div>
 
 <div id="view-decks" class="view">
+  <section class="fc-collections" id="flashcardCollections" aria-label="Velg mappe" hidden></section>
   <div class="subject-tabs">
     <button class="subject-tab active" id="tabFlashcards" onclick="switchSubjectTab('flashcards')">Flashcards</button>
     <button class="subject-tab" id="tabQuiz" onclick="switchSubjectTab('quiz')">Quiz</button>
@@ -424,7 +425,7 @@ body{font-family:'Lora',Georgia,'Times New Roman',serif;background:var(--bg);col
 
 <div class="toast" id="toast"></div>
 
-<script src="../shared/subject-meta.js?v=20261104-sol2"></script>
+<script src="../shared/subject-meta.js?v=20261105-kapittel"></script>
 <script src="../shared/learning-content.js?v=20261020-cleanup"></script>
 <script src="../shared/haugnes-study-data.js?v=20261020-cleanup"></script>
 <script src="../shared/flashcard-study-session.js?v=20261018-coso"></script>
@@ -432,10 +433,11 @@ body{font-family:'Lora',Georgia,'Times New Roman',serif;background:var(--bg);col
 <script src="../shared/sam3-flashcard-catalog.js"></script>
 <script src="../shared/rrr11-coso-study.js?v=20261018-coso"></script>
 <script src="../shared/rrr11-study.js?v=20261029-coso-fordypning"></script>
-<script src="../shared/sol2-study.js?v=20261104-sol2"></script>
-<script src="../shared/flashcard-library.js?v=20261104-sol2"></script>
+<script src="../shared/sol2-study.js?v=20261105-kapittel"></script>
+<script src="../shared/sol2-kapittel-study.js?v=20261105-kapittel"></script>
+<script src="../shared/flashcard-library.js?v=20261105-kapittel"></script>
 <script src="../shared/flashcard-store.js"></script>
-<script src="../shared/flashcard-study-options.js?v=20261018-coso"></script>
+<script src="../shared/flashcard-study-options.js?v=20261105-kapittel"></script>
 <script src="../shared/haugnes-flashcards-structure.js" defer></script>
 <script src="../shared/flashcards-library-fallback.js?v=20261020-cleanup" defer></script>
 <script>
@@ -546,6 +548,29 @@ function getAllSubjects() {
 
 function getDecksForSubject(id) {
   return HaugnesFlashcardLibrary.decksFor(id, CUSTOM_DATA);
+}
+
+var selectedCollections = {};
+function activeDeckCollection() {
+  var groups = HaugnesFlashcardLibrary.collectionsFor(currentSubjectId, CUSTOM_DATA);
+  return groups.find(function(group) { return group.id === selectedCollections[currentSubjectId]; }) || groups[0];
+}
+function renderCollectionPicker() {
+  var host = document.getElementById('flashcardCollections');
+  var groups = HaugnesFlashcardLibrary.collectionsFor(currentSubjectId, CUSTOM_DATA);
+  var active = activeDeckCollection();
+  host.hidden = !groups.length;
+  if (!active) { host.innerHTML = ''; return; }
+  selectedCollections[currentSubjectId] = active.id;
+  host.innerHTML = '<span class="fc-eyebrow">Velg mappe</span><div class="fc-folder-grid">' + groups.map(function(group) {
+    return '<button type="button" data-collection="' + escAttr(group.id) + '" aria-pressed="' + (active.id === group.id) + '"><span aria-hidden="true">▱</span><b>' + esc(group.title) + '</b><small>' + group.decks.length + ' dekk · ' + group.decks.reduce(function(sum, deck) { return sum + deck.cards.length; }, 0) + ' kort</small></button>';
+  }).join('') + '</div><p>' + esc(active.description) + '</p>';
+  host.querySelectorAll('[data-collection]').forEach(function(button) {
+    button.onclick = function() {
+      selectedCollections[currentSubjectId] = button.dataset.collection;
+      renderDecks(); renderQuizDecks(); switchSubjectTab('flashcards');
+    };
+  });
 }
 
 function markUnsaved() {
@@ -766,7 +791,9 @@ function subjectCardHtml(subj) {
 
 // ==================== RENDER DECKS ====================
 function renderDecks() {
-  var decks = getDecksForSubject(currentSubjectId);
+  renderCollectionPicker();
+  var active = activeDeckCollection();
+  var decks = active ? active.decks : getDecksForSubject(currentSubjectId);
   var stats = getStats();
   HaugnesFlashcardProgress.render(decks, stats);
   var el = document.getElementById("deckList");
@@ -805,7 +832,7 @@ function renderDecks() {
       startDeck(deckId, options.filter, options);
     });
   });
-  HaugnesStudyOptions.render(decks);
+  HaugnesStudyOptions.render(decks, active && active.id);
 }
 
 // ==================== STUDY ====================
@@ -907,6 +934,7 @@ function renderCard() {
   inner.classList.remove("fade-in"); void inner.offsetWidth; inner.classList.add("fade-in");
   document.getElementById("cardFront").textContent = card.q;
   document.getElementById("cardBack").textContent = card.a + (card.explanation ? "\n\nForklaring: " + card.explanation : "");
+  document.querySelector('.label-a').textContent = card.answerLabel || 'Svar';
   // Show tag badge if available
   var tagEl = document.getElementById("cardTagBadge");
   if (card.tag) { tagEl.textContent = card.tag + (card.difficulty ? ' · ' + (HaugnesStudyOptions.levels[card.difficulty] || card.difficulty) : ''); tagEl.style.display = ""; }
@@ -1371,10 +1399,15 @@ function getQuizDecksForSubject(subjId) {
 
 function renderQuizDecks() {
   var decks = getQuizDecksForSubject(currentSubjectId);
+  var active = activeDeckCollection();
+  if (active) decks = decks.filter(function(deck) {
+    return active.decks.some(function(source) { return source.id + '-quiz' === deck.id; }) ||
+      (active.id === 'andre-dekk' && !HaugnesFlashcardLibrary.quizDecksFor(currentSubjectId).some(function(source) { return source.id === deck.id; }));
+  });
   var el = document.getElementById("quizDeckList");
   var html = "";
   if (decks.length === 0) {
-    html = '<p style="color:var(--muted);font-size:13px;padding:20px 0;text-align:center">Ingen quiz-deck ennå. Opprett et nedenfor!</p>';
+    html = '<p style="color:var(--muted);font-size:13px;padding:20px 0;text-align:center">' + (active && active.id === 'kapittelsporsmal' ? 'Denne mappen har åpne flashcards. Quizene ligger i «Eksamensrettede temadekk».' : 'Ingen quiz-deck ennå. Opprett et nedenfor!') + '</p>';
   }
   decks.forEach(function(deck) {
     html += '<div class="quiz-deck-item fade-in" data-quiz-id="' + escAttr(deck.id) + '">';
@@ -1719,6 +1752,10 @@ function _launchApp() {
     if (!match && window.HaugnesSubjects) match = window.HaugnesSubjects.findById(subjectParam);
     if (match) {
       currentSubjectId = match.id;
+      var groups = HaugnesFlashcardLibrary.collectionsFor(currentSubjectId, CUSTOM_DATA);
+      var linkedGroup = groups.find(function(group) { return group.decks.some(function(deck) { return deck.id === params.get('deck'); }); });
+      if (!linkedGroup && params.get('mode') === 'quiz') linkedGroup = groups.find(function(group) { return group.decks.some(function(deck) { return deck.cards.some(function(card) { return !!card.quiz; }); }); });
+      if (linkedGroup) selectedCollections[currentSubjectId] = linkedGroup.id;
       showView('decks');
       if (params.get('deck')) startDeck(params.get('deck'));
       if (params.get('mode') === 'quiz') switchSubjectTab('quiz');

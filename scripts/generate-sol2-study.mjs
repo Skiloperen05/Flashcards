@@ -32,7 +32,7 @@ const decks = topics.map((topic, index) => {
     for (const field of ['q', 'a', 'source']) assert.ok(card[field].trim());
   }
   // Preserve the source order: the shared Leitner store uses deck and source index.
-  return { id, title: topic, description: '10 åpne kort og 6 quizspørsmål med forklaring og kilde.', cards: [...cards, ...questions] };
+  return { id, title: topic, collectionId: 'eksamenstemaer', collectionTitle: 'Eksamensrettede temadekk', collectionOrder: 1, collectionDescription: 'De tidligere ni temadekkene · 90 åpne kort og 54 quizspørsmål.', description: '10 åpne kort og 6 quizspørsmål med forklaring og kilde.', cards: [...cards, ...questions] };
 });
 const outputs = [
   ['shared/sol2-study.js', 'window.HaugnesSol2Study = ' + JSON.stringify(decks, null, 2) + ';\n'],

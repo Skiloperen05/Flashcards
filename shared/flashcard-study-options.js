@@ -87,11 +87,13 @@
     });
   }
 
-  function render(decks) {
+  function render(decks, collectionId) {
     var host = document.getElementById('studyOptions');
-    if (subject === window.currentSubjectId) read();
+    var context = window.currentSubjectId + '|' + (collectionId || '');
+    if (subject === context) read();
     else {
-      subject = window.currentSubjectId;
+      if (subject !== null) read();
+      subject = context;
       selected = decks
         .filter(function (deck) {
           return deck.cards.length;

@@ -11,13 +11,14 @@
   <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../shared/haugnes-theme.css">
   <link rel="stylesheet" href="../shared/haugnes-subject.css">
-  <link rel="stylesheet" href="sol2.css?v=20261104-polish">
+  <link rel="stylesheet" href="sol2.css?v=20261105-kapittel">
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-  <script src="../shared/auth-guard.js?v=20261104-polish"></script>
+  <script src="../shared/auth-guard.js?v=20261105-kapittel"></script>
   <script>window.HAUGNES_SUBJECT_ID='sol2'; AuthGuard.requireAuth();</script>
-  <script src="../shared/sol2-study.js?v=20261104-polish"></script>
-  <script src="material.js?v=20261104-polish"></script>
-  <script src="sol2.js?v=20261104-polish" defer></script>
+  <script src="../shared/sol2-study.js?v=20261105-kapittel"></script>
+  <script src="../shared/sol2-kapittel-study.js?v=20261105-kapittel"></script>
+  <script src="material.js?v=20261105-kapittel"></script>
+  <script src="sol2.js?v=20261105-kapittel" defer></script>
 </head>
 <body class="haugnes-app sol2-page">
   <a class="sol2-skip" href="#oving">Hopp til faginnholdet</a>
@@ -36,8 +37,8 @@
       </div>
       <aside class="hf-panel sol2-course-panel" aria-label="Innhold i fagpakken"><div class="hf-panel-inner">
         <span class="sol2-eyebrow">Din fagpakke</span>
-        <dl class="sol2-course-facts"><div><dt>Åpne kort</dt><dd>90</dd></div><div><dt>Quizspørsmål</dt><dd>54</dd></div><div><dt>Øvingssett</dt><dd>3</dd></div></dl>
-        <p>9 temaer · 12 minicaser · AURA-forslag</p>
+        <dl class="sol2-course-facts"><div><dt>Åpne kort</dt><dd>194</dd></div><div><dt>Quizspørsmål</dt><dd>54</dd></div><div><dt>Øvingssett</dt><dd>3</dd></div></dl>
+        <p>17 kapitteldekk · 9 temadekk · 12 minicaser</p>
       </div></aside>
     </div>
     <nav class="hf-tabbar sol2-jumps" data-studio-static-nav aria-label="Innhold i SOL2"><a class="active" href="#oving" aria-current="location">Oversikt</a><a href="#modeller">Kompendium</a><a href="#flashcards">Flashcards og quiz</a><a href="#caseverksted">Caseoppgaver</a><a href="#nettverk">Nettverksøving</a><a href="#papir">Papir og dokumenter</a></nav>
@@ -51,7 +52,10 @@
         <a class="hf-tool-card" style="--accent:#20b97a" href="#nettverk"><div class="hf-tool-top"><span class="hf-tool-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 12-6-6m6 6 6-6m-6 6-6 6m6-6 6 6"/><circle cx="12" cy="12" r="3"/><circle cx="4" cy="4" r="2"/><circle cx="20" cy="4" r="2"/><circle cx="4" cy="20" r="2"/><circle cx="20" cy="20" r="2"/></svg></span><span class="hf-status">Tegneøving</span></div><div class="hf-tool-body"><h3>Assosiasjoner og idealnettverk</h3><p>Tegn primære og sekundære assosiasjoner, marker POP og POD og ta figuren med til Word.</p><div class="hf-tool-foot"><span>Tegn et nettverk →</span><span>PNG-eksport</span></div></div></a>
         <a class="hf-tool-card" style="--accent:#7c5bca" href="#papir"><div class="hf-tool-top"><span class="hf-tool-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h8l4 4v14H7zM15 3v5h4M3 7v13m8-8h4m-4 4h4"/></svg></span><span class="hf-status">Papirhjelpemidler</span></div><div class="hf-tool-body"><h3>Dokumenter og arbeidsark</h3><p>Samle kompendium, hurtigoppslag, treningshefte og maler før eksamen.</p><div class="hf-tool-foot"><span>Finn hjelpemidlene →</span><span>PDF og Word</span></div></div></a>
       </div>
-      <details class="sol2-deck-picker"><summary><span>Se de ni temadekkene</span><small>10 åpne kort + 6 quizspørsmål per tema</small></summary><div class="sol2-deck-list" id="sol2Decks"></div></details>
+      <div class="sol2-deck-folders">
+        <details class="sol2-deck-picker"><summary><span>Kapittelspørsmål</span><small>Ny samling · 17 dekk · 104 kort</small></summary><p class="sol2-folder-note">Spørsmålene fra notatene dine, med faglig gjennomgåtte forslag til svar. Ett dekk per vedlagte kapittel. Dette er øvingssvar, ikke en offisiell fasit.</p><div class="sol2-deck-list" id="sol2ChapterDecks"></div></details>
+        <details class="sol2-deck-picker"><summary><span>Eksamensrettede temadekk</span><small>Tidligere samling · 9 dekk · 144 kort</small></summary><p class="sol2-folder-note">10 åpne kort og 6 quizspørsmål per tema. Den eksisterende fremgangen din følger de samme kortene.</p><div class="sol2-deck-list" id="sol2Decks"></div></details>
+      </div>
     </section>
     <section class="sol2-section" id="modeller" aria-labelledby="modelHeading">
       <div class="hf-section-head"><div><span class="sol2-eyebrow">01 · Forstå og anvend</span><h2 class="hf-section-title" id="modelHeading">Kompendium og modelloppslag</h2></div><p class="hf-section-copy">Fra MODE og IN til pris, kommunikasjon og ansvar. Kildehenvisningene følger teksten.</p></div>

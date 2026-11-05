@@ -258,7 +258,7 @@
   }
 
   function loadGlobalPolish() {
-    addScript('haugnes-subject-flashcards-js', rootRelative('shared/subject-flashcards.js?v=20261104-sol2'));
+    addScript('haugnes-subject-flashcards-js', rootRelative('shared/subject-flashcards.js?v=20261105-kapittel'));
     addStylesheet('haugnes-mobile-css', rootRelative('shared/haugnes-mobile.css'));
     addScript('haugnes-mobile-bottom-nav-js', rootRelative('shared/mobile-bottom-nav.js?v=20261104-polish'));
     addScript('haugnes-user-settings-js', rootRelative('shared/user-settings.js'), function () {

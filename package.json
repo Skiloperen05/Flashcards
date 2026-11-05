@@ -23,8 +23,8 @@
     "check:content": "node scripts/content-cleanup-test.mjs && node scripts/subject-studio-test.mjs && node scripts/subject-ordering-test.mjs && node scripts/subject-canvas-test.mjs",
     "check:subjects": "node scripts/active-subjects-test.mjs",
     "check:archive": "node scripts/answer-archive-test.mjs",
-    "sol2:generate": "node scripts/generate-sol2-study.mjs",
-    "check:sol2": "node scripts/generate-sol2-study.mjs --check && node scripts/sol2-test.mjs"
+    "sol2:generate": "node scripts/generate-sol2-study.mjs && node scripts/generate-sol2-chapters.mjs",
+    "check:sol2": "node scripts/generate-sol2-study.mjs --check && node scripts/generate-sol2-chapters.mjs --check && node scripts/sol2-test.mjs"
   },
   "devDependencies": {
     "@biomejs/biome": "2.4.16",

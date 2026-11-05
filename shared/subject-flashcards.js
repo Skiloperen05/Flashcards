@@ -14,6 +14,9 @@
   var code = subject.replace(/^subj_/, '').toUpperCase();
   var root,
     decks = [],
+    allDecks = [],
+    collections = [],
+    activeCollection = '',
     combined,
     cards = [],
     index = 0,
@@ -42,7 +45,7 @@
     if (window[global]) return Promise.resolve();
     return new Promise(function (resolve, reject) {
       var script = document.createElement('script');
-      script.src = asset('shared/' + file + '.js?v=20261104-sol2');
+      script.src = asset('shared/' + file + '.js?v=20261105-kapittel');
       script.onload = resolve;
       script.onerror = reject;
       document.head.appendChild(script);
@@ -225,6 +228,25 @@
     view('setup');
     root.scrollIntoView({ block: 'start', behavior: 'auto' });
   }
+  function renderDeckChoices() {
+    root.querySelector('[data-sfc-decks]').innerHTML = decks.map(function (d) {
+      return '<label><input type="checkbox" checked data-sfc-deck="' + esc(d.id) + '"><span><b>' + esc(d.title) + '</b><small>' + d.cards.length + ' kort' + (d.description ? ' · ' + esc(d.description) : '') + '</small></span></label>';
+    }).join('');
+  }
+  function chooseCollection(id) {
+    var group = collections.find(function (item) { return item.id === id; });
+    if (!group) return;
+    activeCollection = group.id;
+    decks = group.decks;
+    renderDeckChoices();
+    root.querySelectorAll('[data-sfc-collection]').forEach(function (button) {
+      button.setAttribute('aria-pressed', String(button.dataset.sfcCollection === activeCollection));
+    });
+    root.querySelector('[data-sfc-folder-name]').textContent = group.title;
+    root.querySelector('[data-sfc-folder-description]').textContent = group.description;
+    updateSummary();
+    updateSelection();
+  }
   function start(deckId, retryCards) {
     var ids = deckId ? [deckId] : selected;
     if (!retryCards) sessionMode = root.querySelector('[name="sfc-mode"]').value;
@@ -273,6 +295,7 @@
     root.querySelector('[data-sfc-question]').textContent = sessionMode === 'quiz' ? card.quiz.q : card.q;
     root.querySelector('[data-sfc-answer]').textContent =
       sessionMode === 'quiz' ? card.quiz.options[card.quiz.correct] : card.a;
+    root.querySelector('.sfc-answer-label').textContent = card.answerLabel || 'Svar';
     root.querySelector('[data-sfc-explanation]').textContent = card.explanation || '';
     root.querySelector('[data-sfc-explanation]').hidden = !card.explanation;
     root.querySelector('[data-sfc-source]').textContent = card.source || '';
@@ -417,8 +440,10 @@
     if (!root || root.hidden) return;
     if (deckId) {
       if (previousView === 'cards' && !finished && Object.keys(results).length) finish();
+      var group = collections.find(function (item) { return item.decks.some(function (deck) { return deck.id === deckId; }); });
+      if (group && group.id !== activeCollection) chooseCollection(group.id);
       if (
-        decks.some(function (deck) {
+        allDecks.some(function (deck) {
           return deck.id === deckId;
         })
       ) {
@@ -468,7 +493,7 @@
     if (meta && meta.code) code = meta.code;
     var css = document.createElement('link');
     css.rel = 'stylesheet';
-    css.href = asset('shared/subject-flashcards.css?v=20261018-coso');
+    css.href = asset('shared/subject-flashcards.css?v=20261105-kapittel');
     document.head.appendChild(css);
     root = document.createElement('section');
     root.id = 'flashcards';
@@ -488,9 +513,14 @@
         <span data-sfc-entry-meta></span><button class="sfc-primary" type="button" data-sfc-open>Velg økt <span aria-hidden="true">→</span></button>
       </div>
       <div data-sfc-view="setup" hidden>
+        <div class="sfc-collections" data-sfc-collections hidden>
+          <span class="sfc-eyebrow">Velg mappe</span>
+          <div class="sfc-folder-grid" data-sfc-folders></div>
+          <p class="sfc-folder-description" data-sfc-folder-description></p>
+        </div>
         <div class="sfc-setup-layout">
           <details class="sfc-deck-picker" open>
-            <summary><span>01 · Velg dekk</span><small data-sfc-deck-count></small></summary>
+            <summary><span data-sfc-folder-name>01 · Velg dekk</span><small data-sfc-deck-count></small></summary>
             <div class="sfc-select-actions"><button type="button" data-sfc-all>Velg alle</button><button type="button" data-sfc-none>Fjern valg</button></div>
             <div class="sfc-decks" data-sfc-decks></div>
           </details>
@@ -521,21 +551,14 @@
     else main.appendChild(root);
     if (root.parentElement === main && !main.classList.contains('semester-main')) root.classList.add('hf-shell');
     root.querySelector('[data-sfc-deck-count]').textContent = '· ' + decks.length + ' dekk';
-    root.querySelector('[data-sfc-decks]').innerHTML = decks
-      .map(function (d) {
-        return (
-          '<label><input type="checkbox" checked data-sfc-deck="' +
-          esc(d.id) +
-          '"><span><b>' +
-          esc(d.title) +
-          '</b><small>' +
-          d.cards.length +
-          ' kort' +
-          (d.description ? ' · ' + esc(d.description) : '') +
-          '</small></span></label>'
-        );
-      })
-      .join('');
+    renderDeckChoices();
+    if (collections.length) {
+      root.querySelector('[data-sfc-collections]').hidden = false;
+      root.querySelector('[data-sfc-folders]').innerHTML = collections.map(function (group) {
+        return '<button type="button" data-sfc-collection="' + esc(group.id) + '" aria-pressed="false"><span aria-hidden="true">▱</span><b>' + esc(group.title) + '</b><small>' + group.decks.length + ' dekk · ' + group.decks.reduce(function (sum, deck) { return sum + deck.cards.length; }, 0) + ' kort</small></button>';
+      }).join('');
+      chooseCollection(collections[0].id);
+    }
     if (subject === 'rrr11')
       root.insertAdjacentHTML('beforeend', '<a class="sfc-notes-link" href="#notater">↑ Til forelesningsnotatene</a>');
     root.querySelector('[data-sfc-open]').disabled = !decks.length;
@@ -559,6 +582,7 @@
     root.onclick = function (event) {
       var button = event.target.closest('button');
       if (!button) return;
+      if (button.hasAttribute('data-sfc-collection')) chooseCollection(button.dataset.sfcCollection);
       if (button.hasAttribute('data-sfc-open') || button.hasAttribute('data-sfc-back')) {
         if (previousView === 'cards' && Object.keys(results).length && !finished) finish();
         else setup();
@@ -664,7 +688,7 @@
     ['flashcard-store', 'HaugnesFlashcardStore'],
   ];
   if (subject === 'rrr11') files.splice(4, 0, ['rrr11-coso-study', 'HaugnesCosoStudy'], ['rrr11-study', 'HaugnesRrr11Study']);
-  if (subject === 'sol2') files.splice(4, 0, ['sol2-study', 'HaugnesSol2Study']);
+  if (subject === 'sol2') files.splice(4, 0, ['sol2-study', 'HaugnesSol2Study'], ['sol2-kapittel-study', 'HaugnesSol2Chapters']);
   if (subject === 'sam3') files.splice(4, 0, ['sam3-flashcard-catalog', 'HaugnesSam3Flashcards']);
   var ready = files.reduce(function (chain, item) {
     return chain.then(function () {
@@ -704,6 +728,8 @@
           } catch (e) {}
         }
         decks = window.HaugnesFlashcardLibrary.decksFor(subject, custom);
+        allDecks = decks;
+        collections = window.HaugnesFlashcardLibrary.collectionsFor(subject, custom).filter(function (group) { return group.decks.length; });
         mount();
       });
     })

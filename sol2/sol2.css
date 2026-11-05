@@ -147,3 +147,4 @@
  .sol2-print img,.sol2-print svg{max-width:100%;height:auto;break-inside:avoid}.sol2-print table{border-collapse:collapse;width:100%;font-size:9pt}.sol2-print td,.sol2-print th{border:1px solid #999;padding:6px;vertical-align:top;text-align:left}
  .sol2-print tr{break-inside:avoid}.sol2-print a{color:inherit;text-decoration:none}.sol2-print .writing-space{height:250px;border:1px solid #bbb}.sol2-print .sol2-table-wrap{overflow:visible}
 }
+.sol2-deck-folders{display:grid;gap:12px;margin-top:24px}.sol2-deck-folders .sol2-deck-picker{margin:0}.sol2-folder-note{color:var(--muted,#adbbcd);font-size:12px;line-height:1.8;padding:0 20px;max-width:850px}

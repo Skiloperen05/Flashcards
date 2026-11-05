@@ -1,0 +1,1452 @@
+{
+  "title": "SOL2 · Kapittelspørsmål",
+  "reviewedAt": "2026-11-05",
+  "sourceLabel": "Spørsmål og svar fra brukerens innlimte kapittelnotater, 4. november 2026",
+  "sourceSha256": "3b544b81a83abd758dfafd939055b40587df7cd32b16e3a9ba1184d40b8f72f5",
+  "answerLabel": "Forslag til svar",
+  "scope": "104 opprinnelige spørsmål, ett dekk per vedlagte kapittel. Svarene er faglig gjennomgått og presisert, ikke en offisiell fasit. Kapittel 1 og 7 er ikke med i vedlegget.",
+  "references": {
+    "gdpr": {
+      "title": "Datatilsynet: Behandlingsgrunnlag",
+      "url": "https://www.datatilsynet.no/rettigheter-og-plikter/virksomhetenes-plikter/om-behandlingsgrunnlag/"
+    },
+    "mfl": {
+      "title": "Markedsføringsloven",
+      "url": "https://lovdata.no/dokument/NL/lov/2009-01-09-2"
+    },
+    "varemerke": {
+      "title": "Varemerkeloven",
+      "url": "https://lovdata.no/dokument/NL/lov/2010-03-26-8"
+    },
+    "sarpreg": {
+      "title": "Patentstyret: Krav til varemerke",
+      "url": "https://www.patentstyret.no/varemerke/krav-til-varemerke"
+    },
+    "forveksling": {
+      "title": "Patentstyret: Forvekselbare merker",
+      "url": "https://www.patentstyret.no/varemerke/forvekselbare-merker"
+    },
+    "retusj": {
+      "title": "Forskrift om merking av retusjert reklame",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2022-06-17-1114"
+    },
+    "hv": {
+      "title": "Hunt & Vitell (2006): The General Theory of Marketing Ethics",
+      "url": "https://journals.sagepub.com/doi/10.1177/0276146706290923"
+    }
+  },
+  "chapters": [
+    {
+      "chapter": 2,
+      "title": "Kundeatferdsmodellen",
+      "cards": [
+        {
+          "number": 1,
+          "q": "Hva er de ulike fasene i kundeatferdsmodellen?",
+          "originalAnswer": "- Kundeatferdsmodellen er delt inn i tre ulike faser, med livet før kjøpet, selve kjøpet, og livet etter kjøpet. Selve modellen er med dette tredimensjonal, og ønsker å forklare hvorfor kunder oppfører seg som de gjør i de ulike fasene. Dette begrunnes med en system 1 eller system 2 tenkning, som modellen videre forklarer med at det kommer an på situasjonen den enkelte kunde er i.",
+          "id": "sol2-kap-02-q01",
+          "a": "Kundeatferdsmodellen skiller mellom livet før kjøpet, selve kjøpet og livet etter kjøpet. Før kjøpet oppstår behov, informasjon innhentes og alternativer vurderes. Under kjøpet velges og anskaffes et alternativ. Etter kjøpet bruker kunden produktet, skaper verdi og vurderer tilfredshet, gjenkjøp og omtale. Både automatiske og begrunnede responser kan forekomme i alle fasene. I en case: plasser problemet i riktig fase før du velger tiltak.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Kundeatferd Del2_oppdatert versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 2,
+          "q": "Hva er forskjellene mellom automatisk responsatferd og begrunnet responsatferd?",
+          "originalAnswer": "- Automatisk responsatferdi, også kjent som system 1 tenkning kjennetegnes med å være rask, reflektiv, og basert på heuristikker. Som regel er den veldig god, men kan medføre at man går i enkle logiske feller, som strider mot de enkle tommelfingrene man anvender. Begrunnet responsatferd også kalt system 2 tenkning omhandler en dypere tankeprosess, hvor man tar seg tid til å reflektere over alternativer, og kostnader. Denne prosessen er langt mer tankekrevende, og står derfor kun for en liten andel av beslutningene som tas hver dag. Forskjellene er altså at den ene er rask og responsiv, men mer åpen for enkle feil, er den andre analytisk og tung, men ser mer gjennom enkle logiske brister.",
+          "id": "sol2-kap-02-q02",
+          "a": "Automatisk responsatferd (system 1) er rask, intuitiv og lite anstrengende. Den bygger ofte på vaner, assosiasjoner og heuristikker. Begrunnet responsatferd (system 2) krever oppmerksomhet og bevisst vurdering av for eksempel alternativer, nytte og kostnader. System 1 fungerer ofte godt, men kan gi systematiske skjevheter. System 2 kan kontrollere intuisjonen, men er verken feilfri eller alltid aktiv. System 1 er automatisk/refleksiv, ikke reflekterende.",
+          "reviewNote": "Rettet «reflektiv» til automatisk/refleksiv, og presisert at system 2 ikke er feilfritt.",
+          "sources": [
+            "Forelesning: Kundeatferd Del2_oppdatert versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 3,
+          "q": "Hvordan påvirker kjøpets viktighet hvilken type responsatferd som aktiveres?",
+          "originalAnswer": "- Kjøpets viktighet påvirker hvilken responsatferd som aktiveres, ved at kunden legger mer i kjøpet. Dersom det er en beslutning som står kunden nær, vil hen ha en større interesse i at valget er riktig, og med dette tenke nøyere gjennom alternativer, kostnader og nytte. På denne måten har kunden aktivert system 2 tenkningen mer eller mindre ubevisst.",
+          "id": "sol2-kap-02-q03",
+          "a": "Når kjøpet har stor personlig betydning eller oppleves som risikofylt, øker motivasjonen til å vurdere alternativene grundig. Det gjør begrunnet respons mer sannsynlig. Viktighet alene er likevel ikke tilstrekkelig: kunden må også ha tid, kunnskap og kapasitet. Et viktig boligkjøp kan derfor innebære både nøye analyser og automatiske reaksjoner på visning. I MODE-perspektivet må både motivasjon og mulighet vurderes.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Kundeatferd Del2_oppdatert versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 4,
+          "q": "Hvordan påvirker kundenes tidspress, interesser og vaner hvilken type responsatferd som aktiveres?",
+          "originalAnswer": "- Alle de overnevnte faktorene er med på å påvirke kundens egen responsatferd. Dårlig tid, medfører at man ikke har tid til å aktivere system 2, og må basere seg på enkle heuristikker. Noe kunden er interessert i, vil logisk nok medføre en større tankemessig investering i kjøpet, og med dette aktivere system 2. Vaner vil lene mot en system 1 tenkning, fordi vaner her blir en enkel heuristikk, \"man tar det man er vandt til, fordi man vet det funker\".",
+          "id": "sol2-kap-02-q04",
+          "a": "Tidspress begrenser muligheten til grundig vurdering og øker ofte bruken av enkle signaler og vaner. Interesse øker gjerne motivasjonen og kunnskapen som kreves for begrunnet respons. Etablert vane gjør at et kjent valg kan utløses automatisk i en kjent situasjon. Faktorene virker sammen: en interessert kunde under sterkt tidspress kan fortsatt velge automatisk. Kartlegg derfor både personen og den konkrete kjøpssituasjonen.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Kundeatferd Del2_oppdatert versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 5,
+          "q": "Hvorfor er selvproduksjon så viktig for verdiskapning?",
+          "originalAnswer": "- Selvproduksjon er veldig viktig for verdiskapning, fordi at det er kunden som skal forbruke varen, dersom kunden ikke skjønner hvordan, det skal gjøres, vil ikke varens potensielle verdi fremkomme. Det er derfor helt sentralt at kunden klarer å anvende produktet på egenhånd. En iphone uten at kunden klarer å bruke noen apper, er bare en veldig dyr bit av aluminium og glass.",
+          "id": "sol2-kap-02-q05",
+          "a": "Kunden realiserer verdi gjennom å bruke produktet og kombinere det med egen tid, kunnskap og andre ressurser. Produktets egenskaper gir et verdipotensial; selvproduksjonen avgjør hvor mye som faktisk realiseres. En god telefon skaper lite appnytte hvis kunden ikke kan bruke appene. Markedsføreren kan styrke verdiskapingen gjennom opplæring, enkel bruk og støtte. Selvproduksjon må ikke forveksles med bare å montere eller produsere varen selv.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Kundeatferd Del2_oppdatert versjon"
+          ],
+          "references": []
+        }
+      ],
+      "id": "sol2-kap-02"
+    },
+    {
+      "chapter": 3,
+      "title": "Informasjonssøk og risiko",
+      "cards": [
+        {
+          "number": 1,
+          "q": "Hvordan påvirker informasjonsinnhenting usikkerhet og omvendt?",
+          "originalAnswer": "- Informasjonsinnhenting kan redusere graden av usikkerhet, fordi man får mer innsikt om produktet, men kan også dersom kunden ikke forstår informasjonen medføre økt grad av usikkerhet, fordi kunden innser at han ikke forstår hva han kjøper. På samme måte kan høy usikkerhet medføre at man har et større behov for å innhente informasjon om produktet, mens lav grad av usikkerhet kan medføre at kunden ikke ser behovet for å investere tid og penger i informasjonsinnhenting.",
+          "id": "sol2-kap-03-q01",
+          "a": "Usikkerhet kan motivere informasjonsinnhenting fordi kunden ønsker å redusere risikoen for et dårlig valg. Relevant og forståelig informasjon kan redusere usikkerheten. Samtidig kan nye opplysninger avdekke flere problemer, motstridende alternativer eller egen kunnskapsmangel og dermed øke den. Søk har også kostnader i tid og innsats. Kunden søker derfor ikke nødvendigvis mest mulig informasjon, men informasjon som oppleves nyttig i situasjonen.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Kundeatferd Del2_oppdatert versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 2,
+          "q": "Hvilke former for risiko og usikkerhet er forbundet med kjøp av produkter?",
+          "originalAnswer": "- I forbindelse med kjøp av produkter er det hvor stor den opplevde risikoen er som avgjør hvor stor risiko man forbinder valget med.",
+          "id": "sol2-kap-03-q02",
+          "a": "Kjøp kan innebære økonomisk risiko (tap av penger), funksjonell risiko (produktet virker ikke), fysisk risiko (helse eller sikkerhet), sosial risiko (andres reaksjoner), psykologisk risiko (selvbilde eller anger) og tidsrisiko (bortkastet tid). Risiko avhenger både av usikkerheten om utfallet og hvor alvorlig et negativt utfall vil være. Det er kundens opplevde risiko som påvirker atferden, selv om den kan avvike fra faktisk risiko. Bruk de dimensjonene som er relevante i caset.",
+          "reviewNote": "Utfylt: Det opprinnelige svaret listet ikke risikotypene spørsmålet ber om.",
+          "sources": [
+            "Forelesning: Kundeatferd Del2_oppdatert versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 3,
+          "q": "Hva er psykologisk forpliktelse?",
+          "originalAnswer": "- En psykologisk forpliktelse er at man føler seg bundet til en ting, uten egentlig å faktisk være det. Det kan komme fra at man har et favorittmerke man alltid bruker, og føler en form for lojalitet til, uten at det er noe som stopper en fra å prøve andre alterativer.",
+          "id": "sol2-kap-03-q03",
+          "a": "Psykologisk forpliktelse er en opplevd binding til et merke, alternativ eller tidligere valg uten at man nødvendigvis er juridisk eller praktisk bundet. Bindingen kan komme av identitet, lojalitet og investert tid, penger eller innsats. Den kan gjøre det vanskeligere å bytte og øke ønsket om å forsvare valget. Skill den fra faktiske byttekostnader og kontraktsplikt.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Kundeatferd Del2_oppdatert versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 4,
+          "q": "Hvordan påvirker psykologisk forpliktelse informasjonsinnhenting, og omvendt?",
+          "originalAnswer": "- En psykologisk forpliktelse vil ofte medføre at vi innhenter endel informasjon om produktet vi har forpliktet oss til, men ingen konkurrenter. Det gir altså konsumenten skyggelapper, som forhindrer en fra å se bredere. På samme måte vil graden av psykologisk forpliktelse øke, dersom man i utgangspunktet har foretatt en stor informasjonsinnhenting og lagt ned masse tid og ressurser i arbeidet med å anskaffe forpliktelsen.",
+          "id": "sol2-kap-03-q04",
+          "a": "Forpliktelse kan gi selektivt informasjonssøk: kunden legger større vekt på informasjon som bekrefter valget og overser kritikk og alternativer. Mye investert søkeinnsats kan på sin side styrke forpliktelsen fordi kunden ønsker at innsatsen og valget skal fremstå som fornuftige. Sammenhengen er ikke mekanisk; kritisk informasjon kan også endre valget. I en case: se etter både bekreftelsessøk og vilje til å vurdere andre alternativer.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Kundeatferd Del2_oppdatert versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 5,
+          "q": "Hvilke konsumenter søker mye informasjon, og hvilke søker lite informasjon?",
+          "originalAnswer": "- Ofte søker de konsumentene som allerede er \"eksperter\", eller har god kjennskap til produkt, kategori eller type, mye mer informasjon enn de som ikke har noe kunnskap om produktet. Dette kan komme av, som besvarelsen på spørsmål 1 var inne på, at dersom man ikke vet så mye, eller har ikke har evne til å prosessere informasjonen kan det oppleves langt mer behagelig å bare ikke vite.",
+          "id": "sol2-kap-03-q05",
+          "a": "Informasjonssøk påvirkes av motivasjon, opplevd risiko, kunnskap, tid og forventet nytte av søket. Nybegynnere kan søke lite fordi de ikke vet hva de skal spørre om eller hvordan informasjon skal vurderes. Kunnskapsrike kunder kan søke effektivt og detaljert, men eksperter kan også trenge lite eksternt søk fordi de allerede vet mye. Derfor er «eksperter søker alltid mest» for kategorisk. Undersøk både forkunnskap og kjøpets situasjon.",
+          "reviewNote": "Presisert: Kunnskap gir ikke en entydig regel om hvor mye informasjon kunden søker.",
+          "sources": [
+            "Forelesning: Kundeatferd Del2_oppdatert versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 6,
+          "q": "Hvordan endrer informasjonsinnhentingen seg gjennom de ulike kjøpsfasene?",
+          "originalAnswer": "- Informasjonsinnhentingen endrer seg gjennom de tre fasene; i forkjøpsfasen har man informasjonsinnhenting for å etablere holdninger, i kjøpsfasen har man informasjonsinnhenting for å bekrefte holdninger, og i ettertid gjøres det i større grad for å rettferdiggjøre holdninger man har.",
+          "id": "sol2-kap-03-q06",
+          "a": "Før kjøpet brukes informasjon til å forstå behov, danne vurderinger og sammenligne alternativer. Rundt kjøpsbeslutningen kan informasjon avklare siste usikkerhet eller bekrefte et foretrukket alternativ. Etter kjøpet kan kunden søke brukskunnskap, evaluere erfaringer og rettferdiggjøre valget for å redusere dissonans. Dette er typiske funksjoner, ikke absolutte regler; kunden kan også revurdere og bytte etter kjøpet.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Kundeatferd Del2_oppdatert versjon"
+          ],
+          "references": []
+        }
+      ],
+      "id": "sol2-kap-03"
+    },
+    {
+      "chapter": 4,
+      "title": "Holdninger",
+      "cards": [
+        {
+          "number": 1,
+          "q": "Hva er forskjellen mellom implisitte og eksplisitte holdninger?",
+          "originalAnswer": "- Eksplisitte holdninger er gjennomtenkte holdninger, som stammer fra egne erfaringer, andres anbefalinger eller andre kunnskapskilder som reklamer, nyhetsbrev, osv. Implisitte holdninger omhandler de holdningene som mer eller mindre bare dukker opp. De stammer ofte fra system 1 tenkning og baserer seg i mye større grad på assosiasjoner og umiddelbare følelser. De to ulike holdningstypene kan eksistere om hverandre. Man kan for eksempel være mislike svarte mennesker, men skjønne at det er dumt.",
+          "id": "sol2-kap-04-q01",
+          "a": "Eksplisitte holdninger er vurderinger kunden er bevisst på og kan uttrykke, for eksempel i et intervju. Implisitte holdninger er automatiske evalueringer og assosiasjoner som ikke nødvendigvis er bevisste eller lette å rapportere. De to kan eksistere samtidig og peke i ulike retninger. En kunde kan si at et nytt merke er godt, men automatisk gripe det velkjente. Eksplisitt betyr ikke nødvendigvis grundig gjennomtenkt, og implisitt betyr ikke nødvendigvis uforanderlig.",
+          "reviewNote": "Presisert: Eksplisitte holdninger er bevisst rapporterbare, ikke nødvendigvis gjennomtenkte.",
+          "sources": [
+            "Appendiks 8: Holdninger og handlinger",
+            "Forelesning: Kundeatferd Del2_oppdatert versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 2,
+          "q": "Hvilke ulike funksjoner kan holdninger ha?",
+          "originalAnswer": "- Holdninger kan ha en rekke funksjoner, men mest av alt er de nyttige fordi de hjelper oss med å utrykke oss selv. De kan deles inn i fire hovedkategorier; Verdiekspressiv funksjon, egodefensiv funksjon, kunnskapsorganiserende funksjon og instrumentell funksjon.",
+          "id": "sol2-kap-04-q02",
+          "a": "Holdninger kan ha fire funksjoner: Instrumentell funksjon hjelper oss å oppnå belønning og unngå ulemper. Kunnskapsorganiserende funksjon gjør verden mer oversiktlig. Verdiekspressiv funksjon uttrykker verdier og identitet. Egodefensiv funksjon beskytter selvbildet mot ubehagelige erkjennelser. Samme holdning kan fylle flere funksjoner. I en case bør kommunikasjonen tilpasses funksjonen holdningen har for kunden.",
+          "reviewNote": "",
+          "sources": [
+            "Appendiks 8: Holdninger og handlinger",
+            "Forelesning: Kundeatferd Del2_oppdatert versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 3,
+          "q": "Hvorfor er innsikt i holdninger verdifullt for markedsførere?",
+          "originalAnswer": "- Holdninger er nyttig innsikt for markedsførere, fordi at selv om de ikke i seg selv er nok til å forutse handling, kan man se på det som essensielt at kunder har en god holdning til produktet ditt for å vurdere kjøp.",
+          "id": "sol2-kap-04-q03",
+          "a": "Holdninger gir innsikt i hvordan kunder vurderer merket, hvilke assosiasjoner som driver vurderingen, og hva som kan påvirkes. De kan derfor informere produktutvikling, posisjonering og kommunikasjon. En positiv holdning garanterer likevel ikke kjøp: pris, tilgjengelighet, vane, situasjon og sosial påvirkning kan overstyre. Positiv holdning er heller ikke alltid nødvendig ved rutinekjøp. Kombiner derfor holdningsmål med innsikt i faktisk atferd.",
+          "reviewNote": "Rettet: Positiv holdning er verken en garanti for eller et universelt krav til kjøp.",
+          "sources": [
+            "Appendiks 8: Holdninger og handlinger",
+            "Forelesning: Kundeatferd Del2_oppdatert versjon"
+          ],
+          "references": []
+        }
+      ],
+      "id": "sol2-kap-04"
+    },
+    {
+      "chapter": 5,
+      "title": "Behov, verdier og beslutningsregler",
+      "cards": [
+        {
+          "number": 1,
+          "q": "Hvorfor er innsikt i kundebehov og  -verdier viktig for å forstå kundeatferd?",
+          "originalAnswer": "- Det er helt sentralt med innsikt i kundebehov og verdier for å forstå atferden, noe som ligger litt i ordene. Kundene har behov og verdier de ønsker å få oppfylt, noe man som bedrift ønsker å oppfylle, det er nettopp denne byttingen mellom verdiønsker og verdiressurser som man må forstå.",
+          "id": "sol2-kap-05-q01",
+          "a": "Behov forklarer hvilke problemer eller ønskede tilstander kunden vil løse, mens verdier forklarer hva kunden oppfatter som viktig og ønskelig. Innsikten gjør det mulig å forstå hvorfor en egenskap har betydning, og hvorfor ulike kunder velger forskjellig. Koble egenskap → konsekvens/nytte → personlig verdi. Det gir et bedre grunnlag for segmentering, produktutvikling og kommunikasjon enn å anta at alle ønsker samme egenskaper.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Kundeatferd Del2_oppdatert versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 2,
+          "q": "Hva er forskjellen på kompensatoriske og ikke-kompensatoriske kombinasjonsregler?",
+          "originalAnswer": "- Kompensatoriske kombinasjonsregler baserer seg på at enkelte gode egenskaper kan kompensere for dårlige egenskaper til et produkt. Dette skiller seg fra ikke-kompensatoriske regler som ekskluderer alle alternativer som ikke har egenskaper man etterspør.",
+          "id": "sol2-kap-05-q02",
+          "a": "Kompensatoriske regler lar en fordel oppveie en ulempe, for eksempel at god kvalitet veier opp for høy pris i en samlet vurdering. Ikke-kompensatoriske regler tillater ikke slik full avveiing. En konjunktiv regel krever minimum på alle viktige egenskaper; en leksikografisk regel prioriterer den viktigste egenskapen først. En kunde kan først sile med minimumskrav og deretter sammenligne de gjenværende alternativene kompensatorisk.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Kundeatferd Del2_oppdatert versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 3,
+          "q": "Hvilke (eller hvilken kombinasjon av) beslutningsregler mener du at du selv bruker når du eksempelvis skal velge restaurant?",
+          "originalAnswer": "- Ved valg av restaurant ville jeg nok først valgt en konjunktiv modell, fordi jeg har krav til at enkelte retter skal serveres der til en rimelig penge. For å lande på et avsluttende valg ville jeg med utvalget fra den konjunktive modellen deretter anvendt en kompensatorisk modell, for å vurdere alternativene.",
+          "id": "sol2-kap-05-q03",
+          "a": "Et mulig svar er å starte konjunktivt: restauranten må ha vegetaralternativ, være innenfor budsjettet og ligge i nærheten. Alternativer som ikke oppfyller kravene, fjernes. Deretter bruker jeg en kompensatorisk vurdering av mat, stemning, pris og service. Et annet legitimt svar er leksikografisk dersom for eksempel matkvalitet alltid avgjør først. Dette er et refleksjonsspørsmål; poenget er å begrunne hvilken regel som faktisk beskriver ditt valg.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Kundeatferd Del2_oppdatert versjon"
+          ],
+          "references": []
+        }
+      ],
+      "id": "sol2-kap-05"
+    },
+    {
+      "chapter": 6,
+      "title": "Konsum og tilfredshet",
+      "cards": [
+        {
+          "number": 1,
+          "q": "Hva er forskjellen på prospektiv og retrospektiv interferens?",
+          "originalAnswer": "- Prospektiv interferens er at kunden forestiller seg hvordan noe vil bli gitt et produkts egenskaper og hvordan de funker i relevante situasjoner. Retrospektiv interferens bygger på det motsatte, altså etter kjøpet, hva var årsaken til at det gikk som det gikk. Ofte vil man ved retrospektiv interferens kunne gå i en attribusjonsskjevhet, hvor gode ting som skjedde, skjedde som følge av god planlegging, mens dårlige ting, skjedde som følge av uflaks.",
+          "id": "sol2-kap-06-q01",
+          "a": "Fagbegrepet her er inferens, altså slutning, ikke interferens. Prospektiv inferens er å slutte fra egenskaper og situasjon til en forventet fremtidig opplevelse: «sentral beliggenhet vil gi en enklere ferie». Retrospektiv inferens er å forklare en erfaring i etterkant: «ferien ble god fordi vi valgte dette hotellet». Slike årsaksforklaringer kan være skjeve, for eksempel når vi tilskriver suksess egen innsats og fiasko ytre forhold. Retrospektiv inferens betyr årsaksforklaring, ikke bare at kjøpet er gjennomført.",
+          "reviewNote": "Spørsmålets ordlyd er beholdt. Riktig fagbegrep i denne sammenhengen er inferens.",
+          "sources": [
+            "Forelesning: Kundeatferd Del2_oppdatert versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 2,
+          "q": "Hvilken rolle spiller rettferdighet for kundens tilfredshet med eget kjøp?",
+          "originalAnswer": "- Rettferdighet er svært sentralt, dersom kunden ikke opplever prisen som rettferdig vil han jo ikke gjennomføre kjøpet. Det er derfor sentralt å informere kunden om kvalitetene til produktet slik at man enklere kan rettferdiggjøre en høyere pris.",
+          "id": "sol2-kap-06-q02",
+          "a": "Tilfredshet påvirkes både av forholdet mellom forventninger og opplevd ytelse og av opplevd rettferdighet. Kunden vurderer hva hen får i forhold til egen innsats og pris, hva andre får, hvordan prosessen gjennomføres og hvordan hen blir behandlet. To kunder kan derfor få samme ytelse og likevel være ulikt tilfredse. Ved en klage kan en rimelig løsning og respektfull behandling forbedre vurderingen. En opplevd urettferdig pris forhindrer ikke nødvendigvis kjøp, men kan svekke tilfredshet og gjenkjøp.",
+          "reviewNote": "Utfylt: Rettferdighet gjelder også prosess, behandling og sammenligning, ikke bare pris før kjøp.",
+          "sources": [
+            "Forelesning: Kundeatferd Del2_oppdatert versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 3,
+          "q": "Hvordan kan koproduksjon påvirke persepsjon og vurdering av produkter?",
+          "originalAnswer": "- Koproduksjon er et genialt konsept, fordi forskning viser at ting man selv har vært med på å lage knytter man et mye sterke bånd til, og vil forsvare sterkere enn noe man bare har kjøpt. (IKEA-effekten).",
+          "id": "sol2-kap-06-q03",
+          "a": "Egen deltakelse kan øke opplevd verdi, eierskap og psykologisk forpliktelse; et vellykket selvmontert møbel kan verdsettes mer fordi kunden har bidratt. Kunden kan også tilskrive et godt resultat egen innsats. Koproduksjon kan imidlertid redusere verdien hvis arbeidet er vanskelig, tidkrevende eller mislykkes. IKEA-effekten er derfor en mulig mekanisme, ikke en garanti. Vurder både mestring, innsatskostnader og kvalitet på sluttresultatet.",
+          "reviewNote": "Presisert: Egeninnsats kan også redusere opplevd verdi ved problemer eller høye innsatskostnader.",
+          "sources": [
+            "Forelesning: Kundeatferd Del2_oppdatert versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 4,
+          "q": "Hva er forskjellen på konsum som klassifisering og konsum som integrasjon ifølge Holts konsumtypologi?",
+          "originalAnswer": "- Med konsum som integrasjon menes at konsumenten bruker konsumet som en del av sitt selvbilde. Med konsum som klassifisering menes det at man bruker konsumet for å plassere seg selv sammen med en gruppe mennesker. Det betyr for eksempel at man identifiserer seg basert på at man er en som går på SATS, eller en som kjører Porsche. De skiller seg fordi konsom som integrasjon, handler om relasjonen mellom en selv og selve produktet. Mens klassifisering handler om relasjonen mellom en selv og andre mennesker.",
+          "id": "sol2-kap-06-q04",
+          "a": "Konsum som integrasjon handler om forholdet mellom personen og konsumobjektet: produktet eller aktiviteten innarbeides i identiteten og selvbildet. Konsum som klassifisering handler om forholdet mellom mennesker: konsum brukes til å markere tilhørighet eller avstand til andre grupper. Å være «en Porsche-person» kan være identitetsintegrasjon; å bruke Porsche som statussignal overfor andre kan være klassifisering. Samme konsum kan fylle begge funksjoner.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Kundeatferd Del2_oppdatert versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 5,
+          "q": "Hvilke handlingsalternativer har en misfornøyd kunde?",
+          "originalAnswer": "- En misfornøyd kunde har som hovedregel tre alternativer, han kan være passiv, unngående eller aktiv. Med passiv menes at forbruket fortsetter selv om han er misfornøyd, med unngående menes at han unngår produktet i fremtiden, og med aktiv menes at man går mer aktivt til verks gjennom klaging, kundeanmeldelser og saksøking.",
+          "id": "sol2-kap-06-q05",
+          "a": "En misfornøyd kunde kan være passiv og fortsette uten å reagere, unngå produktet ved å bytte eller slutte å kjøpe, eller reagere aktivt gjennom klage, negativ omtale, anmeldelse eller henvendelse til en klageinstans. Reaksjonene kan kombineres. Valget påvirkes blant annet av problemets alvor, byttekostnader og forventningen om at en klage hjelper. Markedsføreren bør gjøre det enkelt å gi tilbakemelding og håndtere problemet før kunden forsvinner.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Kundeatferd Del2_oppdatert versjon"
+          ],
+          "references": []
+        }
+      ],
+      "id": "sol2-kap-06"
+    },
+    {
+      "chapter": 8,
+      "title": "Markedsinnsikt",
+      "cards": [
+        {
+          "number": 1,
+          "q": "Hvorfor er det ikke tilstrekkelig for markedsførere å basere beslutninger om produkt, pris, distribusjon og kommunikasjon på egne oppfatninger og forventninger?",
+          "originalAnswer": "- Årsaken til at dette ikke er tilstrekkelig er fordi at egne oppfatninger og forventinger kan skille seg fra den generelle kundemassens oppfatning. Dersom man skal henvende seg mot segmenter man selv ikke er en del av er dette enda mer sentralt, og krever informasjon fra markedet for å ta beslutninger. I tillegg vil man som markedsfører som regel være en intern i selskapet, og med dette ha et skjevt bilde på produkter og selskapet generelt. Man risikerer at ting blir alt for komplisert, eller at feil egenskaper blir vektlagt for tungt. Det er kundenes verdivurderinger som avgjør hvilke produkter og tjenester som lykkes i markedet.",
+          "id": "sol2-kap-08-q01",
+          "a": "Markedsførerens erfaringer er ikke nødvendigvis representative for målgruppen. Intern produktkunnskap kan også gi blindhet for hva kunder forstår, verdsetter eller opplever som vanskelig. Beslutninger bør derfor kombinere teori, markedsspesifikk innsikt og analysemetoder. Undersøk kundebehov, faktisk atferd og konkurransealternativer fremfor å bygge alt på interne antakelser. Det reduserer risikoen for å prioritere egenskaper eller budskap kunden ikke verdsetter.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Markedsinformasjon_oppdatert",
+            "Appendiks: Undersøkelsesmetodikk"
+          ],
+          "references": []
+        },
+        {
+          "number": 2,
+          "q": "Hvorfor er teori nyttig når vi skal planlegge markedsundersøkelser? Gi noen konkrete eksempler på at teorier eller modeller gir retningslinjer for hvordan undersøkelser bør legges opp.",
+          "originalAnswer": "- Teori er svært nyttig i planleggingen av markedsundersøkelser, fordi at den legger grunnlaget for hvordan undersøkelsen kan effektivt utformes for å gi pålitelige svar, uten å frustrere deltakerne. Et eksempel er å anvende Fishbein-modellen for å finne ut hva som styrer kundenes kjøpsintensjoner, og dermed skjønne at man må innhente informasjon om subjektive normer.",
+          "id": "sol2-kap-08-q02",
+          "a": "Teori hjelper oss å velge relevante begreper, formulere hypoteser og måle det som faktisk kan forklare problemet. Fishbeins multiattributtmodell tilsier å undersøke oppfatninger av egenskaper og deres vurdering/betydning. Skal subjektive normer og intensjoner undersøkes, må vi bruke utvidelsen om begrunnet handling (TORA), ikke bare grunnmodellen. MODE peker mot å kartlegge motivasjon og mulighet. Teori gir retning, men et godt spørreskjema, relevant utvalg og egnet design er fortsatt nødvendig.",
+          "reviewNote": "Skilt Fishbeins multiattributtmodell fra TORA og subjektive normer.",
+          "sources": [
+            "Forelesning: Markedsinformasjon_oppdatert",
+            "Appendiks: Undersøkelsesmetodikk"
+          ],
+          "references": []
+        },
+        {
+          "number": 3,
+          "q": "Når kundene gjør grundige beslutninger, vil de vurdere flere egenskaper ved produktet. Hvordan kan vi analysere egenskapenes relative betydning?",
+          "originalAnswer": "- For å vurdere egenskapenes relative betydning benytter man en laddering teknikk. Da tar man utgangspunkt i de relevante egenskapene, og stiller spørsmålet hvorfor er dette viktig for deg, deretter blir man spurt hvorfor nytteopplevelsen er viktig, da kommer man ofte frem til nye nytteassosiasjoner. De mest sentrale nytteassosiasjonene som har flest koblinger er da de mest sentrale for valg.",
+          "id": "sol2-kap-08-q03",
+          "a": "Multippel regresjon kan undersøke hvor mye ulike egenskaper henger sammen med en samlet vurdering, kontrollert for de andre egenskapene. Standardiserte koeffisienter kan støtte sammenligningen, men resultatet avhenger av måling og modell og beviser ikke årsak. Conjoint estimerer avveiinger mellom egenskapsnivåer i kombinasjoner. Kvalitativ laddering undersøker hvorfor egenskaper er viktige gjennom egenskap → nytte → verdi og sentrale koblinger i nettverket. Bruk metodene som komplementer; antall koblinger er ikke et statistisk effektmål.",
+          "reviewNote": "Utfylt med regresjon og conjoint. Laddering er beholdt slik forelesningen bruker metoden, men kvalitative koblinger er skilt fra effektmål.",
+          "sources": [
+            "Forelesning: Markedsinformasjon_oppdatert",
+            "Appendiks: Undersøkelsesmetodikk"
+          ],
+          "references": []
+        },
+        {
+          "number": 4,
+          "q": "Hvilke typer undersøkelser og analyser kan benyttes til å utforske potensialet for økt verdiskapning?",
+          "originalAnswer": "- Man kan benytte seg av dybdeintervjuer med spørsmål om hva deltakeren gjorde sist gang den kjøpte produktet. Videre kan det være hensiktsmessig å supplere dybdeintervjuene med observasjon av faktisk atferd, ettersom at det kan være forskjell på faktisk atferd og innbilt atferd.",
+          "id": "sol2-kap-08-q04",
+          "a": "Dybdeintervjuer om konkrete kjøps- og brukssituasjoner kan avdekke behov, problemer og urealiserte gevinster. Laddering undersøker sammenhengen mellom egenskaper, nytte og verdier. Observasjon og kundereisekartlegging kan avdekke friksjon kunden ikke selv rapporterer. Spørreundersøkelser, driveranalyse og conjoint kan teste omfang og prioriteringer, mens eksperimenter eller prototypetesting undersøker konkrete løsninger. Kombiner utforskning med validering før du trekker konklusjoner om markedspotensialet.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Markedsinformasjon_oppdatert",
+            "Appendiks: Undersøkelsesmetodikk"
+          ],
+          "references": []
+        },
+        {
+          "number": 5,
+          "q": "Hvilken type informasjon gir en conjoint-analyse, og hva kan denne informasjonen brukes til? Hvilke typer variabler bør markedsførere overvåke over tid?",
+          "originalAnswer": "- Dersom man har et velutviklet konsept kan en conjoint-analyse være hensiktsmessig. Den kombinerer ulike egenskaper og realistiske produkter. En slik analyse gir innsikt i hvilke egenskaper som er viktigst for kundene, hvilke nivåer som er optimale, og hvilke kombinasjoner av egenskaper som kundene er villige til å betale mest for.",
+          "id": "sol2-kap-08-q05",
+          "a": "Conjoint-analyse lar kunder vurdere eller velge mellom realistiske kombinasjoner av egenskapsnivåer. Den estimerer delnytte, avveiinger og relativ betydning innenfor nivåene som testes. Resultatene kan brukes til konseptutforming, segmentering og prisvurdering når pris er inkludert. Simulerte valg er ikke garanterte markedsandeler. Over tid bør markedsførere også følge relevante mål som kjennskap, assosiasjoner, vurdering, preferanse, kjøp, tilfredshet, lojalitet, salg og lønnsomhet, samt konkurrenter og markedsendringer. Bruk sammenlignbare målinger.",
+          "reviewNote": "Utfylt den ubesvarte delen om variabler som bør overvåkes over tid.",
+          "sources": [
+            "Forelesning: Markedsinformasjon_oppdatert",
+            "Appendiks: Undersøkelsesmetodikk"
+          ],
+          "references": []
+        },
+        {
+          "number": 6,
+          "q": "Hva inneholder en analyse av kundereisen? Hvorfor er dette en nyttig analyse?",
+          "originalAnswer": "- En analyse av kundereisen inneholder sentrale spørsmål knyttet til kundereisen. Det er nyttig med en slik analyse over merkevarens styrke ovenfor konkurrentene i hver fase, en kartlegging av aktuelle kontaktpunkter i hver fase og hvordan disse påvirker målgruppen. Kombinasjonen av disse gir et nyttig oversiktsbilde over markedsføringens styrker og svakheter, og hjelper oss med å finne forbedringspotensialer.",
+          "id": "sol2-kap-08-q06",
+          "a": "En kundereiseanalyse kartlegger faser fra behov til kjøp, bruk og eventuell gjenkjøp. For hver fase undersøkes mål, handlinger, kontaktpunkter, opplevelser, friksjon og merkevarens styrke relativt til alternativer. Den er nyttig for å finne hvor kunder faller fra, hvor verdi går tapt og hvilke tiltak som bør prioriteres. Skill mellom en faktisk kartlagt reise og en antatt idealreise, og underbygg funnene med kundeinnsikt.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Markedsinformasjon_oppdatert",
+            "Appendiks: Undersøkelsesmetodikk"
+          ],
+          "references": []
+        },
+        {
+          "number": 7,
+          "q": "Hva menes med GDPR, og hvilke konsekvenser har GDPR for gjennomføring av markedsundersøkelser?",
+          "originalAnswer": "- GDPR er en personvernlov laget av EU, som med dette også er innlemmet i norsk lov. GDPR har prinsipper om at markedsføringsundersøkelser må be om samtykke, gi informasjon om hvordan informasjonen brukes, rett til å slette data og rett til å flytte data.",
+          "id": "sol2-kap-08-q07",
+          "a": "GDPR er EUs personvernforordning, som gjelder i Norge gjennom personopplysningsloven. Markedsundersøkelser som behandler personopplysninger må ha et gyldig behandlingsgrunnlag; samtykke er ett mulig grunnlag, ikke et generelt krav i alle undersøkelser. Formålet skal være tydelig, data begrenses og sikres, lagringstiden avklares og deltakerne informeres. Rettigheter som innsyn, sletting og dataportabilitet gjelder på bestemte vilkår. Reelt anonyme data faller utenfor GDPR, mens pseudonymiserte data fortsatt kan være personopplysninger.",
+          "reviewNote": "Rettet: GDPR krever et gyldig behandlingsgrunnlag, ikke alltid samtykke. Rettighetene har vilkår.",
+          "sources": [
+            "Forelesning: Markedsinformasjon_oppdatert",
+            "Appendiks: Undersøkelsesmetodikk"
+          ],
+          "references": [
+            "gdpr"
+          ]
+        }
+      ],
+      "id": "sol2-kap-08"
+    },
+    {
+      "chapter": 9,
+      "title": "Juridiske rammer",
+      "cards": [
+        {
+          "number": 1,
+          "q": "Hva er de sentrale kravene lovgivningen stiller til markedsføring av hensyn til forbrukerne?",
+          "originalAnswer": "- Lovgivningen stiller strenge krav til at markedsføringen skal være i henhold til en rekke krav, blant annet innenfor at den ikke skal være villedende, være merket ved dersom den inneholder retusjerte personer, ikke henvende seg til barn, at den skal tegne et rettvisende bilde av produktet.",
+          "id": "sol2-kap-09-q01",
+          "a": "Markedsføringen skal være gjenkjennelig som reklame og må ikke være urimelig, villedende eller aggressiv. Vesentlige opplysninger må ikke skjules, og faktapåstander må kunne dokumenteres. Barn har et særlig vern; direkte kjøpsoppfordringer til barn er forbudt, men det finnes ikke ett generelt forbud mot all reklame barn ser. Særregler kan forby bestemte produkter eller kanaler. Reklame der kroppens fasong, størrelse eller hud er manipulert, skal merkes etter reglene om retusjert reklame. I en case: identifiser konkret påstand, målgruppe og påvirkning.",
+          "reviewNote": "Rettet det generelle utsagnet om reklame mot barn og presisert når retusjert reklame skal merkes.",
+          "sources": [
+            "Forelesning: SOL2 Forelesning - Juss og etikk"
+          ],
+          "references": [
+            "mfl",
+            "retusj"
+          ]
+        },
+        {
+          "number": 2,
+          "q": "Hva er de sentrale kravene lovgivning stiller til markedsføringen av hensyn til rettferdig konkurranse næringsdrivende imellom?",
+          "originalAnswer": "- De sentrale kravene lovgivning stiller til markedsføringen av hensyn til rettferdig konkurranse er blant annet at man ikke skal omtale konkurrenter i et negativt lys, man skal gi objektive fremstillinger som ikke fokuserer kun på de dårlige detaljene ved et produkt. Man skal heller ikke kopiere konkurrenter.",
+          "id": "sol2-kap-09-q02",
+          "a": "Næringsdrivende skal følge god forretningsskikk. Markedsføringen må ikke inneholde villedende fremstillinger som skader konkurrenter, og etterligninger kan være ulovlige når de innebærer urimelig utnyttelse av andres innsats og medfører fare for forveksling. Saklig sammenlignende reklame kan være lovlig når vilkårene er oppfylt, blant annet at sammenligningen er objektiv og ikke villedende. Det er derfor for kategorisk å si at all kritikk eller kopiering er forbudt. Vurder også varemerke-, design- og opphavsrett når relevant.",
+          "reviewNote": "Rettet absolutte forbud mot konkurrentomtale og kopiering; vilkårene må vurderes konkret.",
+          "sources": [
+            "Forelesning: SOL2 Forelesning - Juss og etikk"
+          ],
+          "references": [
+            "mfl"
+          ]
+        },
+        {
+          "number": 3,
+          "q": "Hva kan konsekvensene være av brudd på reglene om markedsføring?",
+          "originalAnswer": "- Konsekvenser kan være straffereaksjoner fra forbrukertilsynet og markedsrådet, men i prinsippet også påtalemyndigheter og domstoler. I utgangspunktet er korreksjon det mest utbredte virkemiddelet, hvor man gjennom dialog endrer atferden slik at den holder seg på riktig side av loven. Bøter har blitt utstedt, og er et virkemiddel som kan benyttes mer aktivt.",
+          "id": "sol2-kap-09-q03",
+          "a": "Brudd kan føre til krav om endring eller stans, forbuds- eller påbudsvedtak, tvangsmulkt og i aktuelle tilfeller overtredelsesgebyr. Tvangsmulkt skal sikre etterlevelse; overtredelsesgebyr er en reaksjon på et brudd. Dette skal skilles fra strafferettslige bøter eller fengsel der lovens vilkår er oppfylt. I tillegg kan brudd gi erstatningskrav, omdømmetap og svekket tillit. Forbrukertilsynet og Markedsrådet har forvaltningsoppgaver, mens straff behandles gjennom påtalemyndighet og domstoler.",
+          "reviewNote": "Skilt forvaltningsvedtak, tvangsmulkt og overtredelsesgebyr fra straff.",
+          "sources": [
+            "Forelesning: SOL2 Forelesning - Juss og etikk"
+          ],
+          "references": [
+            "mfl"
+          ]
+        },
+        {
+          "number": 4,
+          "q": "Hva er hovedregelen for innsamling og behandling av personopplysninger?",
+          "originalAnswer": "- At konsumenten/forbrukeren må godta dette, og at hen enkelt skal kunne trekke samtykket til dette.",
+          "id": "sol2-kap-09-q04",
+          "a": "Behandling av personopplysninger må ha et gyldig rettslig grunnlag for det konkrete formålet før innsamlingen starter. Samtykke er ett alternativ; blant annet avtale, rettslig plikt eller berettiget interesse kan være aktuelt når vilkårene er oppfylt. Behandlingen må også følge personvernprinsippene, som åpenhet, formålsbegrensning, dataminimering, lagringsbegrensning og sikkerhet. Hvis grunnlaget er samtykke, må det være frivillig, spesifikt, informert og utvetydig og kunne trekkes tilbake. Særlige kategorier av opplysninger krever ytterligere grunnlag.",
+          "reviewNote": "Rettet: Samtykke er ett av flere mulige behandlingsgrunnlag.",
+          "sources": [
+            "Forelesning: SOL2 Forelesning - Juss og etikk"
+          ],
+          "references": [
+            "gdpr"
+          ]
+        },
+        {
+          "number": 5,
+          "q": "Hva er funksjonen til et varemerke, og hvordan gir det seg utslag i lovgivningens krav til hva som kan beskyttes som varemerke?",
+          "originalAnswer": "- Funksjonen til et varemerke er hvilke assosiasjoner det vekker hos folk, når de ser eller hører varemerket. Ofte er det knyttet til virksomheter, produkter eller produktserier. Varemerket må være egnet til å skille en virksomhets varer eller tjenester fra andres.",
+          "id": "sol2-kap-09-q05",
+          "a": "Varemerkets sentrale juridiske funksjon er å angi kommersiell opprinnelse og skille én virksomhets varer eller tjenester fra andres. Dermed kan kunden gjenkjenne hvem som står bak tilbudet. For registrering må merket blant annet ha særpreg og ikke bare være en generell eller beskrivende betegnelse for de aktuelle varene. Særpreg kan i noen tilfeller opparbeides gjennom bruk. Markedsføringsmessig kan merket også bære assosiasjoner, kvalitetssignaler og omdømme, men dette erstatter ikke de juridiske kravene.",
+          "reviewNote": "Presisert varemerkets juridiske opprinnelsesfunksjon og kravet om særpreg.",
+          "sources": [
+            "Forelesning: SOL2 Forelesning - Juss og etikk"
+          ],
+          "references": [
+            "varemerke",
+            "sarpreg"
+          ]
+        },
+        {
+          "number": 6,
+          "q": "Hva er kriteriet for at et varemerke skal anses for å være i konflikt med et annet, og hvordan skal vurderingen av dette gjøres?",
+          "originalAnswer": "- For at et varemerke skal være i konflikt med et annet må det kunne medføre at forbrukere mistolker det ene for å være det andre, og med dette påvirker opptjent goodwill fra den berørte parten. Dette kan enten være innenfor piratkopiering innenfor samme produktkategori, eller ved anvendelse av merkevarenavnet, for å lure forbrukeren til å tro at det berørte merket står bak en ny lansering innenfor en ny produktkategori.",
+          "id": "sol2-kap-09-q06",
+          "a": "Et sentralt kriterium er fare for forveksling: kan den relevante kundekretsen tro at varene eller tjenestene kommer fra samme virksomhet eller økonomisk forbundne virksomheter? Det vurderes samlet ut fra likhet i kjennetegn (utseende, lyd og betydning), likhet i varer/tjenester, merkets særpreg og kundekretsens oppmerksomhet. Identiske merker for identiske varer har et særlig sterkt vern. Velkjente merker kan dessuten ha utvidet vern mot urimelig utnyttelse eller skade også uten vanlig forvekslingsfare. Det kreves ikke at noen bevisst prøver å lure kunden.",
+          "reviewNote": "Utfylt helhetsvurderingen og skillet mellom vanlig forvekslingsvern og utvidet vern.",
+          "sources": [
+            "Forelesning: SOL2 Forelesning - Juss og etikk"
+          ],
+          "references": [
+            "varemerke",
+            "forveksling"
+          ]
+        },
+        {
+          "number": 7,
+          "q": "Hva kan konsekvensene være av å gjøre inngrep i en annens varemerkerettigheter?",
+          "originalAnswer": "- I prinsippet er overtramp straffbare, men i praksis skjer dette sjeldent. Man kan typisk gå til søksmål mot parten man mener stjeler merkevarenavnet, og med dette tvinge dem til å avslutte bruken og evt betale erstatning, men dette kan være en langdryg og treg prosess. Man kan også klage motparten inn til næringslivets konkurranseutvalg (NKU), som fatter rådgivende vedtak, som partene som hovedregel retter seg etter.",
+          "id": "sol2-kap-09-q07",
+          "a": "Rettighetshaveren kan kreve stans av inngrepet og, når vilkårene er oppfylt, vederlag eller erstatning og tiltak mot ulovlige varer. Enkelte inngrep kan også være straffbare. Patentstyrets innsigelses- og overprøvingsordninger gjelder blant annet registreringens gyldighet; domstolene kan avgjøre inngrep og økonomiske krav. NKU avgir rådgivende uttalelser om god forretningsskikk etter markedsføringsloven, men er ikke en domstol som avgjør varemerkeinngrep eller tilkjenner erstatning.",
+          "reviewNote": "Presisert skillet mellom domstoler, Patentstyret og NKUs rådgivende uttalelser.",
+          "sources": [
+            "Forelesning: SOL2 Forelesning - Juss og etikk"
+          ],
+          "references": [
+            "varemerke",
+            "forveksling"
+          ]
+        }
+      ],
+      "id": "sol2-kap-09"
+    },
+    {
+      "chapter": 10,
+      "title": "Etikk og samfunnsansvar",
+      "cards": [
+        {
+          "number": 1,
+          "q": "Hvorfor er etikk viktig for markedsførere?",
+          "originalAnswer": "- Etikk er viktig for markedsførere, fordi virksomhetens etiske retningslinjer har noe å si for hvordan den blir oppfattet av forbrukere, ansatte og myndigheter. Gode etiske retningslinjer kan legge fundamentale byggesteiner som gir virksomheten et godt ansikt utad.",
+          "id": "sol2-kap-10-q01",
+          "a": "Markedsføring påvirker kunders valg, velferd og tillit, og kan påføre mennesker og samfunn kostnader. Etikk hjelper oss å vurdere hva vi bør gjøre også når noe er lovlig. Den gir grunnlag for å håndtere konflikter mellom lønnsomhet, påvirkning og hensynet til berørte parter. Godt omdømme kan være en følge, men etikk kan ikke reduseres til hvordan bedriften ser ut utad. I en case: identifiser berørte interessenter, verdikonflikter og handlingsalternativer.",
+          "reviewNote": "Utfylt etikkens hensyn til berørte parter; omdømme alene er ikke etisk begrunnelse.",
+          "sources": [
+            "Forelesning: SOL2 Forelesning - Juss og etikk"
+          ],
+          "references": []
+        },
+        {
+          "number": 2,
+          "q": "Hva er forskjellen på etikk og moral?",
+          "originalAnswer": "- Etikk og moral kan skilles ved at etikk kan anses som læren bak moralen, altså hva som er \"riktig\" måte å oppføre seg på, mens moral kan sees på som hvordan faktisk atferd utspiller seg. Altså hvordan individet handler. Dette kan avvike fra etikken, fordi det kan være avvik i hva individet vet at er \"riktig\" handlingsmønster, og det handlingsmønsteret individet velger.",
+          "id": "sol2-kap-10-q02",
+          "a": "Etikk er systematisk refleksjon over hva som er rett og galt og hvorfor. Moral viser til normer, verdier og praksis som mennesker faktisk legger til grunn i handling. Det kan være avstand mellom en begrunnet etisk vurdering og det personen gjør, for eksempel på grunn av egeninteresse eller press. Begrepene brukes også overlappende, men skillet mellom refleksjon og levd praksis er nyttig i faget.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: SOL2 Forelesning - Juss og etikk"
+          ],
+          "references": []
+        },
+        {
+          "number": 3,
+          "q": "Hva er forskjellen på pliktetikk og konsekvensetikk?",
+          "originalAnswer": "- Pliktetikk legger til grunn at enhver handling skal kunne bli en allmenn lov. Det er også sentralt at mennesker ikke skal brukes som middel mot et mål, men heller er målet i seg selv. Konsekvensetikken bygger heller på hva som gir mest samlet nytte, uavhengig av hvem som får det. Altså vil for eksempel en hypotetisk problemstilling hvor hvis du stjeler 1000kr fra en person, så får du 10 000kr selv, sees på som gunstig etter et konsekvensetisk syn, fordi samlet nytte blir større, mens negativt etter et pliktetisk syn, fordi stjeling isolert sett er negativt, og ikke kan gjøres til en allmenn lov.",
+          "id": "sol2-kap-10-q03",
+          "a": "Pliktetikk vurderer handlinger ut fra plikter, rettigheter og prinsipper. Kants universalisering og prinsippet om å behandle mennesker som mål i seg selv er sentrale eksempler. Konsekvensetikk vurderer forventede konsekvenser; utilitarismen søker størst samlet velferd for de berørte. En økonomisk gevinst på 10 000 kroner rettferdiggjør ikke automatisk et tyveri på 1 000: penger er ikke det samme som nytte, og skade, usikkerhet, tillit og langsiktige konsekvenser må tas med. Anvend begge perspektivene på samme alternativ.",
+          "reviewNote": "Rettet eksemplet som likestilte penger med samlet nytte. Kants lære er markert som et pliktetisk eksempel.",
+          "sources": [
+            "Forelesning: SOL2 Forelesning - Juss og etikk"
+          ],
+          "references": []
+        },
+        {
+          "number": 4,
+          "q": "Hvilke faktorer styrer markedsføringsetiske vurderinger ifølge Hunt og Vitells modell?",
+          "originalAnswer": "- Ifølge Hunt og Vitells modell er det en rekke faktorer som styrer markedsføringsetiske vurderinger, det er en miljøfaktor, en oppfattet faktor, en pliktetisk faktor og en konsekvensetisk faktor, samt en intensjonsfaktor, pluss en situasjonell faktor som til sist leder til faktisk atferd.",
+          "id": "sol2-kap-10-q04",
+          "a": "Hunt–Vitell-modellen starter med at personen oppfatter et etisk problem og mulige handlingsalternativer. Deontologisk vurdering ser på plikter og normer. Teleologisk vurdering ser på konsekvenser, sannsynlighet, ønskelighet og betydningen av berørte interessenter. Vurderingene påvirker etisk bedømmelse og intensjon, som sammen med situasjonelle begrensninger påvirker faktisk atferd. Personlige erfaringer og verdier, organisasjonen, profesjonen og kulturelt miljø virker inn. Atferdens konsekvenser gir læring. Intensjon og handling kan avvike; modellen beskriver beslutningsprosessen, ikke en fasit på hva som er rett.",
+          "reviewNote": "Utfylt selve vurderingsprosessen i Hunt–Vitell-modellen.",
+          "sources": [
+            "Forelesning: SOL2 Forelesning - Juss og etikk"
+          ],
+          "references": [
+            "hv"
+          ]
+        },
+        {
+          "number": 5,
+          "q": "Hvordan kan markedsførere gå frem for å identifisere bedriftens etiske samfunnsansvar?",
+          "originalAnswer": "- Markedsførere kan identifisere bedriftens etiske ansvar gjennom et rammeverk, hvor man ser på om bedriften bidrar til å skape samfunnsproblemet, og i hvilken grad bedriften har komparative fortrinn til å løse samfunnsbehovet. Ut fra en slik matrise kan man som markedsfører identifisere allment ansvar, betinget ansvar og ubetinget ansvar.",
+          "id": "sol2-kap-10-q05",
+          "a": "Kartlegg først samfunnsproblemene og spør: Har bedriften selv bidratt til problemet? Har den særlige ressurser eller komparative fortrinn for å løse det? Ubetinget ansvar gjelder egne skadevirkninger. Betinget ansvar knyttes til problemer bedriften er særlig egnet til å løse. Allment ansvar gjelder felles utfordringer bedriften verken har skapt eller har særlige fortrinn for å løse. Begrunn plasseringen med konkrete aktiviteter og ressurser, ikke bare bedriftens gode hensikter.",
+          "reviewNote": "Utfylt hvilken type ansvar de to spørsmålene gir grunnlag for.",
+          "sources": [
+            "Forelesning: SOL2 Forelesning - Juss og etikk"
+          ],
+          "references": []
+        },
+        {
+          "number": 6,
+          "q": "Vi kan skille mellom tre strategier for håndtering av samfunnsansvaret. Hvilke?",
+          "originalAnswer": "- De tre strategiene er neglisjering av samfunnsansvar som bygger på å ikke gjøre noe med samfunnsansvaret man har, det er en reaktiv løsning hvor man gjør minste minimum som oppfattes som innafor, og en proaktiv løsning der man ser verdien i å ta et ekstra samfunnsansvar.",
+          "id": "sol2-kap-10-q06",
+          "a": "Neglisjering innebærer å overse eller unnlate å håndtere samfunnsansvaret. En reaktiv strategi tilpasser seg krav, forventninger og kritikk når de oppstår. En proaktiv strategi integrerer samfunnsansvar i strategien og tar initiativ til å skape samfunnsverdi. Strategiene beskriver ulike tilnærminger; ingen av dem fritar bedriften fra lovpålagte plikter. I en case bør faktisk ressursbruk og praksis vurderes, ikke bare ord i kommunikasjonen.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: SOL2 Forelesning - Juss og etikk"
+          ],
+          "references": []
+        },
+        {
+          "number": 7,
+          "q": "Hva er betingelsene for å lykkes med proaktive CSR-strategier?",
+          "originalAnswer": "- Betingelsen for å lykkes med proaktive CSR-strategier er å se verdien de skaper. Både gjennom sosialt entreprenørskap, ekstern aktivering og intern aktivering. Sosialt entreprenørskap bygger på å skape nye sosiale løsninger i virksomheten. Ekstern aktivering er markedsførerens jobb, og bygger på å få vist utad hvilket samfunnsansvar virksomheten påtar seg, dette kan styrke bedriftens renome, og gi et fordelaktig syn på organisasjonen både fra kunder og myndigheter. Den interne aktiveringen handler om å formidle det man gjør internt til sine ansatte, for å få de til å ta en del i ansvaret. Dette kan få de ansatte til å føle en sterkere tilhørighet til bedriften, og som at deres jobb betyr noe for andre. En god CSR-politikk kan gi fordeler også i ansettelsesprosesser, og bidra til å tiltrekke dyktig arbeidskraft.",
+          "id": "sol2-kap-10-q07",
+          "a": "Proaktiv CSR må gi reell samfunnsverdi og være troverdig knyttet til bedriftens aktiviteter, ressurser og ansvar. Sosialt entreprenørskap utvikler løsninger på samfunnsproblemer. Intern aktivering involverer ansatte, bygger forståelse og gjør ansvar til praksis. Ekstern aktivering gjør tiltakene kjent og forståelige for kunder og andre interessenter. Tiltak og kommunikasjon må stemme overens; ensidig omdømmearbeid uten endring i praksis svekker troverdigheten. Følg opp både samfunnseffekt og konsekvenser for bedriften.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: SOL2 Forelesning - Juss og etikk"
+          ],
+          "references": []
+        }
+      ],
+      "id": "sol2-kap-10"
+    },
+    {
+      "chapter": 11,
+      "title": "Bærekraftig markedsføring",
+      "cards": [
+        {
+          "number": 1,
+          "q": "Hva mener vi med begrepet bærekraftig markedsføring?",
+          "originalAnswer": "- En markedsføring som tilfredsstiller kundenes behov i dag, uten å ødelegge mulighetene for at fremtidige generasjoner skal få sine behov tilfredsstilt. For å lykkes med dette må bedrifter ha en \"grønn\" markedsorientering.",
+          "id": "sol2-kap-11-q01",
+          "a": "Bærekraftig markedsføring søker å dekke dagens kundebehov og skape levedyktig virksomhet uten å svekke fremtidige generasjoners mulighet til å dekke sine behov. Det omfatter miljømessige, sosiale og økonomiske hensyn i utvikling, levering, bruk og avhending av tilbudet. Det handler derfor om mer enn å markedsføre et produkt som «grønt». En bærekraftorientert markedsorientering kobler kundeinnsikt til konsekvensene for mennesker og miljø.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Innovasjon og bærekraft full versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 2,
+          "q": "Hva betyr det at bærekraftig markedsføring må forankres på strategisk nivå?",
+          "originalAnswer": "- At bærekraftig markedsføring må forankres på strategisk nivå innebærer at det blir bakt inn som en del av strategien til selskapet. Det betyr at det er en del av selskapets visjon, og at det gjennomsyrer alle deler av virksomheten.",
+          "id": "sol2-kap-11-q02",
+          "a": "Strategisk forankring betyr at bærekraft inngår i mål, prioriteringer, ressursbruk, ansvar og oppfølging. Det påvirker valg av marked, verdiforslag, produkt, leverandører, distribusjon og forretningsmodell. Ledelsen må ta ansvar, og ambisjonene må omsettes til konkrete beslutninger og mål. En bærekraftformulering i visjonen er ikke tilstrekkelig hvis resten av virksomheten belønnes for motsatt atferd.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Innovasjon og bærekraft full versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 3,
+          "q": "Hvorfor er det viktig at bærekraftig markedsføring er strategisk forankret?",
+          "originalAnswer": "- Det er sentralt at bærekraftig markedsføring er strategisk forankret fordi, hvis en slik forankring ikke finnes blir den bærekraftige markedsføringen ofte bare sporadiske forsøk på grønne elementer i produktutvikling og/eller halvhjertet fokus på grønne verdier i deler av bedriftens promotering.",
+          "id": "sol2-kap-11-q03",
+          "a": "Mange bærekraftutfordringer oppstår på tvers av funksjoner og over lang tid. Strategisk forankring gjør det mulig å koordinere tiltak, finansiere omstilling og håndtere målkonflikter. Uten forankring blir innsatsen lett sporadiske produktgrep eller grønne budskap med liten effekt. Sammenheng mellom løfter og faktisk praksis styrker også troverdighet og reduserer faren for grønnvasking.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Innovasjon og bærekraft full versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 4,
+          "q": "Hva innebærer det at en verdikjede er bærekraftig?",
+          "originalAnswer": "- Ledelse av verdikjeden på en slik måte at man samtidig maksimerer profitten, minimaliserer negative miljømessige effekter og maksimerer de positive samfunnsmessige effektene.",
+          "id": "sol2-kap-11-q04",
+          "a": "En bærekraftig verdikjede ledes med hensyn til økonomisk levedyktighet, miljøbelastning og sosiale forhold gjennom hele livsløpet. Undersøk innkjøp, produksjon, transport, bruk og retur, også hos leverandører. Målet er å redusere negative konsekvenser og øke positiv verdiskaping. Det er ikke gitt at profitt, miljø og samfunn kan maksimeres samtidig; synliggjør avveiinger og unngå å flytte belastning fra ett ledd eller land til et annet.",
+          "reviewNote": "Presisert at økonomi, miljø og sosiale hensyn kan innebære målkonflikter.",
+          "sources": [
+            "Forelesning: Innovasjon og bærekraft full versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 5,
+          "q": "Når vi skal analysere bærekraften i en verdikjede, anbefaler Hassini m.fl (2012) at det fokuseres på seks funksjoner i verdikjeden. Hvilke?",
+          "originalAnswer": "- Innkjøp og forsyning\n\t\t- Transformasjon (produksjon)\n\t\t- Levering\n\t\t- Verdiproposisjon\n\t\t- Kunder og produktanvendelse\n\t\t- Gjenbruk, gjenvinning og retur",
+          "id": "sol2-kap-11-q05",
+          "a": "De seks funksjonene i pensumets Hassini-baserte rammeverk er: 1) innkjøp og forsyning, 2) transformasjon/produksjon, 3) levering, 4) verdiproposisjon, 5) kunder og produktanvendelse, 6) gjenbruk, gjenvinning og retur. I en case vurderer du konkrete miljømessige og sosiale konsekvenser i hver funksjon, og prioriterer tiltak der virkningen er størst. Bruk hele verdikjeden, ikke bare emballasje eller transport.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Innovasjon og bærekraft full versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 6,
+          "q": "Hvorfor er det slik at konsumenter ofte har gode intensjoner om å opptre bærekraftig, men ikke følger opp i praksis?",
+          "originalAnswer": "- Dette kommer av at mange konsumenter har en forventning om at bærekraftige produkter funker dårligere enn alternativet i såkalte sterke kategorier. I tillegg prises ofte bærekraftige valg høyere, mens kvaliteten ofte oppfattes som dårligere. I tillegg følger mange vaner som er vanskelig å avvenne seg.",
+          "id": "sol2-kap-11-q06",
+          "a": "Gode intensjoner kan overstyres av pris, tilgjengelighet, tidsbruk, usikkerhet om påstander, vaner og sosial påvirkning. Noen forbinder bærekraft med svakere ytelse i kategorier hvor styrke er viktig; i andre kategorier kan bærekraft styrke kvalitetsinntrykket. Gapet skyldes derfor ikke bare at kunder mangler moral. Undersøk hvilke konkrete barrierer som oppstår i kjøps- og brukssituasjonen.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Innovasjon og bærekraft full versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 7,
+          "q": "Hva kan markedsførere gjøre for å hjelpe konsumentene med å ta bærekraftige valg?",
+          "originalAnswer": "- Det er en rekke virkemidler som kan hjelpe forbrukere ta bærekraftige valg, man kan endre produktplassering, man kan gjøre det sosialt synlig, man kan informere om tilsvarende kvalitet, man kan endre designet på butikken slik at vaner endrer seg, men kan redusere prisen.",
+          "id": "sol2-kap-11-q07",
+          "a": "Gjør det bærekraftige alternativet lett å finne, forstå, velge og bruke. Aktuelle tiltak er god tilgjengelighet, konkurransedyktig pris, dokumentert ytelse, troverdig informasjon, tydelig plassering, relevante standardvalg og løsninger for reparasjon og retur. Sosiale normer kan hjelpe når de brukes sannferdig. Velg tiltak etter den identifiserte barrieren, og mål faktisk atferd og miljøeffekt fremfor bare positive holdninger.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Innovasjon og bærekraft full versjon"
+          ],
+          "references": []
+        }
+      ],
+      "id": "sol2-kap-11"
+    },
+    {
+      "chapter": 12,
+      "title": "Strategi",
+      "cards": [
+        {
+          "number": 1,
+          "q": "Hva er en strategi?",
+          "originalAnswer": "- En strategi er en bedrifts teori om hvordan og hvorfor den skal konkurrere om suksess. Sagt kort: Bedriftens veikart til suksess.",
+          "id": "sol2-kap-12-q01",
+          "a": "En strategi er bedriftens teori om hvordan og hvorfor den skal lykkes i konkurransen. Den omfatter valg av kunder og behov, hvilket tilbud og hvilken verdi bedriften skal skape, og hvilke aktiviteter og ressurser som gjør dette mulig. Strategien må også innebære prioriteringer og valg bort. En ambisjon om vekst er et mål; strategien forklarer hvordan veksten skal oppnås og hvorfor fremgangsmåten kan virke.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Strategi og merkeposisjonering_oppdatert versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 2,
+          "q": "Hvorfor trenger bedrifter strategi?",
+          "originalAnswer": "- Bedrifter trenger en strategi for å oppnå god koordinering og mobilisering. Dette er viktig fordi det gir en retning for virksomheten, som kanskje kunne vært vanskelig å finne uten. Det er også viktig for å mobilisere investorer, leverandører og andre interessenter.",
+          "id": "sol2-kap-12-q02",
+          "a": "Strategi gir retning, prioriterer knappe ressurser og koordinerer aktiviteter slik at de støtter hverandre. Den kan mobilisere ansatte, investorer, leverandører og samarbeidspartnere rundt en felles forklaring på hvordan bedriften skal lykkes. Den gir også et grunnlag for å lære: hvis antakelsene om kunder, ressurser eller konkurranse ikke holder, må strategien justeres.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Strategi og merkeposisjonering_oppdatert versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 3,
+          "q": "Hva bør en strategi innehold?",
+          "originalAnswer": "- Den bør inneholde de sentrale årsak-/virkningssammenhengene bedriften mener skaper suksess. Jo bedre dette formidlers jo enklere er det for de som skal implementere strategien å gjennomføre det.",
+          "id": "sol2-kap-12-q03",
+          "a": "Strategien bør angi ønskede resultater, prioriterte kunder og behov, verdiforslag, aktiviteter og strategiske ressurser. Den bør forklare sentrale årsak–virkning-antakelser: hvorfor vil disse aktivitetene gi kundeverdi, konkurransefortrinn og lønnsomhet? Den må også tydeliggjøre prioriteringer og avgrensninger. I en case bør du teste sammenhengen mellom valgene, ikke bare lage en liste med tiltak.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Strategi og merkeposisjonering_oppdatert versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 4,
+          "q": "Hvorfor er ofte noen kunder mer attraktive enn andre for en gitt bedrift?",
+          "originalAnswer": "- Dette kommer av hvilket kundesegment de befinner seg i. De segmentene som er attraktive for en virksomhet er de segmentene som gir konsumentene et tilfredsstillende konsumentoverskudd, og virksomheten en akseptabel margin.",
+          "id": "sol2-kap-12-q04",
+          "a": "Kunder varierer i verdiønsker, betalingsvilje, kjøpsvolum, betjeningskostnader og relasjonspotensial. En bedrift er særlig attraktiv for kunder den kan skape høy verdi for med sine ressurser. Et attraktivt segment gir rom for både kundens konsumentoverskudd og bedriftens lønnsomhet over tid. Et stort segment er derfor ikke automatisk attraktivt hvis konkurransen er hard eller betjeningen kostbar.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Strategi og merkeposisjonering_oppdatert versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 5,
+          "q": "Hva er sammenhengen mellom ressurser og relativ verdiskaping?",
+          "originalAnswer": "- Ressursbasert teori sier at dersom man skal ha overlegen verdiskapning i noen aktiviteter er man avhengig av noen overlegne ressurser i disse aktivitetene. Disse ressursfordelene kan også være forholdsvis varige.",
+          "id": "sol2-kap-12-q05",
+          "a": "Ressurser som kompetanse, teknologi, relasjoner og merkevare muliggjør aktiviteter som skaper verdi eller reduserer kostnader relativt til konkurrenter. Ressursbasert teori undersøker hvorfor noen bedrifter har slike fordeler, og om de kan vedvare. Ressursen må være relevant for kundeverdi eller kostnader og kunne utnyttes i praksis. Bruk pensumets SVIMA-kriterier for å vurdere hvor strategisk fordelen er; en god ressurs alene garanterer ikke suksess.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Strategi og merkeposisjonering_oppdatert versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 6,
+          "q": "Hva er de viktigste koblingene mellom strategi og markedsføring?",
+          "originalAnswer": "- Sentrale koblinger mellom markedsføring og strategi, er merkevareressurser og renome som er sentrale ressurser for en virksomhet. Videre er markedsføringsfaget også viktig for å forstå kunders preferanser, og variasjoner mellom disse både må og i fremtiden. Fager er også sentralt for å utforme detaljene i å bygge et tilstrekkelig stort konsumentoverskudd, og at dette kommuniseres til kundene.",
+          "id": "sol2-kap-12-q06",
+          "a": "Markedsføring gir innsikt i kunders behov, segmenter, kategorier og konkurrenter, som strategien må bygge på. Strategien legger samtidig føringer for målgruppe, posisjonering og markedsføringens virkemidler. Merkevare, omdømme og kunderelasjoner kan være strategiske ressurser. Produkt, pris, verdikjede og kommunikasjon må sammen skape og formidle kundeverdi som bedriften også kan fange en lønnsom andel av.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Strategi og merkeposisjonering_oppdatert versjon"
+          ],
+          "references": []
+        }
+      ],
+      "id": "sol2-kap-12"
+    },
+    {
+      "chapter": 13,
+      "title": "Kategori og målgrupper",
+      "cards": [
+        {
+          "number": 1,
+          "q": "Hvilke(n) kategori(er) tilhører ChatGPT?",
+          "originalAnswer": "- ChatGPT kan kategoriseres i en rekke ulike kategorier. Den mest fremtredende er kanskje den litt smale kategorien språkmodeller, men jeg vil også kunne kategorisert det som en søkemotor, mens andre ville kanskje sett på det som et arbeidsverktøy, analyseverktøy eller en venn.",
+          "id": "sol2-kap-13-q01",
+          "a": "Et mulig svar er at ChatGPT plasseres i kategorier som KI-assistent, chatbot eller verktøy for tekst og problemløsning. Underliggende språkmodell er en teknologisk kategorisering; kundens mentale kategori kan i stedet være studiehjelp eller arbeidsverktøy. Noen kan bruke det i oppgaver de ellers ville løst med søk, men det gjør ikke kategoriene identiske. Det finnes flere rimelige svar. Begrunn kategorien ut fra målgruppens forståelse, brukssituasjon og hvilke alternativer kunden sammenligner med.",
+          "reviewNote": "Markert som et begrunnet eksempel; kundens mentale kategori må skilles fra teknologisk klassifikasjon.",
+          "sources": [
+            "Forelesning: Strategi og merkeposisjonering_oppdatert versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 2,
+          "q": "Hvorfor er det viktig å forstå hvordan konsumentene kategoriserer produkter?",
+          "originalAnswer": "- Det er viktig å forstå hvordan konsumentene kategoriserer produkter, fordi det er ut fra denne kategoriseringen man markedsfører seg. Eksempelet i boken er febreze, som først lanserte seg som noe som fjernet vond lukt i hjemmet, men deretter relanserte som prikken over i-en i rengjøringsrutinen, og mangedoblet salget.",
+          "id": "sol2-kap-13-q02",
+          "a": "Den mentale kategorien bestemmer hvilke alternativer kunden sammenligner med, hvilke egenskaper som forventes og hvilke drivere som er relevante for valg. Kategorisering påvirker derfor både vurdering og om merket blir vurdert i det hele tatt. En drikk kategorisert som sportsdrikk må oppfylle andre forventninger enn en kosedrikk. Kartlegg kundens kategorisering fremfor bare bedriftens interne produktinndeling.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Strategi og merkeposisjonering_oppdatert versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 3,
+          "q": "Hvorfor er det viktig å skille stimulusbaserte og minnebaserte valg?",
+          "originalAnswer": "- Fordi det er to svært forskjellige ting. Et stimulus basert valg avhenger av at konsumenten ser eller får annen informasjon om produktet i forbindelse med kjøpsprosessen. Et minnebasert valg går ut på at konsumenten på egenhånd kommer på merket, og bestemmer seg for å kjøpe det merket kun ut fra minnet. Det er særlig det minnebaserte valget som er vanskelig å få på plass for mindre aktører.",
+          "id": "sol2-kap-13-q03",
+          "a": "Stimulusbaserte valg støttes av alternativer og signaler kunden møter i situasjonen, for eksempel en butikkhylle eller en produktliste. Minnebaserte valg krever at kunden selv henter frem relevante merker og alternativer. Det gir ulike markedsføringsoppgaver: synlighet og gjenkjenning i situasjonen versus fremkalling og sterke koblinger til behov og kategori. Mange kjøp kombinerer begge; minnebasert valg betyr ikke at kunden utelukkende bruker minnet gjennom hele prosessen.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Strategi og merkeposisjonering_oppdatert versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 4,
+          "q": "Hvilke fundamentale motiv har kundene for å kjøpe et produkt?",
+          "originalAnswer": "- Man skiller mellom tre fundamentale motiv for kjøp: Funksjonelle motiver, opplevelsesbaserte motiver, og og symbolske motiver.",
+          "id": "sol2-kap-13-q04",
+          "a": "Tre fundamentale motiver er funksjonelle motiver (løse en praktisk oppgave), opplevelsesbaserte motiver (nytelse, følelser og sansing) og symbolske motiver (identitet, selvbilde og sosial tilhørighet). Samme produkt kan fylle alle tre. En kaffebar kan gi koffein, en hyggelig pause og et sted å uttrykke livsstil. Begrunn hvilke motiver som er viktigst for målgruppen og situasjonen i caset.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Strategi og merkeposisjonering_oppdatert versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 5,
+          "q": "Hva er de tre stegene i markedssegmentering?",
+          "originalAnswer": "- De tre stegene i markedssegmentering er: Identifisere verdiønsker, dele markedet inn i segmenter, velge segmenter.",
+          "id": "sol2-kap-13-q05",
+          "a": "Tre sentrale steg er: 1) identifisere verdiønsker, 2) dele markedet inn i grupper med relevante likheter og forskjeller, 3) velge hvilke segmenter bedriften skal rette seg mot. Segmenteringen skal være nyttig for beslutninger om verdiforslag og virkemidler. En liste over aldersgrupper er ikke tilstrekkelig hvis gruppene ikke skiller seg i behov eller respons på tilbudet.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Strategi og merkeposisjonering_oppdatert versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 6,
+          "q": "Hva er forskjellen på a priori og empirisk segmentering?",
+          "originalAnswer": "- A priori segmentering er en antagelse om hvordan markedet er segmentert. Det høres søkt ut, men ofte har man ikke ressurser til omfattende undersøkelser om faktisk segmentering og må med dette anta et segment. Empirisk segmentering omhandler forskningsbaserte tall, og bygger da på harde fakta, kontra et kvalifisert gjett. Det er fire empiriske metoder; Behovssegmentering, person/situasjonssegmentering, psykografisk segmentering, geodemografisk segmentering.",
+          "id": "sol2-kap-13-q06",
+          "a": "Ved a priori-segmentering bestemmes inndelingskriteriene på forhånd, for eksempel alder, livsfase eller situasjon. Ved empirisk segmentering utledes grupper fra observerte data, for eksempel en klyngeanalyse av verdiønsker. A priori er ikke nødvendigvis gjetning; også en forhåndsbestemt inndeling kan undersøkes empirisk. Empiriske grupper er heller ikke en objektiv fasit: de avhenger av variabler, utvalg og analyse. Behov, person/situasjon, psykografi og geografi/demografi er mulige grunnlag, ikke bare fire gjensidig utelukkende statistiske metoder.",
+          "reviewNote": "Rettet skillet mellom a priori og empirisk segmentering; a priori kan også være datastøttet.",
+          "sources": [
+            "Forelesning: Strategi og merkeposisjonering_oppdatert versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 7,
+          "q": "Hva er de viktigste kriteriene for valg av segment?",
+          "originalAnswer": "- Det er en rekke sentrale kriterier man bør oppfylle for å bli valgt som segment: \n\t\t\t- Er segmentet attraktivt for oss, og er vi attraktive for segmentet? \n\t\t\t- Er segmentet målbart?\n\t\t\t- Er segmentet stort nok, og er det varig? \n\t\t\t- Er det forenlig med andre segmenter vi er i?\n\t\t\t- Er segmentet tilgjengelig? \n\t\t\t- Er segmentet forenlig med etiske verdier og forretningside?",
+          "id": "sol2-kap-13-q07",
+          "a": "Vurder gjensidig attraktivitet: kan vi skape verdi for segmentet, og kan det bli lønnsomt for oss? Segmentet bør kunne identifiseres og måles, være stort og varig nok og være tilgjengelig gjennom relevante kanaler. Det bør passe bedriftens ressurser, øvrige segmenter, forretningsidé og etiske rammer. Konkurranseintensitet og betjeningskostnader inngår også. Begrunn valget samlet fremfor å velge størst segment automatisk.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Strategi og merkeposisjonering_oppdatert versjon"
+          ],
+          "references": []
+        }
+      ],
+      "id": "sol2-kap-13"
+    },
+    {
+      "chapter": 14,
+      "title": "Merkeposisjonering",
+      "cards": [
+        {
+          "number": 1,
+          "q": "Hva menes med merkeposisjonering?",
+          "originalAnswer": "- Merkeposisjonering handler om å klargjøre hvilke assosiasjoner vi ønsker at kundene skal ha til merkevaren. Det betyr altså at merkeposisjonering handler om hvordan kunder oppfatter merket i dag, og hvordan vi ønsker at kunder skal oppfattet merket i fremtiden. Det samme er tilfellet for de interne i bedriften, altså hvordan vi ser på oss selv, og hvordan vi vil se på oss selv som organisasjon.",
+          "id": "sol2-kap-14-q01",
+          "a": "Merkeposisjonering klargjør hvilken plass og hvilke assosiasjoner merket skal ha i målgruppens bevissthet relativt til alternativer. Arbeidet kobler dagens oppfatning til en ønsket posisjon som er relevant, troverdig og mulig å levere. Fire perspektiver er reell intern, ideell intern, reell ekstern og ideell ekstern oppfatning. Skill kartleggingen av dagens nettverk fra idealnettverket som viser ønsket fremtidig posisjon.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Strategi og merkeposisjonering_oppdatert versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 2,
+          "q": "Hvorfor er merkeposisjonering av grunnleggende betydning for markedsførere?",
+          "originalAnswer": "- Merkeposisjonering er av grunnleggende betydning for markedsførere, fordi det tjener som et effektivt målbilde. Det gir markedsførere en ide om hvor man er, og hvordan man oppfattes, kontra hvordan man ønsker at man skal oppfattes. Det er jo nettopp å tette dette gapet som er jobben til markedsføreren.",
+          "id": "sol2-kap-14-q02",
+          "a": "Posisjoneringen gir retning for produkt, pris, verdikjede og kommunikasjon og samler organisasjonen om et ønsket målbilde. Den viser hvilke assosiasjoner som skal styrkes, bygges eller endres relativt til konkurrenter. Uten et slikt mål kan virkemidlene trekke i ulike retninger. Den må være forankret i både kundens valgdrivere og bedriftens evne til å levere, ikke bare i et kreativt slagord.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Strategi og merkeposisjonering_oppdatert versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 3,
+          "q": "Hvilke åtte kjennetegn har effektive merkeposisjoneringer?",
+          "originalAnswer": "- Posisjoneringen refererer til en etablert mental kategori i målgruppen(e)\n\t\t- Posisjoneringen er forankret i sentrale drivere for valg i den aktuelle kategorien. \n\t\t- Posisjoneringen konkretiserer og tydeliggjør merkets differensiering\n\t\t- Posisjoneringen bygger på etablerte assosiasjoner til merkevaren (hvis den er kjent - og det finnes positive assosiasjoner å bygge videre på).\n\t\t- Differensieringen er forankret i bedriftens strategiske ressurser\n\t\t- Posisjoneringen er vanskelig å kopiere\n\t\t- Posisjoneringen gir muligheten for å kombinere langsiktige, strategiske mål og kortsiktige, taktiske mål for merkevaren. \n\t\t- Posisjoneringen appellerer til en kundegruppe som er stor nok til å være lønnsom.",
+          "id": "sol2-kap-14-q03",
+          "a": "Effektiv posisjonering: 1) viser til en etablert mental kategori, 2) er forankret i sentrale valgdrivere, 3) tydeliggjør differensiering, 4) bygger på nyttige etablerte merkeassosiasjoner der slike finnes, 5) forankrer differensieringen i strategiske ressurser, 6) er vanskelig å kopiere, 7) forener langsiktige strategiske og kortsiktige taktiske mål, 8) appellerer til en kundegruppe stor nok til å være lønnsom. Bruk punktene til å begrunne og kvalitetssikre et konkret forslag.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Strategi og merkeposisjonering_oppdatert versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 4,
+          "q": "Hvilke komponenter består IN-modellen av?",
+          "originalAnswer": "- IN-modellen består av: intern og ekstern analyse, målgruppe og kategorier, paritet og differensiering, idealnettverk.",
+          "id": "sol2-kap-14-q04",
+          "a": "IN-modellen omfatter intern og ekstern analyse, valg av målgruppe og mental kategori, avklaring av paritets- og differensieringsfaktorer og utforming av idealnettverk. Den eksterne analysen gir innsikt i kunder, valgdrivere og merkeassosiasjoner relativt til konkurrenter. Den interne analysen vurderer ressurser og leveranseevne. Idealnettverket samler den ønskede posisjonen i relevante koblinger mellom merket og primære og sekundære assosiasjoner.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Strategi og merkeposisjonering_oppdatert versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 5,
+          "q": "Hvilket informasjonsgrunnlag treng for å bruke IN-modellen?",
+          "originalAnswer": "- For å benytte IN-modellen trenger man informasjonsgrunnlaget fra første trinn, altså både en intern og en ekstern analyse av virksomheten. Mer presist: Fundamentet for posisjoneringsarbeidet er ekstern innsikt om kundesegmenter og merkevarens styrker og svakheter, samt intern innsikt om bedriftens strategiske ressurser.",
+          "id": "sol2-kap-14-q05",
+          "a": "Det trengs ekstern innsikt i målgruppens verdiønsker, mentale kategori, valgdrivere og eksisterende assosiasjonsnettverk til eget merke og konkurrenter. Internt må man kjenne strategiske ressurser, aktiviteter og evnen til å levere de ønskede fordelene over tid. Driveranalyse, intervjuer og nettverkskartlegging kan gi grunnlag. I en eksamenscase må du skille oppgitte funn fra egne rimelige antakelser og begrunne hvilke undersøkelser som mangler.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Strategi og merkeposisjonering_oppdatert versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 6,
+          "q": "Hva består idealnettverk av?",
+          "originalAnswer": "- Idealnettverket består av primær og sekundærassosiasjoner, som blant seg har differensieringsfaktorer og paritetsfaktorer.",
+          "id": "sol2-kap-14-q06",
+          "a": "Et idealnettverk viser merket i sentrum, ønskede primærassosiasjoner direkte knyttet til merket og sekundærassosiasjoner som konkretiserer eller understøtter dem. Både primære og sekundære assosiasjoner kan ha roller som paritetsfaktor (POP) eller differensieringsfaktor (POD). Tegn meningsfulle forbindelser og begrunn dem. Nettverket er et strategisk målbilde; det må ikke fremstilles som målte kundeoppfatninger.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Strategi og merkeposisjonering_oppdatert versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 7,
+          "q": "Hvilke krav stilles til primærassosiasjonene i idealnettverket?",
+          "originalAnswer": "- Primærassosiasjonene i idealnettverket må være en direkte driver for valg/vurdering som skaper en ekstra effekt i samspill med andre drivere. Eller ha en direkte effekt på merkevurderingen, men ikke gi et strategisk fortrinn.",
+          "id": "sol2-kap-14-q07",
+          "a": "Primærassosiasjonene skal være sentrale, relevante drivere for valg eller merkevurdering i målgruppen og kategorien. De kan gi et strategisk fortrinn (primær POD) eller oppfylle forventninger alle aktuelle merker må møte (primær POP). Vurder også hvordan driverne virker sammen. Valget må støttes av ekstern innsikt og intern leveranseevne. Ikke velg en assosiasjon som primær bare fordi bedriften liker den; sekundærassosiasjoner må konkretisere og støtte primærnivået.",
+          "reviewNote": "Presisert kravet om relevante valgdrivere og skillet mellom primær POP og POD.",
+          "sources": [
+            "Forelesning: Strategi og merkeposisjonering_oppdatert versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 8,
+          "q": "Hvilke fire roller kan bærekraft ha i merkeposisjoneringen?",
+          "originalAnswer": "- Det kan være et direkte strategisk fortrinn, det kan være et direkte ikke-strategisk fortrinn, det kan være et indirekte strategisk fortrinn eller en sekundær paritetsfaktor. Disse heter henholdsvis: Primær differensieringsfaktor, primær paritetsfaktor, sekundær differensieringsfaktor og sekundær paritetsfaktor.",
+          "id": "sol2-kap-14-q08",
+          "a": "Bærekraft kan være: 1) primær differensieringsfaktor – direkte valgdriver og strategisk fortrinn, 2) primær paritetsfaktor – direkte valgdriver, men forventet eller lett tilgjengelig også hos konkurrenter, 3) sekundær differensieringsfaktor – støtter andre valgdrivere og gir et strategisk fortrinn, 4) sekundær paritetsfaktor – støtter posisjonen uten å differensiere strategisk. Rollen må begrunnes for den konkrete målgruppen og kategorien.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Strategi og merkeposisjonering_oppdatert versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 9,
+          "q": "Hvilke forhold avgjør hvilken rolle bærekraft bør ha i merkeposisjoneringen?",
+          "originalAnswer": "- Forhold som avgjør hvilken rolle det bør ha i merkeposisjoneringen er om det er en direkte driver for valg av produktet eller ikke (avgjør om det er en primær eller sekundær posisjon, og om det gir et strategisk fortrinn (avgjør om det er differanse eller paritet).",
+          "id": "sol2-kap-14-q09",
+          "a": "Undersøk først om bærekraft har en direkte betydning for valg, eller hovedsakelig påvirker andre assosiasjoner som kvalitet eller tillit. Det avgjør primær versus sekundær rolle. Undersøk deretter om bedriften kan levere et relevant og troverdig fortrinn relativt til konkurrenter over tid. Det avgjør differensiering versus paritet. Målgruppens prioriteringer, kategoriens forventninger, dokumentasjon og strategiske ressurser er sentrale. Bærekraft bør ikke automatisk gjøres til hovedbudskap.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Strategi og merkeposisjonering_oppdatert versjon"
+          ],
+          "references": []
+        }
+      ],
+      "id": "sol2-kap-14"
+    },
+    {
+      "chapter": 15,
+      "title": "Produkt- og innovasjonsbeslutninger",
+      "cards": [
+        {
+          "number": 1,
+          "q": "Hva kjennetegner tradisjonelle produktutviklingsmodeller?",
+          "originalAnswer": "- Tradisjonelle produktutviklingsmodeller kjennetegnes typisk ved at de har bestemte aktiviteter som utgjør en prosess for produktutvikling. Typiske aktiviteter kan være målsetting, idegenerering, utvelgelse, økonomisk analyse, utvikling, markedstesting og lansering.",
+          "id": "sol2-kap-15-q01",
+          "a": "Tradisjonelle produktutviklingsmodeller beskriver en strukturert prosess fra idé til marked, ofte med vurderinger og beslutningsporter underveis. Vanlige aktiviteter er målsetting, idégenerering, utvelgelse, økonomisk analyse, utvikling, markedstesting og lansering. Hensikten er å redusere usikkerhet og prioritere ressurser. Prosessen kan fremstilles trinnvis, men praksis kan kreve iterasjon og tilbakemeldinger. En gjennomført prosess er ikke i seg selv garanti for at produktet skaper kundeverdi.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Innovasjon og bærekraft full versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 2,
+          "q": "Hvilke evner trengs for å lykkes med innovasjon?",
+          "originalAnswer": "- For å lykkes med innovasjon kreves noen unike evner, man har den kreative evnen, som omhandler nytenkning, man har den analytiske evnen, som dreier seg om å vurdere en nyvinning ut fra kundenes behov, og potensialet til nyvinningen. Man trenger også en evne til å gjøre produktene tilgjengelige, man må altså ha en evne til å få dem ut på markedet. Og til slutt trenger man også en innovativ evne som er bedriftens evne til å frembringe og markedsføre produkter som lykkes i markedet.",
+          "id": "sol2-kap-15-q02",
+          "a": "Pensumets modell bygger på kreativ evne, analytisk evne og evne til å tilgjengeliggjøre. Kreativ evne frembringer ideer; analytisk evne vurderer kundebehov, bedriftens situasjon og gjennomførbarhet; tilgjengeliggjøring omsetter løsningen til et faktisk tilbud gjennom produkt, pris, distribusjon og kommunikasjon. Innovativ evne er det samlede resultatet, ikke en uavhengig fjerde deleevne. Vurder suksess både fra kundens ståsted og fra bedriftens økonomiske ståsted.",
+          "reviewNote": "Rettet: Innovativ evne er resultatet av de tre deleevnene, ikke en fjerde uavhengig evne.",
+          "sources": [
+            "Forelesning: Innovasjon og bærekraft full versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 3,
+          "q": "Hva skiller produkter og tjenester, og hvilke implikasjoner har disse fordelene for henholdsvis produktinnovasjon og tjenesteinnovasjon?",
+          "originalAnswer": "- Tjenester er i motsetning til produkter heterogene og immaterielle. Dette synet har blitt utfordret noe i nyere tid, og i dagens forskning er det typisk tre ledende modeller for tjenesteinnovasjon. Det er den som ligner på produktinnovasjon: assimilering. Motsetningen er demarkasjon, som sier at tjenesteinnovasjon må behandles som noe helt annet. Men så råder det også en tredje fremstilling. En syntesefremstilling, som ser likhetstrekk, men også unike trekk, med begge sider.",
+          "id": "sol2-kap-15-q03",
+          "a": "I vid forstand omfatter produkter også tjenester; sammenligningen gjelder ofte fysiske varer versus tjenester. Tjenester er gjerne mindre håndgripelige, mer variable og avhengige av samspill med kunden, og produksjon og bruk kan falle sammen. Det øker betydningen av prosess, ansatte, kundedeltakelse og testing av faktisk tjenesteopplevelse. Skillene er ikke absolutte. Assimilering bruker etablerte innovasjonsmodeller, demarkasjon fremhever tjenesters særtrekk, mens syntese kombinerer felles prinsipper med relevante forskjeller.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Innovasjon og bærekraft full versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 4,
+          "q": "Hvorfor er forretningsmodellinnovasjon viktig for å lykkes med produktinnovasjon og tjenesteinnovasjon?",
+          "originalAnswer": "- Forretningsmodeller beskriver hvordan en organisasjon skaper, leverer og fanger verdi. Chesbrough (2010) sier at potensialet for en dårlig produktinnovasjon omgitt av en god forretningsmodell er tilsvarende som en god produktinnovasjon omgitt av en dårlig forretningsmodell.",
+          "id": "sol2-kap-15-q04",
+          "a": "Forretningsmodellen beskriver hvordan virksomheten skaper, leverer og fanger verdi. Selv en teknisk god innovasjon kan mislykkes hvis kunden ikke får tilgang, betalingsmodellen ikke passer eller kostnadene overstiger inntektene. Endringer i abonnement, partnerskap, kanal eller eierskap kan gjøre innovasjonen levedyktig. Poenget er at produkt-/tjenesteinnovasjon og forretningsmodell må passe sammen. Det er ikke grunnlag for å hevde at en dårlig innovasjon med god modell alltid tilsvarer en god innovasjon med dårlig modell.",
+          "reviewNote": "Fjernet den bastante likestillingen tillagt Chesbrough; beholdt poenget om samsvar mellom innovasjon og forretningsmodell.",
+          "sources": [
+            "Forelesning: Innovasjon og bærekraft full versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 5,
+          "q": "Hvordan kan man legge til rette for innovasjon ut fra de tre perspektivene: 1) Samskaping og innovasjon, 2) innovasjonsplattform, og 3) Tjenestedominant logikk?",
+          "originalAnswer": "- Med samskaping og innovasjon kan man legge til rette for innovasjon gjennom dialog, informasjonstilgang, transparens og risiko. \n\t\t- Med innovasjonsplattform tilrettelegges det for innovasjon gjennom læring, sosial identitet, status og hedoniske fordeler. \n\t\t- Med tjenestedominant logikk tilrettelegges det for innovasjon gjennom: tjenestedominas, interaksjon i nettverk, verdiforslag og kundefokus.",
+          "id": "sol2-kap-15-q05",
+          "a": "Samskaping: involver kunder og andre aktører i problemforståelse, ideer og testing; DART vektlegger dialog, tilgang, risikovurdering og transparens. Innovasjonsplattform: skap en arena hvor deltakere kan bidra og bygge videre på hverandre, med motivasjon gjennom blant annet læring, tilhørighet, status og opplevelse. Tjenestedominant logikk: forstå verdi som noe som realiseres i bruk gjennom aktørenes ressursintegrasjon; bedriften tilbyr verdiforslag og støtter samspillet. I alle tre perspektiver må innsikten omsettes til løsninger som faktisk skaper verdi.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Innovasjon og bærekraft full versjon"
+          ],
+          "references": []
+        }
+      ],
+      "id": "sol2-kap-15"
+    },
+    {
+      "chapter": 16,
+      "title": "Prisbeslutninger",
+      "cards": [
+        {
+          "number": 1,
+          "q": "Hvordan kan forventinger spille ulike roller for hvordan konsumenten oppfatter prisen?",
+          "originalAnswer": "- Forventninger og forventet verdi spiller en rolle for konsumentens oppfatning av prisen, fordi en høyere forventet verdi, også vil resultere i at kunden er villig til å betale mer for produktet. Dette er selvforklarende.",
+          "id": "sol2-kap-16-q01",
+          "a": "Kunden kan sammenligne prisen med forventet pris eller en referansepris; avvik kan oppleves som gunstig eller urimelig. Prisen kan også fungere som signal om kvalitet og dermed påvirke forventet verdi, særlig når kvaliteten er vanskelig å vurdere. Forventet verdi påvirker betalingsvilje, og erfaringene etter kjøpet vurderes mot forventningene. Høy pris gir derfor ikke automatisk høy verdi eller tilfredshet. Skill mellom forventninger om pris, kvalitet og samlet nytte.",
+          "reviewNote": "Utfylt roller for referansepris, kvalitetssignal, forventet verdi og tilfredshet.",
+          "sources": [
+            "Forelesning: Pris og verdikjeder_full versjon",
+            "Appendiks: Prisbeslutninger"
+          ],
+          "references": []
+        },
+        {
+          "number": 2,
+          "q": "Hva menes med netto positiv differanseverdi?",
+          "originalAnswer": "- Med netto positiv differanseverdi betyr det at den potensielle verdien til produktet ditt ligger over referanseverdien. Dette er positivt fordi det som oftest betyr at du kan ta en høyere pris enn konkurrenten, fordi du tilbyr bedre tjenester.",
+          "id": "sol2-kap-16-q02",
+          "a": "Netto differanseverdi er verdien av produktets fordeler minus ulempene relativt til kundens beste relevante alternativ. Den er netto positiv når fordelene samlet er mer verdt enn ulempene. Eksempel: spart tid verdsettes til 300 kroner og ekstra vedlikehold til 100 kroner; netto differanseverdi er +200. Sammen med referanseverdien gir dette et anslag på potensiell økonomisk verdi. Kunden må forstå og tro på fordelen før den nødvendigvis gir høyere betalingsvilje.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Pris og verdikjeder_full versjon",
+            "Appendiks: Prisbeslutninger"
+          ],
+          "references": []
+        },
+        {
+          "number": 3,
+          "q": "Hvilken rolle bør ulike typer verdier ha for at vi skal kunne fastsette et fornuftig prisvindu?",
+          "originalAnswer": "- For å fastsette et fornuftig prisvindu bør vi ha god kontroll på kostnadsnivået vårt, referanseverdien og differanseverdien. En positiv differanseverdi tilsier at vi kan ha en pris mellom referanseverdien og differanseverdien + referanseverdien. En negativ referanseverdi tilsier at vi kan ha en pris mellom kostnadsnivået vårt og referanseverdien - differanseverdien.",
+          "id": "sol2-kap-16-q03",
+          "a": "Bruk referanseverdi og netto differanseverdi til å vurdere kundens potensielle verdi, og kostnader til å vurdere økonomisk forsvarlig pris. Et forenklet verdibasert tak er referanseverdi + netto differanseverdi, men opplevd verdi, konkurranse og usikkerhet kan gi et lavere praktisk tak. Ved referanseverdi 1 000 og differanseverdi −200 er anslått verdi 800, ikke 1 200. Kostnader påvirker gulvet og lønnsomheten; relevant kostnadsbegrep avhenger av tidshorisonten. Det er ikke en generell regel at gulvet ved positiv differanseverdi må være referanseverdien.",
+          "reviewNote": "Rettet «negativ referanseverdi» til negativ differanseverdi og avklart pristak, gulv og fortegn.",
+          "sources": [
+            "Forelesning: Pris og verdikjeder_full versjon",
+            "Appendiks: Prisbeslutninger"
+          ],
+          "references": []
+        },
+        {
+          "number": 4,
+          "q": "Hvorfor er det ofte vanskelig å fastsette en prisstruktur når ulike kundegrupper har ulike verdiønsker?",
+          "originalAnswer": "- Det er vanskelig å fastsette en prisstruktur fordi en hard avgrensning av de ulike segmentene kan være krevende. Det kan også være vanskelig å forklare en ulik pris til ulike kunder.",
+          "id": "sol2-kap-16-q04",
+          "a": "Ulike kundegrupper kan verdsette forskjellige egenskaper, ha ulik betalingsvilje og være vanskelige å skille i praksis. Billige tilbud kan kannibalisere dyrere, og prisforskjeller kan oppleves som urettferdige. Bedriften må derfor utforme forståelige prisgjerder, versjoner eller pakker basert på reelle behov og betjeningskostnader. Vurder også lekkasje mellom segmentene og om den økte kompleksiteten lønner seg.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Pris og verdikjeder_full versjon",
+            "Appendiks: Prisbeslutninger"
+          ],
+          "references": []
+        },
+        {
+          "number": 5,
+          "q": "Tenk på betydningen av verdikommunikasjon og referansepris. Hvordan vil dette påvirke muligheten for å kunne fastsette et fornuftig prisvindu?",
+          "originalAnswer": "- Ved god verdikommunikasjon og referansepris vil man kunne sette prisen høyere i prisvinduet sitt. En god referansepris er avgjørende når vinduet skal bestemmes, mens god kommunikasjon av verdien man tilbyr muliggjør det øvre taket å være høyere fordi kunden er mer klar over verdien produktet produserer.",
+          "id": "sol2-kap-16-q05",
+          "a": "En relevant referansepris påvirker hva kunden sammenligner tilbudet med. Verdikommunikasjon kan gjøre reelle fordeler og besparelser forståelige og troverdige, slik at opplevd verdi nærmer seg potensiell verdi. Da kan en høyere pris bli akseptabel. Kommunikasjon skaper likevel ikke automatisk bedre faktisk ytelse, og en vilkårlig høy referanse gjør ikke et urealistisk pristak forsvarlig. Skill kundens prisanker fra referansealternativets økonomiske verdi og dokumenter differanseverdien.",
+          "reviewNote": "Skilt bedre kommunikasjon av reell verdi fra en faktisk økning i produktets ytelse.",
+          "sources": [
+            "Forelesning: Pris og verdikjeder_full versjon",
+            "Appendiks: Prisbeslutninger"
+          ],
+          "references": []
+        },
+        {
+          "number": 6,
+          "q": "Hva er prisskumming, og når brukes det?",
+          "originalAnswer": "- Prisskumming er en prisingsstrategi som tar sikte på høy margin og lavt volum. Det benyttes dersom man har en konkurransefortrinn som er vanskelig å kopiere og/eller dersom man har lave produksjonsmuligheter. Fordeler er svært gode marginer per salg, mens ulemper er at det incentiverer flere produsenter til å komme på banen og man kaprer ofte ikke så store deler av kundemassen.",
+          "id": "sol2-kap-16-q06",
+          "a": "Prisskumming innebærer å starte med høy pris for å hente høy margin fra kunder med høy betalingsvilje, ofte før konkurransen øker og eventuelt før prisen senkes. Det kan passe ved nyhet, differensiering, vanskelig vurderbar kvalitet eller begrenset produksjonskapasitet. Strategien kan gi god inntjening per enhet, men begrense volum og tiltrekke konkurrenter. Vurder etterspørsel, kopierbarhet og kapasitet; et varig konkurransefortrinn er gunstig, men ikke et absolutt krav for skumming.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Pris og verdikjeder_full versjon",
+            "Appendiks: Prisbeslutninger"
+          ],
+          "references": []
+        }
+      ],
+      "id": "sol2-kap-16"
+    },
+    {
+      "chapter": 17,
+      "title": "Verdikjedebeslutninger",
+      "cards": [
+        {
+          "number": 1,
+          "q": "Hvilke funksjoner skal verdikjeden ivareta?",
+          "originalAnswer": "- Verdikjeden har som mål å ivareta funksjoner som knytter selger og kjøper sammen. Det er en rekke ulike funksjoner i verdikjeden som den skal ivareta. Blant annet fysisk distríbusjon, eierskap, promotering, forhandling, informasjon, finansiering, risikotaking, ordrebehandling og betaling.",
+          "id": "sol2-kap-17-q01",
+          "a": "Verdikjeden og markedskanalene knytter produsent og kunde sammen og gjør tilbudet tilgjengelig. Sentrale funksjoner er fysisk distribusjon, overføring av eierskap, promotering, forhandling, informasjon, finansiering, risikotaking, ordrebehandling og betaling. Funksjonene må løses selv om et mellomledd fjernes; de overtas av andre aktører eller kunden. I en case: vurder hvem som løser hver funksjon best og til hvilken samlet kostnad.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Pris og verdikjeder_full versjon",
+            "Korreksjon: Tabell 17.1"
+          ],
+          "references": []
+        },
+        {
+          "number": 2,
+          "q": "Hvilke fire sentrale dimensjoner må man ta hensyn til ved utforming av verdikjeder?",
+          "originalAnswer": "- Ved utforming av verdikjeder må man ta hensyn til verdikjedelengde, verdikjedebredde, netthandel og multiple verdikjeder og verdikjedeintegrasjon.",
+          "id": "sol2-kap-17-q02",
+          "a": "Fire dimensjoner er verdikjedelengde (antall mellomledd), verdikjedebredde (antall og type aktører på hvert nivå), netthandel og multiple verdikjeder (hvilke kanaler som kombineres), og verdikjedeintegrasjon (hvordan aktørene styres og koordineres). Valgene påvirker rekkevidde, kundeverdi, kostnader, kontroll og konflikter. En kort kanal er ikke automatisk billigst eller best; vurder funksjonene som fortsatt må utføres.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Pris og verdikjeder_full versjon",
+            "Korreksjon: Tabell 17.1"
+          ],
+          "references": []
+        },
+        {
+          "number": 3,
+          "q": "Hvilke faktorer er viktige for en produsents valg av henholdsvis intensiv og selektiv verdikjede?",
+          "originalAnswer": "- Det som er viktig for produsenten er hvor stor påvirkning den selv ønsker på forbrukeren, og fremstillingen av produktet. Det kommer også litt an på hvor eksklusiv produsenten ønsker å fremstå. En selektiv verdikjede vil redusere markedet produsenten når, men vil øke eksklusiviteten, og påvirkningen til produsenten over verdikjeden.",
+          "id": "sol2-kap-17-q03",
+          "a": "Intensiv distribusjon prioriterer bred tilgjengelighet og passer ofte hyppige kjøp hvor bekvemmelighet er viktig. Selektiv distribusjon bruker utvalgte forhandlere og kan gi bedre service, kompetanse, presentasjon og kontroll. Vurder kundens kjøpsatferd, produktets kompleksitet, ønsket merkeopplevelse, geografisk dekning, økonomi og forhandlernes motivasjon. Selektivitet kan støtte eksklusivitet, men gir ikke automatisk høyere opplevd verdi eller lønnsomhet.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Pris og verdikjeder_full versjon",
+            "Korreksjon: Tabell 17.1"
+          ],
+          "references": []
+        },
+        {
+          "number": 4,
+          "q": "Hvilke konflikter kan oppstå når bedrifter opererer flere alternative verdikjeder for samme produkt?",
+          "originalAnswer": "- Når bedrifter opererer med flere alternative verdikjeder for samme produkt kan det oppstå både interne- og eksterne konflikter, interne konflikter kan oppstå internt i organisasjonen, for eksempel ved etableringen av en nettbutikk, som tar markedsandeler, og ressurser fra den fysiske virksomheten i virksomheten. Eksterne konflikter kan handle om at detaljister blir misfornøyd med produsenten, dersom han oppretter en nettbutikk med egne produkter som konkurrerer direkte med detaljisten.",
+          "id": "sol2-kap-17-q04",
+          "a": "Interne konflikter kan oppstå når nettbutikk og fysisk butikk konkurrerer om salg, ressurser og resultatansvar. Eksterne konflikter oppstår når produsentens direktekanal konkurrerer med forhandlerne, eller når kanaler har ulike priser, sortiment eller vilkår. Kundedata, provisjon og hvem som får æren for salget kan også skape konflikt. Løsninger kan være tydelige roller, samordnet insentivsystem og en kanalstruktur hvor aktørene fortsatt har grunn til å samarbeide.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Pris og verdikjeder_full versjon",
+            "Korreksjon: Tabell 17.1"
+          ],
+          "references": []
+        },
+        {
+          "number": 5,
+          "q": "Hva menes med begrepet omnikanaler - og hva er fordelen med omnikanaler?",
+          "originalAnswer": "- Omnikanaler handler om at kunden skal oppleve de ulike verdikjedene som ett. Det betyr at nettbutikken og den fysiske butikken skal være integrert på en måte som gjør at kunden fritt kan bytte fra telefonen til butikken, og alle data overføres også. Fordelene er at man enklere kan holde kunden innenfor sitt eget økosystem, og slippe lekkasje av kunder til andre produsenter. På denne måten kan man bygge sterkere kunderelasjoner og gi bedre kundeopplevelser som skaper merverdi både for kunder og bedriften.",
+          "id": "sol2-kap-17-q05",
+          "a": "Omnikanal innebærer at kanalene koordineres slik at kunden opplever en sammenhengende reise og kan bytte mellom dem. Kunden kan for eksempel undersøke på nett, få råd i butikk og hente eller returnere et nettkjøp der. Det krever samspill i informasjon, prosesser, lager og service. Fordelene kan være mindre friksjon, bedre tilgjengelighet og sterkere relasjoner. Det betyr ikke at alle persondata fritt kan overføres; personvern og relevante samtykker må ivaretas.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Pris og verdikjeder_full versjon",
+            "Korreksjon: Tabell 17.1"
+          ],
+          "references": []
+        },
+        {
+          "number": 6,
+          "q": "Hva mener vi med verdikjedeintegrasjon, og hvilke former for verdikjedeintegrasjon har vi?",
+          "originalAnswer": "- Verdikjedeintegrasjon handler om at selskapene i verdikjeden må samarbeide for å skape størst mulig synergieffekt. Man har i hovedsak fire former for verdikjedeintegrasjon, markedsbasert verdikjede, administrert verdikjede, kontraktsbasert verdikjede og selskapsintegrert verdikjede. Det som skiller de ulike formene er hvor integrert de ulike verdikjedene.",
+          "id": "sol2-kap-17-q06",
+          "a": "Verdikjedeintegrasjon handler om hvordan aktørenes aktiviteter styres og samordnes. Pensum skiller mellom markedsbasert koordinering gjennom selvstendige aktørers handler, administrert koordinering gjennom en dominerende aktørs innflytelse, kontraktsbasert koordinering gjennom avtaler og selskapsintegrert koordinering gjennom felles eierskap. Disse innebærer ulik kontroll, fleksibilitet og ressursbinding. Velg form ut fra koordineringsbehov, usikkerhet og avhengighet, ikke ut fra at mest mulig integrasjon alltid er best.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Pris og verdikjeder_full versjon",
+            "Korreksjon: Tabell 17.1"
+          ],
+          "references": []
+        },
+        {
+          "number": 7,
+          "q": "Hva menes med relasjonsspesifikke investeringer, og hvordan påvirker slike investeringer behovet for kontroll i verdikjeden?",
+          "originalAnswer": "- Med relasjonsspesifikke investeringer menes investeringer som gjennomføres på ønske av selskaper man har relasjoner med, for at man skal føre produktene deres i butikken sin. Slike investeringer er ofte kostbare, og økte relasjonsspesifikke investeringer øker behovet for kontroll i verdikjeden, fordi den som har gjennomført investeringen har mer å tape dersom forholdet skjærer seg.",
+          "id": "sol2-kap-17-q07",
+          "a": "Relasjonsspesifikke investeringer har vesentlig lavere verdi utenfor den bestemte relasjonen. Eksempler er spesialutstyr, systemtilpasning eller opplæring som bare passer én samarbeidspartner. De skaper avhengighet og risiko for at motparten utnytter situasjonen etter at investeringen er gjort. Det øker behovet for sikring, for eksempel langsiktige avtaler, felles investeringer, kontroll eller eierskap. Investeringen trenger ikke være gjort på motpartens uttrykkelige ønske for å være relasjonsspesifikk.",
+          "reviewNote": "Rettet definisjonen til investeringens reduserte verdi utenfor relasjonen.",
+          "sources": [
+            "Forelesning: Pris og verdikjeder_full versjon",
+            "Korreksjon: Tabell 17.1"
+          ],
+          "references": []
+        }
+      ],
+      "id": "sol2-kap-17"
+    },
+    {
+      "chapter": 18,
+      "title": "Kommunikasjonsbeslutninger",
+      "cards": [
+        {
+          "number": 1,
+          "q": "Hva kjennetegner de tre typene prosessering vi finner i den utvidede ELM-modellen?",
+          "originalAnswer": "- De tre typene prosessering vi finner i den utvidede ELM-modellen er: Perifer prosessering, passiv prosessering og sentral prosessering. Perifer prosessering er en form for aktiv prosessering, hvor mottakeren ikke er i stand til å forstå hva som blir formidlet. Sentral prosessering er den andre formen for aktiv prosessering hvor mottakeren er i stand til å forstå hva som blir formidlet, og med det aktivt kan endre sine holdninger til merket. Passiv prosessering ble introdusert med den utvidede modellen, og omhandler nettopp det at brukeren ikke aktivt får med seg reklamen. Dette kan fremdeles være effektivt, men innebærer da at brukeren får med seg reklamen gjennom bare at den overhøres, altså at han sensorisk får med seg reklamen, han bare tenker ikke over det,",
+          "id": "sol2-kap-18-q01",
+          "a": "Sentral prosessering innebærer at mottakeren vurderer budskapets relevante argumenter grundig og har motivasjon og mulighet til det. Perifer prosessering innebærer at enklere signaler som kjent avsender eller attraktivitet får større vekt enn grundig argumentvurdering. Det betyr ikke at mottakeren nødvendigvis er ute av stand til å forstå reklamen. Passiv prosessering i pensumets utvidelse innebærer begrenset bevisst oppmerksomhet, hvor eksponering og merkeassosiasjoner likevel kan ha effekt. Standard ELM har to hovedruter; den passive formen tilhører utvidelsen brukt i faget.",
+          "reviewNote": "Rettet forståelsen av perifer prosessering og skilt pensumets utvidelse fra standard ELM.",
+          "sources": [
+            "Forelesning: Kommunikasjonsbeslutninger_full versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 2,
+          "q": "Hvilke syv trinn har modellen for kommunikasjonsplanlegging?",
+          "originalAnswer": "- Kommunikasjonsplanlegging er en omfattende modell, som består av syv steg: Taktisk posisjonering og rolleavklaring, valg av kommunikasjonsmålgruppe og kampanjemål, valg og orientering til leverandør av kreative tjenester, kreativ strategi, mediestrategi, budsjettering og gjennomføring, effekttesting.",
+          "id": "sol2-kap-18-q02",
+          "a": "De syv trinnene er: 1) taktisk posisjonering og rolleavklaring, 2) valg av kommunikasjonsmålgruppe og kampanjemål, 3) valg og orientering av leverandør av kreative tjenester, 4) kreativ strategi, 5) mediestrategi, 6) budsjettering og gjennomføring, 7) effekttesting. Trinnene må henge sammen: målgruppe og mål styrer budskap, kanal og måling. Effekttestingen bør planlegges før gjennomføringen, slik at man har et egnet sammenligningsgrunnlag.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Kommunikasjonsbeslutninger_full versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 3,
+          "q": "Hva kjennetegner gode kommunikasjonsmål?",
+          "originalAnswer": "- Kommunikasjonsmålene bør være valgt i forkant prosjektet, og man bør anvende SMARTT-kriteriene i utarbeidelse av kommunikasjonsmål. SMARTT-kriteriene bygger på at gode kommunikasjonsmål kjennetegnes av at de er spesifikke, målbare, oppnåelige, realistiske, målrettede, og tidsbestemte.",
+          "id": "sol2-kap-18-q03",
+          "a": "Bruk SMARTT slik det er presentert i forelesningen: spesifikke, målbare, oppnåelige, realistiske, rettet mot en spesifikk målgruppe og tidsbestemte. Skill mellom ønsket kommunikasjonseffekt, atferd og økonomisk resultat. Eksempel: «Innen 1. desember skal hjulpet kjennskap i målgruppen 18–25 år øke fra 30 til 45 prosent.» Tallene er et eksempel, ikke et anbefalt nivå. Angi utgangspunkt, ønsket endring, målgruppe, frist og hvordan effekten skal måles.",
+          "reviewNote": "Presisert at targeted betyr rettet mot en bestemt målgruppe.",
+          "sources": [
+            "Forelesning: Kommunikasjonsbeslutninger_full versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 4,
+          "q": "Hvordan oppnå gode effekter via de tre rutene i den utvidede ELM-modellen?",
+          "originalAnswer": "- For å oppnå gode effekter via sentral prosessering kan man spille på humor, kjendiser, vekke nysgjerrighet, vekke frykt og å vekke skyldfølelse. Innenfor perifer prosessering er det særlig kjendiser, kjente merkenavn, fremtredende argumenter og slagord som er sentrale virkemidler. Mens innenfor passiv prosessering er det da særlig gjentatte visninger av reklamen og sterke merkeelementer som spiller en sentral rolle for effektiv markedsføring.",
+          "id": "sol2-kap-18-q04",
+          "a": "Sentral rute: gi sterke, relevante og troverdige argumenter og gjør dem enkle å vurdere; sørg for motivasjon og mulighet. Humor eller en kjendis kan vekke oppmerksomhet, men erstatter ikke gode argumenter. Perifer rute: bruk relevante og troverdige signaler som kjent avsender, tydelige merkeelementer eller en passende talsperson. Passiv rute: sørg for enkel eksponering, gjenkjenning, tydelig kobling til merket og passende gjentakelse. Vurder risiko for slitasje og feil merkeattribusjon.",
+          "reviewNote": "Rettet sentral rute: Relevante, sterke argumenter er sentrale; humor og kjendiser erstatter dem ikke.",
+          "sources": [
+            "Forelesning: Kommunikasjonsbeslutninger_full versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 5,
+          "q": "Hva menes med begrepet merkemarkører, hvorfor er disse viktige?",
+          "originalAnswer": "- Med merkemarkører menes distinktive kjennetegn som er unike for merket. Dette er med på å gjøre at merkevaren skiller seg fra konkurrentene, og at reklamen bedre identifiseres med den enkelte aktør.",
+          "id": "sol2-kap-18-q05",
+          "a": "Merkemarkører er særpregede kjennetegn som gjør at kunden kjenner igjen og identifiserer merket, som logo, fargekombinasjon, lyd, form eller figur. De må være tilstrekkelig kjente og knyttet til merket for å fungere godt. De hjelper reklamen å bli husket som reklame for riktig avsender og kan gjøre merket lettere å finne i kjøpssituasjonen. Et dekorativt element er ikke automatisk en effektiv merkemarkør.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Kommunikasjonsbeslutninger_full versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 6,
+          "q": "Hvilke forhold må tas i betraktning for å sette sammen en effektiv kanalmiks?",
+          "originalAnswer": "- Det er særlig tre forhold som er sentrale å ta i betraktning ved valg av en effektiv kanalmiks. Det er kampanjemålene, målgruppens medievaner og medienes kommunikasjonsegenskaper.",
+          "id": "sol2-kap-18-q06",
+          "a": "Kanalmiksen må passe kampanjemålene, målgruppens medievaner og medienes kommunikasjonsegenskaper. Vurder blant annet rekkevidde, frekvens, oppmerksomhet, mulighet for forklaring eller dialog, kontekst, timing og kostnad. Kanalene bør utfylle hverandre og støtte samme posisjon. Planlegg også hvordan samlet effekt skal vurderes; høy klikkrate i én kanal viser ikke nødvendigvis at miksen skaper mest verdi.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Kommunikasjonsbeslutninger_full versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 7,
+          "q": "Hva er betingelsene for effektivt personlig salg?",
+          "originalAnswer": "- Betingelser for effektivt personlig salg er at selgeren klarer å empatisere med kunden, og virkelig sette seg inn i hans behov og mangler. Dersom ikke selgeren klarer å gjøre dette vil han heller ikke klare å tilpasse salgsstrategien sin ovenfor kunden.",
+          "id": "sol2-kap-18-q07",
+          "a": "Effektivt personlig salg krever at selgeren forstår kundens situasjon og behov, lytter, har produktkunnskap og tilpasser dialogen. Tillit, troverdighet og evne til å forklare relevant verdi er sentralt. Selgeren må også kunne håndtere spørsmål, avklare forventninger og følge opp løfter. Empati er viktig, men utilstrekkelig hvis tilbudet ikke passer eller ikke kan leveres. Målet bør være et godt og etisk forsvarlig kundeutfall, ikke bare å presse frem en handel.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Kommunikasjonsbeslutninger_full versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 8,
+          "q": "Hvilke komponenter har en bedriftskultur, og hvorfor er bedriftskulturen viktig i markedsføring?",
+          "originalAnswer": "- Bedriftskulturen består hovedsaklig av verdier, normer og virkelighetsoppfatninger. Alle disse spiller en sentral rolle i bedriftskulturen. Denne er viktig i markedsføringen fordi \"interne\" aktører har særlig stor innflytelse når de snakker med andre om produktet. Dersom majoriteten i bedriften er negative til produktet vil det kunne få store ringvirkninger, og direkte skade virksomheten.",
+          "id": "sol2-kap-18-q08",
+          "a": "Bedriftskulturen består blant annet av delte verdier, normer og virkelighetsoppfatninger. Den påvirker hva ansatte prioriterer og hvordan de faktisk opptrer overfor kunder, samarbeidspartnere og hverandre. Kultur er derfor viktig for at merkevareløftet skal leveres, ikke bare for hva ansatte sier om produktet. Et gap mellom ekstern kommunikasjon og intern praksis kan svekke både kundeverdi og troverdighet. Se på observerbar atferd og insentiver i caset.",
+          "reviewNote": "",
+          "sources": [
+            "Forelesning: Kommunikasjonsbeslutninger_full versjon"
+          ],
+          "references": []
+        },
+        {
+          "number": 9,
+          "q": "Hvordan bør man gå frem for å definere kjerneverdier, og hvordan kan internkommunikasjonen bidra til å styrke etterlevelse av kjerneverdiene?",
+          "originalAnswer": "- Ved valg av kjerneverdier bør man prøve å begrense seg til mellom 3 og 6 sentrale kjerneverdier. Noen av kjerneverdiene bør være instrumentelle i forhold til posisjoneringen, mens andre heller bør spille på sosiale og etiske verdier som er viktige for individene i virksomheten. \n\t\tFor å styrke graden man lykkes med kjerneverdiene er det sentralt at de ansatte får jobbe med hvordan arbeidsoppgavene kan løses bedre i tråd med kjerneoppgavene.",
+          "id": "sol2-kap-18-q09",
+          "a": "Velg få, tydelige og meningsfulle kjerneverdier, for eksempel 3–6 som i notatene. Verdiene bør støtte ønsket posisjon og relevante sosiale og etiske hensyn. Involver ansatte og oversett hvert verdiord til konkrete eksempler på ønsket atferd, prioriteringer og dilemmaer. Internkommunikasjon kan støtte etterlevelse gjennom dialog, trening, historier, tilbakemelding og lederes handlinger. Verdiene må også støttes av belønning og arbeidsprosesser; en plakat alene endrer lite.",
+          "reviewNote": "Utfylt hvordan verdier omsettes til etterlevelse. 3–6 er presentert som notatenes forslag.",
+          "sources": [
+            "Forelesning: Kommunikasjonsbeslutninger_full versjon"
+          ],
+          "references": []
+        }
+      ],
+      "id": "sol2-kap-18"
+    },
+    {
+      "chapter": 19,
+      "title": "Digital markedsføring",
+      "cards": [
+        {
+          "number": 1,
+          "q": "Hvilke fordeler og ulemper har digital markedsføring i forhold til tradisjonell markedsføring?",
+          "originalAnswer": "- Digital markedsføring har en rekke fordeler i form av at man kan få en mye tettere oppfølging til hver kunde. Man kan få mer innsikt i hvordan kunder responderer på markedsføringen, og hvordan den påvirker dem. Det gir altså en mye større datagrunnlag, i tillegg til at det ofte er forholdsvis rimelig. Ulemper kan være at man raskt gjør endringer basert på hva som er lettest å måle, og ikke det som skaper mest verdi, at man ikke har full innsikt i hvilket miljø som ser reklamen, og at færre faktisk får den med seg, fordi man er så vandt til å bare skippe reklamer uten å ense at de er der.",
+          "id": "sol2-kap-19-q01",
+          "a": "Digitale kanaler kan gi målretting, rask testing, interaksjon og detaljerte data om deler av kundereisen. Tiltak kan ofte tilpasses raskt, men er ikke automatisk billige eller effektive. Utfordringer er personvern, annonsetretthet, plattformavhengighet, usikker synlighet og kontroll over annonsekontekst. Lett målbare klikk kan få for stor vekt, og attribusjon viser ikke nødvendigvis årsakseffekt. Tradisjonelle kanaler kan bidra med blant annet bred rekkevidde og andre oppmerksomhetssituasjoner. Velg etter mål og kunde, ikke bare kanalens målemuligheter.",
+          "reviewNote": "",
+          "sources": [
+            "Brukerens kapittelnotater; faglig presisert svarforslag"
+          ],
+          "references": []
+        },
+        {
+          "number": 2,
+          "q": "Hva menes med begrepene organisk trafikk, sporing, re-markedsføring og mikro-konvertering?",
+          "originalAnswer": "- Med organisk trafikk menes trafikk som kommer fra siden naturlig, det betyr at de ikke har kommet via en betalt annonse. Med sporing menes det at man følger med på hva hver kunde gjør på nettsiden, hva den trykker på, ser på og kjøper. Med re-markedsføring menes markedsføring basert på cookies, altså at man søker etter noe, også dukker det opp reklame for det man søker på, rett i etterkant. Men mikro-konvertering menes mindre mål som oppnås. Altså ikke et fullt salg, men kanskje heller at kunden utforsker siden videre etter først å ha klikket seg inn.",
+          "id": "sol2-kap-19-q02",
+          "a": "Organisk trafikk betyr vanligvis besøk fra ubetalte søkeresultater; organisk sosial trafikk er en egen ubetalt kilde. Direktebesøk og henvisninger skilles ofte fra organisk søk i analyseverktøy. Sporing er registrering av bruk og hendelser, på individ- eller aggregert nivå. Re-markedsføring retter kommunikasjon mot personer som tidligere har vist interesse eller hatt kontakt, og kan bruke flere teknologier enn cookies. Mikro-konvertering er et relevant delmål før hovedmålet, som å bestille rådgivning. Sporingsbasert reklame må følge gjeldende regler for personvern og samtykke.",
+          "reviewNote": "Presisert trafikkategorier, sporing og re-markedsføring; ikke all ubetalt trafikk er organisk søk.",
+          "sources": [
+            "Brukerens kapittelnotater; faglig presisert svarforslag"
+          ],
+          "references": []
+        },
+        {
+          "number": 3,
+          "q": "Hvordan kan markedsførere øke trafikken inn på en nettside?",
+          "originalAnswer": "- For å øke trafikken inn på en side kan man betale for annonnser, og plassering på siden, slik at når noen søker opp noe relatert til produktet så har man betalt for at sin side skal være øverst.",
+          "id": "sol2-kap-19-q03",
+          "a": "Øk relevant trafikk gjennom søkemotoroptimalisering, nyttig innhold, betalt søk, passende annonser i andre medier, sosiale kanaler, henvisninger og samarbeid. E-post til mottakere man lovlig kan kontakte og tradisjonell reklame kan også lede til nettsiden. Betalt plassering må skilles fra organisk rangering. Velg tiltak etter målgruppens behov og kundereise, og følg kvalitet, kostnad og verdi av trafikken fremfor bare antall besøk.",
+          "reviewNote": "Utfylt flere trafikkilder enn betalt søk.",
+          "sources": [
+            "Brukerens kapittelnotater; faglig presisert svarforslag"
+          ],
+          "references": []
+        },
+        {
+          "number": 4,
+          "q": "Hvordan kan markedsførere øke verdien av trafikken på en nettside?",
+          "originalAnswer": "- For å øke verdien av trafikken på en nettsiden kan markedsførere gjøre en såkalt konverteringsoptimalisering, hvor man lanserer to forskjellige nettsider, og brukerne blir tilfeldig fordelt på de to sidene, deretter kan man enkelt lese av hvilken side som genererer størst inntekter.",
+          "id": "sol2-kap-19-q04",
+          "a": "Gjør siden mer relevant, forståelig, rask og enkel å bruke, med tydelig verdiforslag og mindre friksjon i ønsket handling. Konverteringsoptimalisering kan bruke kundedata, brukertester og randomiserte A/B-tester av konkrete endringer. Velg et relevant resultatmål som fullført søknad, dekningsbidrag per besøk eller kundeverdi, og vurder usikkerhet og tidshorisont. To ulike nettsider trenger ikke sammenlignes i sin helhet. Flere klikk eller høyere inntekt alene beviser ikke høyere lønnsomhet.",
+          "reviewNote": "Presisert eksperimentdesign, relevante verdimål og forskjellen på inntekt og lønnsomhet.",
+          "sources": [
+            "Brukerens kapittelnotater; faglig presisert svarforslag"
+          ],
+          "references": []
+        },
+        {
+          "number": 5,
+          "q": "Hvordan kan digitale og tradisjonelle kanaler kombineres? Gi eksempler på aktuelle kombinasjoner av digitale og tradisjonelle kanaler i markedsføringen av banktjenester.",
+          "originalAnswer": "- Det er definitivt mulig, men kan være krevende. Det er enkelt å si at man kan benytte den tradisjonelle teorien digitalt, og det er ganske lett å se for seg, men et fullintegrert system en omnikanal kan være verrem fordi ikke verden er 100% digitalisert enda. Det finner fremdeles eksempler, hvor man har forsøkt å kombinere de digitale løsningene med det tradisjonelle. Et eksempel er google store visits som prøver å koble fysiske besøk i butikker opp mot annonser.",
+          "id": "sol2-kap-19-q05",
+          "a": "Kombiner kanalene rundt en sammenhengende kundereise. En bank kan bruke lokalavis eller et arrangement til å gjøre boliglånstilbudet kjent, en nettbasert kalkulator til å utforske behovet, digital booking til å avtale møte og fysisk møte eller video til personlig rådgivning. Søknaden kan startes digitalt og følges opp av rådgiver, med sikker identifikasjon og nødvendig informasjonsoverføring. Samordne budskap, ansvar og oppfølging, og mål relevante utfall. Bruk av kundedata må ha rettslig grunnlag og nødvendig tilgangskontroll.",
+          "reviewNote": "Utfylt konkrete eksempler fra banktjenester som spørsmålet etterspør.",
+          "sources": [
+            "Brukerens kapittelnotater; faglig presisert svarforslag"
+          ],
+          "references": []
+        }
+      ],
+      "id": "sol2-kap-19"
+    }
+  ]
+}
