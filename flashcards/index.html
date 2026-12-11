@@ -10,7 +10,31 @@
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="../shared/auth-guard.js?v=20261029-coso-fordypning"></script>
-<script>AuthGuard.requireAuth();</script>
+<script>
+(function(){
+  // Read the email callback marker before Supabase consumes the auth fragment.
+  var query=new URLSearchParams(window.location.search);
+  var fragment=new URLSearchParams(window.location.hash.slice(1));
+  var emailCallback=fragment.get('type')==='signup'||query.has('code');
+  return AuthGuard.requireAuth().then(function(session){
+    if(!emailCallback||!session||!session.user||!session.user.email)return;
+    try{
+      var key='bhflashcards.signupNext';
+      var pending=JSON.parse(window.localStorage.getItem(key));
+      if(!pending)return;
+      if(!Number.isFinite(pending.expiresAt)||Date.now()>=pending.expiresAt){
+        window.localStorage.removeItem(key);return;
+      }
+      if(pending.email!==session.user.email.toLowerCase())return;
+      window.localStorage.removeItem(key);
+      var destination=new URL(pending.next,window.location.origin);
+      if(/^https?:$/.test(destination.protocol)&&destination.origin===window.location.origin&&!destination.username&&!destination.password){
+        window.location.replace(destination.href);
+      }
+    }catch(e){/* An unavailable or invalid destination leaves the normal landing page intact. */}
+  });
+})();
+</script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 :root{--bg:#f0f2f5;--card:#fff;--primary:#1a1a2e;--accent:#2563eb;--green:#059669;--yellow:#d97706;--red:#dc2626;--text:#1a1a2e;--muted:#6b7280;--border:#e5e7eb;--radius:16px;--shadow:0 2px 12px rgba(0,0,0,.08)}
