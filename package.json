@@ -5,10 +5,11 @@
   "scripts": {
     "dev": "node server.js",
     "start": "node server.js",
-    "build": "npm run check:js && npm run check:smoke && npm run check:study && npm run check:content && npm run check:subjects && npm run check:archive",
-    "check": "npm run check:js && npm run check:smoke && npm run check:learning && npm run check:semester && npm run check:study && npm run check:content && npm run check:subjects && npm run check:archive && npm run check:biome",
+    "build": "npm run check:js && npm run check:smoke && npm run check:auth && npm run check:study && npm run check:content && npm run check:subjects && npm run check:archive",
+    "check": "npm run check:js && npm run check:smoke && npm run check:auth && npm run check:learning && npm run check:semester && npm run check:study && npm run check:content && npm run check:subjects && npm run check:archive && npm run check:biome",
     "check:js": "node scripts/check-js.mjs",
     "check:smoke": "node scripts/smoke-test.mjs",
+    "check:auth": "node scripts/auth-flow-test.mjs",
     "check:study": "npm run check:sol2 && node scripts/generate-sam3-flashcards.mjs --check && node scripts/generate-coso-study.mjs --check && node scripts/generate-rrr11-study.mjs --check && node scripts/flashcard-study-test.mjs",
     "check:documents": "node scripts/document-access-test.mjs && node scripts/subject-publishing-test.mjs",
     "learning:generate": "node scripts/generate-learning-content.mjs",

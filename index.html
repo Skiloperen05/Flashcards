@@ -52,7 +52,7 @@
       <div class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3.8 2.4 8.2 2.4 12 0v-5"/></svg>Studieapp for NHH-studenter</div>
       <h1>Lær smartere.<span>Øv det som teller.</span></h1>
       <p class="lead">Flashcards, eksamensanalyse og læringsverktøy samlet på ett sted. Velg fag og finn kort, notater og eksamensressurser som er lagt inn.</p>
-      <div class="hero-actions"><a class="btn btn-primary" href="login.html" data-login-next="user/index.html">Kom i gang gratis <span>→</span></a><a class="btn btn-secondary" href="#fag">Se alle fag</a></div>
+      <div class="hero-actions"><a class="btn btn-primary" href="login.html?mode=register" data-login-next="user/index.html">Kom i gang gratis <span>→</span></a><a class="btn btn-secondary" href="#fag">Se alle fag</a></div>
 
     </section>
     <section class="feature-strip" id="hvordan" aria-label="Funksjoner"><div class="features">
@@ -70,7 +70,7 @@
     </div></section>
   </main>
 </div>
-<section class="section" id="om-oss"><div class="container"><div class="section-head"><div><div class="kicker">Om Haugnes Flashcards</div><h2>Fagressurser samlet på ett sted.</h2></div><p class="section-copy">Her finner du publiserte notater, flashcards og eksamensressurser. Innholdet varierer mellom fagene.</p></div><div class="below-grid"><article class="below-card"><b>Gratis</b><h3>Første fag koster ingenting</h3><p>Opprett bruker og test hele appen i ett valgfritt fag — helt uten betalingsinfo.</p></article></div><div class="cta" id="start"><div><div class="kicker" style="color:#ffd98f">Kom i gang</div><h2>Start gratis og bygg økter rundt fagene dine.</h2></div><a class="btn btn-primary" href="login.html" data-login-next="user/index.html">Kom i gang gratis <span>→</span></a></div></div></section>
+<section class="section" id="om-oss"><div class="container"><div class="section-head"><div><div class="kicker">Om Haugnes Flashcards</div><h2>Fagressurser samlet på ett sted.</h2></div><p class="section-copy">Her finner du publiserte notater, flashcards og eksamensressurser. Innholdet varierer mellom fagene.</p></div><div class="below-grid"><article class="below-card"><b>Gratis</b><h3>Første fag koster ingenting</h3><p>Opprett bruker og test hele appen i ett valgfritt fag — helt uten betalingsinfo.</p></article></div><div class="cta" id="start"><div><div class="kicker" style="color:#ffd98f">Kom i gang</div><h2>Start gratis og bygg økter rundt fagene dine.</h2></div><a class="btn btn-primary" href="login.html?mode=register" data-login-next="user/index.html">Kom i gang gratis <span>→</span></a></div></div></section>
 <footer class="footer"><div class="container footer-row"><div class="footer-brand">Haugnes Flashcards</div><div>© 2026 Haugnes Flashcards · Laget av studenter, for NHH-studenter.</div></div></footer>
 <script src="shared/subject-meta.js?v=20261022-2"></script>
 <script>
@@ -89,6 +89,6 @@
     }).join('') + '</div>';
 })();
 </script>
-<script>(function(){var origin=window.location.href;document.querySelectorAll('[data-login-next]').forEach(function(link){var next=new URL(link.getAttribute('data-login-next'),origin).href;link.href='login.html?next='+encodeURIComponent(next);});})();</script>
+<script>(function(){var origin=window.location.href;document.querySelectorAll('[data-login-next]').forEach(function(link){var next=new URL(link.getAttribute('data-login-next'),origin).href;var login=new URL(link.getAttribute('href'),origin);login.searchParams.set('next',next);link.href=login.href;});})();</script>
 </body>
 </html>
